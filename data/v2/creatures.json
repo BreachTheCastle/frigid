@@ -1,0 +1,5095 @@
+[
+ {
+  "id": "blue-crab",
+  "name": "Blue Crab",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "crustacean"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "bifurcated-strike"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes both neighbours of the Opposing Space each turn.",
+   "Place it in a middle Space, or one Strike misses the board."
+  ],
+  "power": 4,
+  "archetype": "buccaneer"
+ },
+ {
+  "id": "octopus",
+  "name": "Octopus",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "trifurcated-strike"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Strikes 3 Spaces at once.",
+   "Empty Spaces mean Direct Strikes, so clear blockers first."
+  ],
+  "power": 4,
+  "archetype": "buccaneer"
+ },
+ {
+  "id": "shark-pup",
+  "name": "Shark Pup",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "waterborne"
+   },
+   {
+    "id": "bloodshed"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Strikes, then hides, so enemy Strikes pass through to you.",
+   "Aim it at weak cards. Each one it kills makes it bigger."
+  ],
+  "power": 4,
+  "archetype": "buccaneer"
+ },
+ {
+  "id": "bully",
+  "name": "Bully",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "bones",
+   "amount": 1
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "bully"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Strikes the weakest enemy creature.",
+   "Use it to clear Fodder before your big Strikes."
+  ],
+  "power": 2,
+  "archetype": "baron"
+ },
+ {
+  "id": "red-dragon-wyrmling",
+  "name": "Red Dragon Wyrmling",
+  "kind": "starter",
+  "atk": 3,
+  "def": 2,
+  "cost": {
+   "type": "gold",
+   "amount": 5
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "ignition"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "Costs Gold, so you can play it with an empty board."
+  ],
+  "power": 6,
+  "archetype": "baron"
+ },
+ {
+  "id": "crane",
+  "name": "Crane",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "groundfowl"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "trinket-bearer"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Gives you a Find card when played.",
+   "Sacrifice it afterwards to pay for something larger."
+  ],
+  "power": 2,
+  "archetype": "baron"
+ },
+ {
+  "id": "toad",
+  "name": "Toad",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "water",
+   "earth"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "mighty-leap"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Blocks Airborne creatures in its Lane.",
+   "Stands up to most 2 ATK Strikes."
+  ],
+  "power": 4,
+  "archetype": "botanist"
+ },
+ {
+  "id": "black-dragon-wyrmling",
+  "name": "Black Dragon Wyrmling",
+  "kind": "starter",
+  "atk": 3,
+  "def": 2,
+  "cost": {
+   "type": "bones",
+   "amount": 3
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "caustic"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "Whatever kills it Dies too."
+  ],
+  "power": 8,
+  "archetype": "botanist"
+ },
+ {
+  "id": "slime",
+  "name": "Slime",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "bones",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "ooze"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "split"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Splits into two halves when it takes damage and survives.",
+   "Keep the Spaces beside it empty."
+  ],
+  "power": 5,
+  "archetype": "botanist"
+ },
+ {
+  "id": "crocodile",
+  "name": "Crocodile",
+  "kind": "starter",
+  "atk": 4,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "lurk"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes for 4, then hides underwater.",
+   "Enemy Strikes pass through its Space, so watch your Weight."
+  ],
+  "power": 7,
+  "archetype": "cultist"
+ },
+ {
+  "id": "smiling-dog",
+  "name": "Smiling Dog",
+  "kind": "starter",
+  "atk": 2,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly",
+   "canine"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "doomed",
+    "value": "Devouring Hound"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Holds a Lane as a plain 2 ATK creature.",
+   "When you are On the Brink it becomes the Devouring Hound."
+  ],
+  "power": 4,
+  "transforms_into": [
+   "devouring-hound"
+  ],
+  "archetype": "cultist"
+ },
+ {
+  "id": "long-pig",
+  "name": "Long Pig",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "docile"
+   },
+   {
+    "id": "transfigure",
+    "value": "Night - Werewolf"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Free to play and Strikes every other turn.",
+   "At Night it turns into a Werewolf."
+  ],
+  "power": 2,
+  "transforms_into": [
+   "werewolf"
+  ],
+  "archetype": "cultist"
+ },
+ {
+  "id": "tiger",
+  "name": "Tiger",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 7,
+  "rare": true,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "feline"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "overpower"
+   },
+   {
+    "id": "carnivore"
+   },
+   {
+    "id": "opportunistic"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Creatures with less DEF cannot hurt it.",
+   "Move its points toward DEF with Fine Balance."
+  ],
+  "power": 3,
+  "archetype": "curator"
+ },
+ {
+  "id": "gorilla",
+  "name": "Gorilla",
+  "kind": "starter",
+  "atk": 2,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 6,
+  "rare": true,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "rampage"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Soaks up damage while it walks along your Spaces.",
+   "Strikes a new Lane each turn."
+  ],
+  "power": 6,
+  "archetype": "curator"
+ },
+ {
+  "id": "scorpion",
+  "name": "Scorpion",
+  "kind": "starter",
+  "atk": 2,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "poisonous",
+    "value": 2
+   },
+   {
+    "id": "savage-ritual"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Strikes once more when you Sacrifice it.",
+   "Poisons whatever kills it."
+  ],
+  "power": 4,
+  "archetype": "curator"
+ },
+ {
+  "id": "elk",
+  "name": "Elk",
+  "kind": "starter",
+  "atk": 1,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "bifurcated-strike"
+   },
+   {
+    "id": "sprinter"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes two Spaces at once and changes Lane every turn.",
+   "Hard to remove with its 4 DEF."
+  ],
+  "power": 5,
+  "archetype": "forge"
+ },
+ {
+  "id": "mole",
+  "name": "Mole",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "burrower"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Free, and hides after it Strikes.",
+   "A good Sacrifice on a later turn."
+  ],
+  "power": 3,
+  "archetype": "forge"
+ },
+ {
+  "id": "mule",
+  "name": "Mule",
+  "kind": "starter",
+  "atk": 0,
+  "def": 5,
+  "cost": {
+   "type": "gold",
+   "amount": 3
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "weighed-down"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Drops rubble on both sides when it is hit.",
+   "Put it in the middle to block 3 Lanes."
+  ],
+  "power": 3,
+  "archetype": "forge"
+ },
+ {
+  "id": "honey-beast",
+  "name": "Honey Beast",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "air",
+   "nature"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "stinky"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "The creature facing it has less ATK."
+  ],
+  "power": 6,
+  "archetype": "gourmet"
+ },
+ {
+  "id": "talking-apple",
+  "name": "Talking Apple",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "fae"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "card-shedder",
+    "value": "Baby Apple"
+   },
+   {
+    "id": "poison-resistant"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes, steps aside and leaves a Baby Apple.",
+   "The Baby Apple blocks, or pays for a Sacrifice."
+  ],
+  "power": 4,
+  "transforms_into": [
+   "baby-apple"
+  ],
+  "archetype": "gourmet"
+ },
+ {
+  "id": "turkey",
+  "name": "Turkey",
+  "kind": "starter",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature",
+   "air"
+  ],
+  "tribes": [
+   "groundfowl"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "proper-sacrifice"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Counts as 2 Sacrifices.",
+   "Play it, then Sacrifice it for a large creature."
+  ],
+  "power": 2,
+  "archetype": "gourmet"
+ },
+ {
+  "id": "monkey",
+  "name": "Monkey",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "kleptomorph"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Steals the Sigils of the creature it hits.",
+   "Point it at the enemy with the best Sigil."
+  ],
+  "power": 5,
+  "archetype": "inquisitor"
+ },
+ {
+  "id": "raven",
+  "name": "Raven",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "recall"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "Gets stronger against creatures that hurt it before."
+  ],
+  "power": 3,
+  "archetype": "inquisitor"
+ },
+ {
+  "id": "jumping-spider",
+  "name": "Jumping Spider",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "arachnid"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "swooping-strike"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Strikes twice, the first time over blockers.",
+   "Free, so play it on turn 1."
+  ],
+  "power": 3,
+  "archetype": "inquisitor"
+ },
+ {
+  "id": "eagle",
+  "name": "Eagle",
+  "kind": "starter",
+  "atk": 2,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers for 2 Weight a turn.",
+   "Has 1 DEF, so protect it."
+  ],
+  "power": 4,
+  "archetype": "knight"
+ },
+ {
+  "id": "dog",
+  "name": "Dog",
+  "kind": "starter",
+  "atk": 1,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "warder"
+   },
+   {
+    "id": "loyalty"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Jumps to face the newest enemy creature.",
+   "Never turns on you when it is Starving."
+  ],
+  "power": 6,
+  "archetype": "knight"
+ },
+ {
+  "id": "horse",
+  "name": "Horse",
+  "kind": "starter",
+  "atk": 1,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "sprinter"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Blocks a new Lane every turn.",
+   "Lasts long with its 5 DEF."
+  ],
+  "power": 4,
+  "archetype": "knight"
+ },
+ {
+  "id": "unicorn",
+  "name": "Unicorn",
+  "kind": "starter",
+  "atk": 2,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "void",
+   "nature"
+  ],
+  "tribes": [
+   "fae",
+   "hooved"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "healer"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Heals one of your creatures each turn.",
+   "Keep it beside a creature with high DEF."
+  ],
+  "power": 4,
+  "archetype": "magician"
+ },
+ {
+  "id": "goose",
+  "name": "Goose",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "water",
+   "nature"
+  ],
+  "tribes": [
+   "groundfowl"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "honk"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "May Stun whoever Strikes it.",
+   "Free, so use it to guard a Lane."
+  ],
+  "power": 2,
+  "archetype": "magician"
+ },
+ {
+  "id": "cat",
+  "name": "Cat",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "feline"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "many-lives",
+    "value": 3
+   },
+   {
+    "id": "opportunistic"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Can be Sacrificed 3 times before it Dies.",
+   "Keep it in play and pay for a new creature each turn."
+  ],
+  "power": 2,
+  "archetype": "magician"
+ },
+ {
+  "id": "owl",
+  "name": "Owl",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "bones",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature",
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "prophecy"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Lets you arrange your next 3 draws.",
+   "Flies over blockers after that."
+  ],
+  "power": 6,
+  "archetype": "merchant"
+ },
+ {
+  "id": "camel",
+  "name": "Camel",
+  "kind": "starter",
+  "atk": 2,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "mirage"
+   },
+   {
+    "id": "controlled"
+   },
+   {
+    "id": "broadlight"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Plays face down as another card.",
+   "Hold its Strike until the Lane is right."
+  ],
+  "power": 4,
+  "archetype": "merchant"
+ },
+ {
+  "id": "stone-golem",
+  "name": "Stone Golem",
+  "kind": "starter",
+  "atk": 0,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "giant",
+   "primordial"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "undead-nature"
+   },
+   {
+    "id": "stone"
+   },
+   {
+    "id": "tempting-target"
+   },
+   {
+    "id": "gigantic"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Takes the Strikes meant for its neighbours and for you.",
+   "Never gets hungry."
+  ],
+  "power": 6,
+  "archetype": "merchant"
+ },
+ {
+  "id": "puppet",
+  "name": "Puppet",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "undead-nature"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "A plain, sturdy attacker.",
+   "Never gets hungry, which helps on long boards."
+  ],
+  "power": 4,
+  "archetype": "minstrel"
+ },
+ {
+  "id": "wind-up-jack",
+  "name": "Wind-Up Jack",
+  "kind": "starter",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "fixed-form",
+    "value": "Pop-Up Jack"
+   },
+   {
+    "id": "displacement"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Pushes the creature it faces aside when played.",
+   "After 2 turns it becomes the Pop-Up Jack."
+  ],
+  "power": 2,
+  "transforms_into": [
+   "pop-up-jack"
+  ],
+  "archetype": "minstrel"
+ },
+ {
+  "id": "marionette",
+  "name": "Marionette",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "undead-nature"
+   },
+   {
+    "id": "manipulate"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Brings an enemy Corpse back on your side.",
+   "Play it opposite a Corpse."
+  ],
+  "power": 2,
+  "archetype": "minstrel"
+ },
+ {
+  "id": "cow",
+  "name": "Cow",
+  "kind": "starter",
+  "atk": 1,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "terrain-shift",
+    "value": "Farmland"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Turns the combat into Farmland.",
+   "Play it early, because the Stadium helps every turn."
+  ],
+  "power": 2,
+  "archetype": "miller"
+ },
+ {
+  "id": "sheep",
+  "name": "Sheep",
+  "kind": "starter",
+  "atk": 0,
+  "def": 3,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "wool"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Free blocker.",
+   "Gives you a Pelt when it is killed."
+  ],
+  "power": 2,
+  "archetype": "miller"
+ },
+ {
+  "id": "hog",
+  "name": "Hog",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "waste-not"
+   },
+   {
+    "id": "incontinent"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Eats a Corpse it faces and grows.",
+   "Dodges one hit by leaving a Mess behind."
+  ],
+  "power": 4,
+  "archetype": "miller"
+ },
+ {
+  "id": "giant-wasp",
+  "name": "Giant Wasp",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "air",
+   "nature"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "hive-mind"
+   },
+   {
+    "id": "converge",
+    "value": "Giant Wasp Swarm"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies, and is stronger beside other Insects.",
+   "Put two side by side to make a Giant Wasp Swarm."
+  ],
+  "power": 4,
+  "transforms_into": [
+   "giant-wasp-swarm"
+  ],
+  "archetype": "rebel"
+ },
+ {
+  "id": "rot-toad",
+  "name": "Rot Toad",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "bones",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "mighty-leap"
+   },
+   {
+    "id": "gathered-form",
+    "value": "Elder Rot Toad"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Blocks Airborne creatures.",
+   "Protect it for 3 turns and it becomes an Elder Rot Toad."
+  ],
+  "power": 2,
+  "transforms_into": [
+   "elder-rot-toad"
+  ],
+  "archetype": "rebel"
+ },
+ {
+  "id": "umber-hulk-larvae",
+  "name": "Deepshell Grub",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "earth",
+   "void"
+  ],
+  "tribes": [
+   "anomaly",
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "burrower"
+   },
+   {
+    "id": "foolhardy"
+   },
+   {
+    "id": "fixed-form",
+    "value": "Deepshell Brute"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Free, and hides after it Strikes.",
+   "After 2 turns it becomes a Deepshell Brute."
+  ],
+  "power": 4,
+  "transforms_into": [
+   "umber-hulk"
+  ],
+  "archetype": "rebel"
+ },
+ {
+  "id": "nature-elemental",
+  "name": "Nature Elemental",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "primordial"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "undead-nature"
+   },
+   {
+    "id": "bandage-weaver"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Heals the creatures beside it each turn.",
+   "Put it in a middle Space."
+  ],
+  "power": 4,
+  "archetype": "shaman"
+ },
+ {
+  "id": "unnerving-plant",
+  "name": "Unnerving Plant",
+  "kind": "starter",
+  "atk": "?",
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "corpse-counter"
+   },
+   {
+    "id": "entangle"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Stronger for each Corpse so far this combat.",
+   "Play it late."
+  ],
+  "power": 3,
+  "archetype": "shaman"
+ },
+ {
+  "id": "shambler",
+  "name": "Shambler",
+  "kind": "starter",
+  "atk": 1,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 7,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "pinned-down"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Holds the creature it faces in place.",
+   "Stops creatures that Strike several Spaces."
+  ],
+  "power": 4,
+  "archetype": "shaman"
+ },
+ {
+  "id": "beaver",
+  "name": "Beaver",
+  "kind": "starter",
+  "atk": 1,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "dam-builder"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Builds a Dam on each side.",
+   "Play it in the middle to block 3 Lanes."
+  ],
+  "power": 2,
+  "archetype": "trapper"
+ },
+ {
+  "id": "bear",
+  "name": "Bear",
+  "kind": "starter",
+  "atk": 4,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "mauler"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes for 4.",
+   "Damage past a blocker goes straight to the opponent."
+  ],
+  "power": 7,
+  "archetype": "trapper"
+ },
+ {
+  "id": "wolf",
+  "name": "Wolf",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "pack-tactics"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Stronger beside other Pack creatures.",
+   "Wear the Wolf Coat, because you count as one of the pack."
+  ],
+  "power": 4,
+  "archetype": "trapper"
+ },
+ {
+  "id": "rabbit",
+  "name": "Rabbit",
+  "kind": "starter",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "jumper"
+   },
+   {
+    "id": "herbivore"
+   },
+   {
+    "id": "fixed-form",
+    "value": "Crazed Rabbit"
+   },
+   {
+    "id": "transfigure",
+    "value": "Night - Wererabbit"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Jumps away when a creature faces it.",
+   "After 2 turns, or at Night, it turns dangerous."
+  ],
+  "power": 2,
+  "transforms_into": [
+   "crazed-rabbit",
+   "wererabbit"
+  ],
+  "archetype": "unbound"
+ },
+ {
+  "id": "homunculus",
+  "name": "Homunculus",
+  "kind": "starter",
+  "atk": "?",
+  "def": "?",
+  "cost": {
+   "type": "bones",
+   "amount": 3
+  },
+  "hostility": "?",
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "copy"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Copies the creature it faces.",
+   "Play it opposite the strongest enemy."
+  ],
+  "power": 3,
+  "archetype": "unbound"
+ },
+ {
+  "id": "chuul",
+  "name": "Chuul",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "water",
+   "earth"
+  ],
+  "tribes": [
+   "crustacean"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "calculated-strike"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "You choose which of 3 Spaces it Strikes.",
+   "Aim for an empty Space."
+  ],
+  "power": 4,
+  "archetype": "unbound"
+ },
+ {
+  "id": "porcupine",
+  "name": "Porcupine",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "quills"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Deals 2 damage to whoever Strikes it.",
+   "Put it opposite a creature with low DEF."
+  ],
+  "power": 4,
+  "archetype": "wretched"
+ },
+ {
+  "id": "billy",
+  "name": "Billy",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "toss"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Sends the creature it faces back to the Hand.",
+   "Best against creatures that cost the most."
+  ],
+  "power": 4,
+  "archetype": "wretched"
+ },
+ {
+  "id": "ratking",
+  "name": "Ratking",
+  "kind": "starter",
+  "atk": 1,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "fodder-king"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Holds a Lane with 5 DEF.",
+   "Gives you a Fodder when it damages a creature."
+  ],
+  "power": 4,
+  "archetype": "wretched"
+ },
+ {
+  "id": "vulture",
+  "name": "Vulture",
+  "kind": "starter",
+  "atk": 2,
+  "def": 1,
+  "cost": {
+   "type": "bones",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "nature",
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "scavenger"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers for 2 Weight a turn.",
+   "Costs Bones, so let some creatures Die first."
+  ],
+  "power": 4,
+  "archetype": "vagabond"
+ },
+ {
+  "id": "mimic",
+  "name": "Mimic",
+  "kind": "starter",
+  "atk": 3,
+  "def": 3,
+  "cost": {
+   "type": "gold",
+   "amount": 4
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "peek-a-boo"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Fills your empty Spaces with Chests.",
+   "One Chest is the Mimic, which Strikes back."
+  ],
+  "power": 4,
+  "archetype": "vagabond"
+ },
+ {
+  "id": "viper",
+  "name": "Viper",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "poisonous",
+    "value": 5
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Poisons whatever kills it.",
+   "Trade it for a large creature."
+  ],
+  "power": 2,
+  "archetype": "vagabond"
+ },
+ {
+  "id": "raccoon",
+  "name": "Raccoon",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "thief"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "May steal an item or a card on a Direct Strike.",
+   "Place it opposite an empty Space."
+  ],
+  "power": 2,
+  "archetype": "vagrant"
+ },
+ {
+  "id": "fox",
+  "name": "Fox",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "mighty-leap"
+   },
+   {
+    "id": "sprinter"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Blocks Airborne creatures.",
+   "Moves to a new Lane each turn."
+  ],
+  "power": 3,
+  "archetype": "vagrant"
+ },
+ {
+  "id": "box-of-horrors",
+  "name": "Box Of Horrors",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "cute"
+   },
+   {
+    "id": "docile"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Whoever Strikes it skips their next Strike.",
+   "Strikes only every other turn."
+  ],
+  "power": 5,
+  "archetype": "vagrant"
+ },
+ {
+  "id": "boar",
+  "name": "Boar",
+  "kind": "starter",
+  "atk": 1,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "nature",
+   "earth"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "bestial"
+   },
+   {
+    "id": "soak",
+    "value": 1
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Shrugs off 1 damage, then charges when hit.",
+   "It may refuse to enter play."
+  ],
+  "power": 3,
+  "archetype": "tamer"
+ },
+ {
+  "id": "displacer-beast",
+  "name": "Blurred Panther",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly",
+   "feline"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "displacement"
+   },
+   {
+    "id": "mirage"
+   },
+   {
+    "id": "opportunistic"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Pushes the creature it faces aside.",
+   "Then Strikes the Space it opened."
+  ],
+  "power": 5,
+  "archetype": "tamer"
+ },
+ {
+  "id": "flying-snake",
+  "name": "Flying Snake",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "air",
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "poisonous",
+    "value": 2
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "Poisons whatever kills it."
+  ],
+  "power": 4,
+  "archetype": "tamer"
+ },
+ {
+  "id": "electric-eel",
+  "name": "Electric Eel",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "waterborne"
+   },
+   {
+    "id": "stun"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Stuns the creature it hits.",
+   "Hides after it Strikes."
+  ],
+  "power": 4,
+  "archetype": "oracle"
+ },
+ {
+  "id": "lemure",
+  "name": "Lemure",
+  "kind": "starter",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 7,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "ooze",
+   "undead"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "ignition"
+   },
+   {
+    "id": "painful-presence"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Sets the creature it hits on fire.",
+   "Hurts everything beside it, your cards too."
+  ],
+  "power": 4,
+  "archetype": "oracle"
+ },
+ {
+  "id": "hag",
+  "name": "Hag",
+  "kind": "starter",
+  "atk": 1,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "void",
+   "earth"
+  ],
+  "tribes": [
+   "fae"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "curse"
+   },
+   {
+    "id": "organ-thief"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Curses whatever it hits.",
+   "Point it at the strongest enemy."
+  ],
+  "power": 3,
+  "archetype": "oracle"
+ },
+ {
+  "id": "skink",
+  "name": "Skink",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "loose-tail"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Leaves its tail behind when hit, and moves right.",
+   "Keep the Space to its right empty."
+  ],
+  "power": 2,
+  "archetype": "hermit"
+ },
+ {
+  "id": "magpie",
+  "name": "Magpie",
+  "kind": "starter",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   },
+   {
+    "id": "thief"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Flies over blockers to reach the opponent.",
+   "May steal an item or a card when it does."
+  ],
+  "power": 3,
+  "archetype": "swindler"
+ },
+ {
+  "id": "two-faced-jackal",
+  "name": "Two-Faced Jackal",
+  "kind": "starter",
+  "atk": 2,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "canine",
+   "anomaly"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "bewilder"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Swaps a creature's ATK and DEF when played.",
+   "Turn a 1/5 blocker into a 5/1."
+  ],
+  "power": 5,
+  "archetype": "swindler"
+ },
+ {
+  "id": "shell-crab",
+  "name": "Shell Crab",
+  "kind": "starter",
+  "atk": 1,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "crustacean"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "tempting-target"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Takes the Strikes meant for its neighbours.",
+   "Put your best attacker beside it."
+  ],
+  "power": 3,
+  "archetype": "swindler"
+ },
+ {
+  "id": "moss-tortoise",
+  "name": "Moss Tortoise",
+  "kind": "starter",
+  "atk": 2,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "earth",
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "durable"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Never loses more than 2 DEF to one Strike.",
+   "Anchors the board while your Mantras work."
+  ],
+  "power": 6,
+  "archetype": "hermit"
+ },
+ {
+  "id": "hollow-owl",
+  "name": "Hollow Owl",
+  "kind": "starter",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers and Strikes the opponent.",
+   "Cheap enough to play on turn 1."
+  ],
+  "power": 4,
+  "archetype": "hermit"
+ },
+ {
+  "id": "devouring-hound",
+  "name": "Devouring Hound",
+  "kind": "transformed",
+  "atk": 4,
+  "def": 4,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 7,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly",
+   "canine"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "bloodshed"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes for 4 and grows with each kill.",
+   "Ends the fight fast, for one side or the other."
+  ],
+  "power": 7,
+  "from": "smiling-dog"
+ },
+ {
+  "id": "werewolf",
+  "name": "Werewolf",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 3,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 7,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine",
+   "mammal"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "bloodshed"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes for 3 and grows with each kill.",
+   "Lasts as long as the Night."
+  ],
+  "power": 6,
+  "from": "long-pig"
+ },
+ {
+  "id": "baby-apple",
+  "name": "Baby Apple",
+  "kind": "transformed",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "fae"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "poison-resistant"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Blocks one Lane.",
+   "Sacrifice it when it has done its job."
+  ],
+  "power": 2,
+  "from": "talking-apple"
+ },
+ {
+  "id": "pop-up-jack",
+  "name": "Pop-Up Jack",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "undead-nature"
+   },
+   {
+    "id": "preemptive-strike"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Strikes the moment it springs out.",
+   "Then keeps Striking for 3."
+  ],
+  "power": 5,
+  "from": "wind-up-jack"
+ },
+ {
+  "id": "giant-wasp-swarm",
+  "name": "Giant Wasp Swarm",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 3,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 7,
+  "rare": false,
+  "class": [
+   "air",
+   "nature"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "airborne"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers for 3 Weight a turn.",
+   "Needs a Mighty Leap creature to stop it."
+  ],
+  "power": 6,
+  "from": "giant-wasp"
+ },
+ {
+  "id": "elder-rot-toad",
+  "name": "Elder Rot Toad",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 5,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "mighty-leap"
+   },
+   {
+    "id": "painful-presence"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Hurts everything near it each turn.",
+   "Blocks Airborne creatures too."
+  ],
+  "power": 7,
+  "from": "rot-toad"
+ },
+ {
+  "id": "umber-hulk",
+  "name": "Deepshell Brute",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 4,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "earth",
+   "void"
+  ],
+  "tribes": [
+   "anomaly",
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "trample"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strikes for 3.",
+   "Extra damage spills onto a creature beside its target."
+  ],
+  "power": 6,
+  "from": "umber-hulk-larvae"
+ },
+ {
+  "id": "crazed-rabbit",
+  "name": "Crazed Rabbit",
+  "kind": "transformed",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "vicious"
+   },
+   {
+    "id": "herbivore"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Gains ATK each time it is attacked.",
+   "Keep it alive for a turn or two."
+  ],
+  "power": 4,
+  "from": "rabbit"
+ },
+ {
+  "id": "wererabbit",
+  "name": "Wererabbit",
+  "kind": "transformed",
+  "atk": 3,
+  "def": 3,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "jumper"
+   },
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Strikes for 3 and jumps clear of blockers.",
+   "Lasts as long as the Night."
+  ],
+  "power": 5,
+  "from": "rabbit"
+ },
+ {
+  "id": "fodder-hermit-crab",
+  "name": "Hermit Crab",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "crustacean"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "buccaneer"
+ },
+ {
+  "id": "fodder-imp",
+  "name": "Imp",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "fiend"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "baron"
+ },
+ {
+  "id": "fodder-firefly",
+  "name": "Firefly",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "botanist"
+ },
+ {
+  "id": "fodder-lamb",
+  "name": "Lamb",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "cultist"
+ },
+ {
+  "id": "fodder-essence",
+  "name": "Essence",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "curator"
+ },
+ {
+  "id": "fodder-beetle",
+  "name": "Beetle",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "forge"
+ },
+ {
+  "id": "fodder-platter",
+  "name": "Platter",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "gourmet"
+ },
+ {
+  "id": "fodder-will-o-wisp",
+  "name": "Will O' Wisp",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "undead"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "inquisitor"
+ },
+ {
+  "id": "fodder-rooster",
+  "name": "Rooster",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "groundfowl"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "knight"
+ },
+ {
+  "id": "fodder-spider",
+  "name": "Spider",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "arachnid"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "magician"
+ },
+ {
+  "id": "fodder-ferret",
+  "name": "Ferret",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "merchant"
+ },
+ {
+  "id": "fodder-doll",
+  "name": "Doll",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "minstrel"
+ },
+ {
+  "id": "fodder-aphid",
+  "name": "Aphid",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "miller"
+ },
+ {
+  "id": "fodder-bunny",
+  "name": "Bunny",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "rebel"
+ },
+ {
+  "id": "fodder-tardigrade",
+  "name": "Tardigrade",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "primordial"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "shaman"
+ },
+ {
+  "id": "fodder-squirrel",
+  "name": "Squirrel",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "trapper"
+ },
+ {
+  "id": "fodder-paper-scraps",
+  "name": "Paper Scraps",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "unbound"
+ },
+ {
+  "id": "fodder-rat",
+  "name": "Rat",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "wretched"
+ },
+ {
+  "id": "fodder-bat",
+  "name": "Bat",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "mammal"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "vagabond"
+ },
+ {
+  "id": "fodder-chameleon",
+  "name": "Chameleon",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "reptile"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "vagrant"
+ },
+ {
+  "id": "fodder-dingo",
+  "name": "Dingo",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "tamer"
+ },
+ {
+  "id": "fodder-salamander",
+  "name": "Salamander",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "oracle"
+ },
+ {
+  "id": "fodder-gopher",
+  "name": "Gopher",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "rodent"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "hermit"
+ },
+ {
+  "id": "fodder-pigeon",
+  "name": "Pigeon",
+  "kind": "fodder",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Strike, or pays for a Sacrifice.",
+   "You may play up to 2 a turn."
+  ],
+  "power": 0,
+  "archetype": "swindler"
+ },
+ {
+  "id": "spiderling",
+  "name": "Spiderling",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "arachnid"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "tiny",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Place it in any empty Lane.",
+   "Sacrifice it once something bigger is in your Hand."
+  ],
+  "power": 2
+ },
+ {
+  "id": "worker-bee",
+  "name": "Worker Bee",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "bones",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "airborne"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Flies over blockers for 1 Weight.",
+   "Costs 1 Bone, so it cannot swarm for free."
+  ],
+  "power": 3
+ },
+ {
+  "id": "termite",
+  "name": "Termite",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "tiny",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Fill a Space in front of a weak enemy.",
+   "Keep both parents alive to get more."
+  ],
+  "power": 2
+ },
+ {
+  "id": "piranha",
+  "name": "Piranha",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "carnivore"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Strike beside the creature that made it.",
+   "Trade it for any creature with 1 DEF."
+  ],
+  "power": 2
+ },
+ {
+  "id": "myconid",
+  "name": "Myconid",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Arrives on its own. Use it as a wall.",
+   "Protect the creature that spreads the spores."
+  ],
+  "power": 2
+ },
+ {
+  "id": "rotfly",
+  "name": "Rotfly",
+  "kind": "token",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "stinky"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Stands where its maker stood.",
+   "Weakens the creature opposite it by 1 ATK."
+  ],
+  "power": 1,
+  "sigil_notes": [
+   "Stench: the creature in the Opposing Space has −1 ATK."
+  ]
+ },
+ {
+  "id": "egg",
+  "name": "Egg",
+  "kind": "token",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "tiny",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Hatches into its parent at your next Start step.",
+   "Put it opposite an empty Space or a weak creature."
+  ],
+  "power": 0
+ },
+ {
+  "id": "pelt",
+  "name": "Pelt",
+  "kind": "token",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "effigy"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "small",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Blocks one Lane for free.",
+   "Stays in your Deck, within the limit of 3 copies."
+  ],
+  "power": 1,
+  "notes": [
+   "A Pelt is not [[conjured]]. It counts toward your Deck limit of 12."
+  ]
+ },
+ {
+  "id": "pumpkin-farmer",
+  "name": "Pumpkin Farmer",
+  "kind": "token",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "bandage-weaver"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Stand it between two hurt creatures.",
+   "Choose it when you are ahead."
+  ],
+  "power": 2
+ },
+ {
+  "id": "pumpkin-spider",
+  "name": "Pumpkin Spider",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant",
+   "arachnid"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "entangle"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Put it opposite their hardest hitter.",
+   "Its killer loses half its ATK for 1 turn."
+  ],
+  "power": 2,
+  "sigil_notes": [
+   "Entangled: the killer's ATK is halved, rounded down, for 1 turn."
+  ]
+ },
+ {
+  "id": "pumpkin-mage",
+  "name": "Pumpkin Mage",
+  "kind": "token",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "trajectile-quills"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "When it is Struck, pick any enemy card for 1 damage.",
+   "Use it to finish a creature with 1 DEF."
+  ],
+  "power": 2
+ },
+ {
+  "id": "tail",
+  "name": "Tail",
+  "kind": "token",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 0,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "anomaly"
+  ],
+  "period": [
+   "omnichronal"
+  ],
+  "size": "tiny",
+  "sigils": [],
+  "role": "minion",
+  "routine": [
+   "Takes the next Strike for its owner.",
+   "Replace it once it is gone. It grows only once."
+  ],
+  "power": 1
+ },
+ {
+  "id": "cinder-louse",
+  "name": "Cinder Louse",
+  "kind": "npc",
+  "atk": 0,
+  "def": 1,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "insect"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "firebomb"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Put it opposite their best creature.",
+   "Let it Die there. The fire does the work."
+  ],
+  "power": 1,
+  "sigil_notes": [
+   "Burning: the creature takes 1 damage at the end of every turn, and it spreads to creatures that Strike it."
+  ]
+ },
+ {
+  "id": "ditch-newt",
+  "name": "Ditch Newt",
+  "kind": "npc",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "crunchy"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Block an empty Lane with it.",
+   "Sacrifice it for an extra Bone."
+  ],
+  "power": 1
+ },
+ {
+  "id": "grave-mite",
+  "name": "Grave Mite",
+  "kind": "npc",
+  "atk": 0,
+  "def": 2,
+  "cost": {
+   "type": "free",
+   "amount": 0
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "insect",
+   "undead"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "tiny",
+  "sigils": [
+   {
+    "id": "crossbones"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Play it early for 2 Bones.",
+   "Then leave it in the way."
+  ],
+  "power": 1
+ },
+ {
+  "id": "rime-hare",
+  "name": "Rime Hare",
+  "kind": "npc",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "bones",
+   "amount": 1
+  },
+  "hostility": 2,
+  "rare": false,
+  "class": [
+   "air"
+  ],
+  "tribes": [
+   "mammal",
+   "rodent"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "fluffy"
+   }
+  ],
+  "role": "minion",
+  "routine": [
+   "Put it in front of their hardest hitter.",
+   "The first hit on it is softened."
+  ],
+  "power": 2
+ },
+ {
+  "id": "bog-lantern",
+  "name": "Bog Lantern",
+  "kind": "npc",
+  "atk": 0,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 1,
+  "rare": false,
+  "class": [
+   "nature",
+   "water"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "bandage-weaver"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Keep it between two other creatures.",
+   "Never leave it alone in a Lane."
+  ],
+  "power": 2
+ },
+ {
+  "id": "coal-spitter",
+  "name": "Coal Spitter",
+  "kind": "npc",
+  "atk": 1,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "amphibian"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "unfocused-strike"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "It Strikes each enemy Space in order, so place it anywhere.",
+   "Best when your opponent has empty Spaces."
+  ],
+  "power": 2
+ },
+ {
+  "id": "sleet-gull",
+  "name": "Sleet Gull",
+  "kind": "npc",
+  "atk": 1,
+  "def": 1,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "air",
+   "storm"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "airborne"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers for 1 Weight each turn.",
+   "Place it opposite a creature with no ATK."
+  ],
+  "power": 3
+ },
+ {
+  "id": "tallow-hound",
+  "name": "Tallow Hound",
+  "kind": "npc",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "last-stand"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Strike whatever stands in front of it.",
+   "At 1 DEF it gains 2 ATK. Finish it fast."
+  ],
+  "power": 3
+ },
+ {
+  "id": "cellar-widow",
+  "name": "Cellar Widow",
+  "kind": "npc",
+  "atk": 1,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 1
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "arachnid"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "entangle"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Stand opposite their highest ATK.",
+   "Its killer hits for half on the next turn."
+  ],
+  "power": 3,
+  "sigil_notes": [
+   "Entangled: the killer's ATK is halved, rounded down, for 1 turn."
+  ]
+ },
+ {
+  "id": "glass-shrike",
+  "name": "Glass Shrike",
+  "kind": "npc",
+  "atk": 2,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "storm",
+   "air"
+  ],
+  "tribes": [
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "diagonal-strike"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "It Strikes to one side, never straight ahead.",
+   "Place it diagonal to a weak creature."
+  ],
+  "power": 4
+ },
+ {
+  "id": "drowned-ox",
+  "name": "Drowned Ox",
+  "kind": "npc",
+  "atk": 1,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "hooved",
+   "undead"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "anchor-down"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Hold the Lane opposite their best creature.",
+   "It cannot be moved, so build around it."
+  ],
+  "power": 4
+ },
+ {
+  "id": "barrow-stag",
+  "name": "Barrow Stag",
+  "kind": "npc",
+  "atk": 1,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 3,
+  "rare": false,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "flag-bearer"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Stand in the middle. Neighbours gain 2 DEF.",
+   "Protect it first. The wall falls with it."
+  ],
+  "power": 4
+ },
+ {
+  "id": "carrion-deacon",
+  "name": "Carrion Deacon",
+  "kind": "npc",
+  "atk": 2,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "avian",
+   "undead"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "stinky"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Stand opposite their highest ATK.",
+   "Its stench takes 1 ATK from that creature."
+  ],
+  "power": 5,
+  "sigil_notes": [
+   "Stench: the creature in the Opposing Space has −1 ATK."
+  ]
+ },
+ {
+  "id": "slag-boar",
+  "name": "Slag Boar",
+  "kind": "npc",
+  "atk": 3,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "fire",
+   "earth"
+  ],
+  "tribes": [
+   "hooved",
+   "mammal"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "vicious"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Charge their strongest blocker.",
+   "Each hit it survives adds 1 ATK."
+  ],
+  "power": 5
+ },
+ {
+  "id": "squall-fox",
+  "name": "Squall Fox",
+  "kind": "npc",
+  "atk": 3,
+  "def": 2,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "storm"
+  ],
+  "tribes": [
+   "canine"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "small",
+  "sigils": [
+   {
+    "id": "sprinter"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "Start in Space 1. It runs right each turn.",
+   "Leave empty Spaces beside it."
+  ],
+  "power": 5
+ },
+ {
+  "id": "rift-crab",
+  "name": "Rift Crab",
+  "kind": "npc",
+  "atk": 2,
+  "def": 6,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 2
+  },
+  "hostility": 4,
+  "rare": false,
+  "class": [
+   "water"
+  ],
+  "tribes": [
+   "crustacean"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "prickly"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Hold one Lane and let them hurt themselves.",
+   "Each Strike on it costs the attacker 1 DEF."
+  ],
+  "power": 6
+ },
+ {
+  "id": "bell-warden",
+  "name": "Bell Warden",
+  "kind": "npc",
+  "atk": 2,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 5,
+  "rare": false,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "undead"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "medium",
+  "sigils": [
+   {
+    "id": "leader"
+   }
+  ],
+  "role": "support",
+  "routine": [
+   "Keep it opposite their weakest creature.",
+   "All its allies have +1 ATK while it lives."
+  ],
+  "power": 6
+ },
+ {
+  "id": "thunder-ram",
+  "name": "Thunder Ram",
+  "kind": "npc",
+  "atk": 4,
+  "def": 3,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 6,
+  "rare": false,
+  "class": [
+   "storm",
+   "air"
+  ],
+  "tribes": [
+   "hooved"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "spurred"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Place it opposite a creature, never an empty Space.",
+   "It gains 1 ATK while something stands there."
+  ],
+  "power": 6
+ },
+ {
+  "id": "root-tyrant",
+  "name": "Root Tyrant",
+  "kind": "npc",
+  "atk": 3,
+  "def": 6,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 5,
+  "rare": true,
+  "class": [
+   "nature"
+  ],
+  "tribes": [
+   "plant"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "pinned-down"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Stand opposite the creature they move most.",
+   "That creature is stuck and Strikes once."
+  ],
+  "power": 7,
+  "sigil_notes": [
+   "Pinned: the creature in the Opposing Space cannot be Repositioned and Strikes only once."
+  ]
+ },
+ {
+  "id": "cliff-harrow",
+  "name": "Cliff Harrow",
+  "kind": "npc",
+  "atk": 3,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 7,
+  "rare": true,
+  "class": [
+   "earth",
+   "air"
+  ],
+  "tribes": [
+   "reptile",
+   "avian"
+  ],
+  "period": [
+   "diurnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "airborne"
+   }
+  ],
+  "role": "artillery",
+  "routine": [
+   "Flies over blockers for 3 Weight.",
+   "Queue it early, so they can prepare."
+  ],
+  "power": 7
+ },
+ {
+  "id": "pale-stalker",
+  "name": "Pale Stalker",
+  "kind": "npc",
+  "atk": 4,
+  "def": 4,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 3
+  },
+  "hostility": 7,
+  "rare": true,
+  "class": [
+   "void"
+  ],
+  "tribes": [
+   "feline"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "large",
+  "sigils": [
+   {
+    "id": "cautious"
+   }
+  ],
+  "role": "skirmisher",
+  "routine": [
+   "It slips to an Adjacent open Lane each turn.",
+   "Keep Spaces empty so it can move."
+  ],
+  "power": 7
+ },
+ {
+  "id": "furnace-mother",
+  "name": "Furnace Mother",
+  "kind": "npc",
+  "atk": 5,
+  "def": 5,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 4
+  },
+  "hostility": 7,
+  "rare": true,
+  "class": [
+   "fire"
+  ],
+  "tribes": [
+   "giant",
+   "fiend"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "huge",
+  "sigils": [
+   {
+    "id": "bloodshed"
+   }
+  ],
+  "role": "brute",
+  "routine": [
+   "Feed it weak creatures to grow it.",
+   "Warn players: each kill adds 1 ATK and 1 DEF."
+  ],
+  "power": 8
+ },
+ {
+  "id": "barrow-giant",
+  "name": "Barrow Giant",
+  "kind": "npc",
+  "atk": 3,
+  "def": 9,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 4
+  },
+  "hostility": 6,
+  "rare": true,
+  "class": [
+   "earth"
+  ],
+  "tribes": [
+   "giant",
+   "undead"
+  ],
+  "period": [
+   "crepuscular"
+  ],
+  "size": "gargantuan",
+  "sigils": [
+   {
+    "id": "regeneration"
+   }
+  ],
+  "role": "defender",
+  "routine": [
+   "Hold the Lane opposite their best creature.",
+   "It Restores 1 DEF each turn. Hit it together."
+  ],
+  "power": 8
+ },
+ {
+  "id": "the-grey-choir",
+  "name": "The Grey Choir",
+  "kind": "npc",
+  "atk": 3,
+  "def": 7,
+  "cost": {
+   "type": "sacrifice",
+   "amount": 4
+  },
+  "hostility": 6,
+  "rare": true,
+  "class": [
+   "storm",
+   "void"
+  ],
+  "tribes": [
+   "undead",
+   "anomaly"
+  ],
+  "period": [
+   "nocturnal"
+  ],
+  "size": "huge",
+  "sigils": [
+   {
+    "id": "idol"
+   }
+  ],
+  "role": "controller",
+  "routine": [
+   "Stand in the middle and weaken everyone.",
+   "All enemy creatures have −1 ATK."
+  ],
+  "power": 8,
+  "sigil_notes": [
+   "Dread: all enemy creatures have −1 ATK while this is in play."
+  ]
+ }
+]

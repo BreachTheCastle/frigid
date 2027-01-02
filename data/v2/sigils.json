@@ -1,0 +1,4290 @@
+[
+ {
+  "id": "ambush",
+  "name": "Ambush",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "The first Strike after you play this creature deals double damage.",
+  "trigger": "This creature makes its first [[strike]] after you play it",
+  "effect": "That [[strike]] deals double damage.",
+  "limit": "Once per combat.",
+  "notes": [
+   "If it [[strike|Strikes]] several [[space|Spaces]], only the first Strike is doubled.",
+   "A [[strike]] is doubled only once. Being [[strong-against]] the target adds nothing more."
+  ]
+ },
+ {
+  "id": "alert",
+  "name": "Alert",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+1 ATK while an enemy creature is Opposing.",
+  "trigger": "An enemy creature is [[opposing]]",
+  "effect": "This creature has +1 [[atk]].",
+  "notes": [
+   "[[terrain]] and [[corpse|Corpses]] do not count.",
+   "Spurred is different. It needs an enemy with more [[atk]], and it gives more."
+  ]
+ },
+ {
+  "id": "aggravating",
+  "name": "Aggravating",
+  "power": 1,
+  "color": "red",
+  "group": "offensive",
+  "short": "Enemy creatures have +1 ATK while this creature is in play.",
+  "target": "All enemy creatures",
+  "effect": "Enemy creatures have +1 [[atk]].",
+  "duration": "While this creature is in play.",
+  "notes": [
+   "This is a drawback. It makes a card cheaper, not better."
+  ]
+ },
+ {
+  "id": "allure",
+  "name": "Allure",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "At the start of your turn, pull an enemy creature into the empty Opposing Space.",
+  "trigger": "The start of your turn, if the [[opposing]] [[space]] is empty",
+  "target": "One enemy creature next to the [[opposing]] [[space]], chosen by you",
+  "effect": "Move the target into the [[opposing]] [[space]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "If there is no such creature, nothing happens.",
+   "Tug does this once, when you play the card. Allure can do it every turn."
+  ]
+ },
+ {
+  "id": "bloodshed",
+  "name": "Bloodshed",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Each kill gives this creature +1 ATK and +1 DEF, up to +3 each.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "effect": "It gains +1 [[atk]] and +1 [[def]].",
+  "duration": "Until combat ends.",
+  "limit": "At most +3 [[atk]] and +3 [[def]] in one combat."
+ },
+ {
+  "id": "bifurcated-strike",
+  "name": "Bifurcated Strike",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the 2 Spaces beside the Opposing Space, not the one ahead.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The [[space|Spaces]] to the left and right of the [[opposing]] Space",
+  "effect": "[[strike]] both targets at full [[atk]]. Do not Strike the [[opposing]] [[space]].",
+  "notes": [
+   "In [[space]] 1 or 4, one of the two [[strike|Strikes]] is lost.",
+   "A [[strike]] into an empty [[space]] is a [[direct-strike]]."
+  ]
+ },
+ {
+  "id": "bisection",
+  "name": "Bisection",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Kill a creature to get 2 Conjured copies with 0 ATK and half its DEF.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "effect": "Put 2 [[conjured]] copies of the dead creature in your [[hand]]. They are free, have 0 [[atk]], and have half its printed [[def]], rounded up.",
+  "limit": "Once per combat. Copies have no Purple [[sigil|Sigils]].",
+  "notes": [
+   "If the dead creature had Fatal Flank, you get the cards it would create instead of copies."
+  ]
+ },
+ {
+  "id": "bombardier",
+  "name": "Bombardier",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Each turn it bombs one Space: an enemy Space, then one of yours, in order.",
+  "trigger": "The end of your turn",
+  "target": "One [[space]], in a fixed order",
+  "effect": "A creature in the target Space takes 4 damage. The order is enemy Space 1, your Space 1, enemy Space 2, your Space 2, and so on.",
+  "limit": "Once per turn.",
+  "notes": [
+   "This creature can hit itself.",
+   "If no creature is there, nothing happens.",
+   "This is not a [[strike]], so it causes no [[overflow]].",
+   "Start with enemy Space 1 in each combat. After your Space 4, start again."
+  ]
+ },
+ {
+  "id": "blood-sucker",
+  "name": "Blood Sucker",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Attach it beside a host. The host drains 1 DEF from each creature it damages.",
+  "trigger": "You play this creature in a [[space]] [[adjacent]] to one of your creatures",
+  "target": "That creature, now the host",
+  "effect": "The host gains this [[sigil]]. Each time a [[strike]] by the host damages a creature, that creature loses 1 more [[def]] and the host gains 1 DEF.",
+  "duration": "Until the host or this creature leaves play.",
+  "limit": "The host can gain at most +3 [[def]] this way in one combat.",
+  "notes": [
+   "You cannot play this creature without a host beside it.",
+   "If the host [[die-creature]], this creature Dies too. Together they leave one [[corpse]] with 2 [[def]].",
+   "Only the host drains [[def]], not this card."
+  ]
+ },
+ {
+  "id": "bully",
+  "name": "Bully",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the weakest enemy creature, wherever it is.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The enemy creature with the lowest [[atk]] and [[def]] added together",
+  "effect": "[[strike]] the target instead of the [[opposing]] [[space]].",
+  "notes": [
+   "If there is a tie, you choose.",
+   "If there is no enemy creature, it [[strike|Strikes]] the [[opposing]] [[space]].",
+   "Trophy Hunter does the opposite."
+  ]
+ },
+ {
+  "id": "commander",
+  "name": "Commander",
+  "power": 7,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Once per turn, when this creature is Struck, your Adjacent creatures Strike the attacker.",
+  "trigger": "A creature [[strike|Strikes]] this creature",
+  "target": "The attacker",
+  "effect": "Your [[adjacent]] creatures each [[strike]] the target once.",
+  "limit": "Once per turn.",
+  "notes": [
+   "It works even if this creature [[die-creature]] from the [[strike]].",
+   "Return [[strike]] is different. There, this creature Strikes back alone."
+  ]
+ },
+ {
+  "id": "curse",
+  "name": "Curse",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Before its Strike deals damage, your opponent chooses a curse for the target.",
+  "trigger": "This creature [[strike|Strikes]] a creature, before damage",
+  "target": "The creature it [[strike|Strikes]]",
+  "effect": "Your opponent chooses 1. **Weak:** its [[atk]] becomes 0. **Frail:** its [[def]] becomes 1. **Empty:** it loses all [[sigil|Sigils]].",
+  "duration": "Until combat ends.",
+  "notes": [
+   "After the curse, the [[strike]] deals its damage as normal.",
+   "[[terrain]] cannot be cursed.",
+   "They cannot choose a curse that changes nothing."
+  ]
+ },
+ {
+  "id": "clawing-hand",
+  "name": "Clawing Hand",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "The attacker takes damage equal to the number of cards in your Hand, up to 4.",
+  "trigger": "A creature [[strike|Strikes]] this creature",
+  "effect": "The attacker takes 1 damage for each card in your [[hand]].",
+  "limit": "At most 4 damage each time.",
+  "notes": [
+   "Count your [[hand]] when the [[strike]] lands."
+  ]
+ },
+ {
+  "id": "cleaving",
+  "name": "Cleaving",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "A creature that lives through this Strike is cut into 2 halves.",
+  "trigger": "This creature’s [[strike]] damages a creature and it survives",
+  "target": "That creature",
+  "effect": "Halve its [[atk]] and [[def]], rounded up. Then put a [[conjured]] second half with the same numbers in the [[space]] to its right.",
+  "duration": "Until combat ends.",
+  "limit": "Once per combat for each creature.",
+  "notes": [
+   "You choose which half gets each [[sigil]]. No Sigil is copied.",
+   "If the [[space]] to the right is full or off the board, the second half is lost.",
+   "[[def]] is halved after the damage."
+  ]
+ },
+ {
+  "id": "conductor",
+  "name": "Conductor",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Over 3 turns, lends half its ATK to more and more creatures, then stops.",
+  "trigger": "You play this creature",
+  "effect": "Other creatures gain half this creature’s [[atk]], rounded up. Turn 1: your [[adjacent]] creatures. Turn 2: all your creatures, with the bonus doubled. Turn 3: every creature in play, doubled again.",
+  "duration": "Your next 3 turns, starting with this one. It ends if this creature leaves play.",
+  "limit": "Once per combat. The bonus is never more than +4 [[atk]].",
+  "notes": [
+   "Each turn’s bonus replaces the last one. Do not add them.",
+   "Turn 3 helps enemy creatures too, so win before they use it."
+  ]
+ },
+ {
+  "id": "center-strike",
+  "name": "Center Strike",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the 2 middle enemy Spaces, wherever it stands.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "Enemy [[space|Spaces]] 2 and 3",
+  "effect": "[[strike]] both targets at full [[atk]].",
+  "notes": [
+   "It never [[strike|Strikes]] [[space|Spaces]] 1 or 4. Bifurcated Strike moves with its creature, but this does not."
+  ]
+ },
+ {
+  "id": "calculated-strike",
+  "name": "Calculated Strike",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "You choose which of 3 enemy Spaces it Strikes.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The [[opposing]] [[space]], or the Space to its left or right",
+  "effect": "[[strike]] one target of your choice.",
+  "notes": [
+   "It may [[strike]] an empty [[space]], which is a [[direct-strike]]."
+  ]
+ },
+ {
+  "id": "collateral-damage",
+  "name": "Collateral Damage",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "At the end of your turn, the nearest other card takes 4 damage.",
+  "trigger": "The end of your turn",
+  "target": "The nearest other card, yours or the enemy’s",
+  "effect": "The target takes 4 damage.",
+  "limit": "Once per turn.",
+  "notes": [
+   "Your [[adjacent]] cards are nearest. If you have two, you choose.",
+   "If you have no [[adjacent]] card, the [[opposing]] card is nearest. If there is none, nothing happens.",
+   "This is not a [[strike]], so it causes no [[overflow]]."
+  ]
+ },
+ {
+  "id": "diagonal-strike",
+  "name": "Diagonal Strike",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes one Space beside the Opposing Space, never the one ahead.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The [[space]] to the left or right of the [[opposing]] Space",
+  "effect": "[[strike]] the target that holds a creature. If both or neither do, you choose.",
+  "notes": [
+   "A [[space]] off the board cannot be picked."
+  ]
+ },
+ {
+  "id": "double-tap",
+  "name": "Double Tap",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Once per turn, it joins another of your creatures in Striking an enemy.",
+  "trigger": "Another of your creatures [[strike|Strikes]] an enemy creature",
+  "target": "That enemy creature",
+  "effect": "This creature also [[strike|Strikes]] the target once.",
+  "limit": "Once per turn.",
+  "notes": [
+   "If the target already [[die-creature|Died]], this is lost.",
+   "It still makes its normal [[strike]]."
+  ]
+ },
+ {
+  "id": "doomed",
+  "name": "Doomed",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "When you are On the Brink, it turns into its stronger form.",
+  "trigger": "The end of your turn, while you are [[brink]]",
+  "effect": "Replace this creature with {x}. It has full [[def]] and no damage.",
+  "duration": "Until combat ends.",
+  "limit": "Once per combat.",
+  "param": "form"
+ },
+ {
+  "id": "defiler",
+  "name": "Defiler",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Keep 1 Corpse, then Sacrifice it for this creature to gain its old DEF.",
+  "trigger": "The start of your turn, while this creature is in your [[hand]]",
+  "effect": "You may leave 1 of your [[corpse|Corpses]] in play this turn. You may [[sacrifice]] it to play this creature: it counts as 1 and gives this creature the dead card’s printed [[def]].",
+  "duration": "Until combat ends.",
+  "limit": "One [[corpse]] for each Defiler. At most +3 [[def]].",
+  "notes": [
+   "You still gain only 1 [[bone]] for that [[corpse]].",
+   "If you do not use the [[corpse]], remove it at the end of your turn."
+  ]
+ },
+ {
+  "id": "enemy-lines",
+  "name": "Enemy Lines",
+  "power": 7,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes every enemy Space except the Opposing one.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The 3 enemy [[space|Spaces]] that are not [[opposing]]",
+  "effect": "[[strike]] each target at full [[atk]].",
+  "notes": [
+   "It always makes 3 [[strike|Strikes]]. An enemy in the [[opposing]] [[space]] is safe from it."
+  ]
+ },
+ {
+  "id": "eager",
+  "name": "Eager",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+2 ATK on the turn you play it.",
+  "trigger": "You play this creature",
+  "effect": "This creature has +2 [[atk]].",
+  "duration": "Until the end of that turn.",
+  "limit": "Once per combat.",
+  "notes": [
+   "Ambush doubles one [[strike]]. Eager adds to every Strike that turn."
+  ]
+ },
+ {
+  "id": "exchanger",
+  "name": "Exchanger",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "After it Strikes a creature and both live, they trade sides.",
+  "trigger": "This creature [[strike|Strikes]] the [[opposing]] creature and both survive",
+  "target": "The [[opposing]] creature",
+  "effect": "This creature and the target swap [[space|Spaces]] and sides. Each now fights for the other player.",
+  "duration": "Until combat ends. Then each card goes back to its owner.",
+  "limit": "Once per combat, whoever controls it."
+ },
+ {
+  "id": "executioner",
+  "name": "Executioner",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Double damage against Bloodied creatures.",
+  "trigger": "This creature [[strike|Strikes]] a [[bloodied]] creature",
+  "effect": "The [[strike]] deals double damage.",
+  "notes": [
+   "Check if the target is [[bloodied]] before the [[strike]] deals damage.",
+   "A [[strike]] is doubled only once."
+  ]
+ },
+ {
+  "id": "exploding-shards",
+  "name": "Exploding Shards",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Once per turn, when it takes damage, cards around it take 2 damage.",
+  "trigger": "This creature takes damage",
+  "target": "Your [[adjacent]] cards and the [[opposing]] card",
+  "effect": "Each target takes 2 damage.",
+  "limit": "Once per turn.",
+  "notes": [
+   "It works even if this creature [[die-creature]].",
+   "It hurts your own cards."
+  ]
+ },
+ {
+  "id": "feast",
+  "name": "Feast",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Double damage while this creature has full DEF.",
+  "trigger": "This creature has full [[def]]",
+  "effect": "Its [[strike|Strikes]] deal double damage.",
+  "notes": [
+   "Healing it back to full turns this on again.",
+   "A [[strike]] is doubled only once."
+  ]
+ },
+ {
+  "id": "grudge",
+  "name": "Grudge",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "If Struck on the enemy’s turn, its next Strike has +2 ATK.",
+  "trigger": "This creature was [[strike|Struck]] during the enemy’s last turn",
+  "effect": "Its next [[strike]] has +2 [[atk]].",
+  "duration": "Until the end of your turn.",
+  "notes": [
+   "Being [[strike|Struck]] more than once still gives only +2."
+  ]
+ },
+ {
+  "id": "heart-swap",
+  "name": "Heart Swap",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "When you play it, every creature in play swaps its ATK and DEF.",
+  "trigger": "You play this creature",
+  "target": "All creatures in play, on both sides, including this one",
+  "effect": "Swap the [[atk]] and [[def]] of each target. A DEF of 0 becomes 1 instead.",
+  "duration": "Until combat ends.",
+  "limit": "Once per combat.",
+  "notes": [
+   "[[terrain]] and [[corpse|Corpses]] are not changed.",
+   "Creatures with [[sigil:stubborn|Stubborn]] are not changed."
+  ]
+ },
+ {
+  "id": "hunter",
+  "name": "Hunter",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "+2 ATK while a creature of the named Tribe is Opposing.",
+  "trigger": "A creature of the named [[tribe]] is [[opposing]]",
+  "effect": "This creature has +2 [[atk]] while a {x} is [[opposing]].",
+  "notes": [
+   "With [[strike|Strikes]] at other [[space|Spaces]], it still looks only at the [[opposing]] creature."
+  ],
+  "param": "tribe"
+ },
+ {
+  "id": "idol",
+  "name": "Idol",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Enemy creatures have -1 ATK. Two Idols do not add up.",
+  "target": "All enemy creatures",
+  "effect": "Enemy creatures have -1 [[atk]].",
+  "duration": "While this creature is in play.",
+  "limit": "An enemy creature loses at most 1 [[atk]] to Idol, however many you have.",
+  "notes": [
+   "[[atk]] never goes below 0."
+  ]
+ },
+ {
+  "id": "incontinent",
+  "name": "Incontinent",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Once per combat, it dodges right and leaves a Mess to take the Strike.",
+  "trigger": "This creature would be [[strike|Struck]]",
+  "effect": "Move this creature 1 [[space]] to the right. Leave a [[item:mess|Mess]], a [[conjured]] 0 [[atk]] / 1 [[def]] [[terrain]] card, to take the [[strike]].",
+  "limit": "Once per combat.",
+  "notes": [
+   "It needs an empty [[space]] on its right. Without one, nothing happens.",
+   "A creature that [[strike|Strikes]] the Mess has -1 [[atk]] until the end of its next turn.",
+   "Loose Tail leaves a sturdier card, but has no penalty for the attacker."
+  ]
+ },
+ {
+  "id": "improvised-weapon",
+  "name": "Improvised Weapon",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Break your Adjacent Terrain. Next turn its ATK is 2 + that card’s DEF, up to 6.",
+  "trigger": "You play this creature",
+  "target": "One of your [[terrain]] cards [[adjacent]] to this creature",
+  "effect": "You may destroy the target. On your next turn, this creature’s [[atk]] becomes 2 + the [[def]] the card had left.",
+  "duration": "Until the end of your next turn.",
+  "limit": "Once per combat. [[atk]] becomes 6 at most."
+ },
+ {
+  "id": "in-sync",
+  "name": "In Sync",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Its ATK equals the highest ATK among other creatures, up to 6.",
+  "effect": "This creature’s [[atk]] becomes the highest ATK among all other creatures in play.",
+  "duration": "While this creature is in play.",
+  "limit": "[[atk]] becomes 6 at most.",
+  "notes": [
+   "Ignore other creatures with In Sync.",
+   "If its own [[atk]] is higher, keep that."
+  ]
+ },
+ {
+  "id": "ignition",
+  "name": "Ignition",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Creatures that live through its Strike start Burning.",
+  "trigger": "This creature’s [[strike]] damages a creature and it survives",
+  "target": "That creature",
+  "effect": "The target starts [[burning]].",
+  "notes": [
+   "It cannot set creatures with [[sigil:stone|Stone]] on fire."
+  ]
+ },
+ {
+  "id": "mauler",
+  "name": "Mauler",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Its Overflow skips the Queue, and armor cannot reduce it.",
+  "trigger": "This creature’s [[strike]] causes [[overflow]]",
+  "effect": "The [[overflow]] skips the [[queue]] and adds [[weight]] to the enemy. Armor cannot reduce it."
+ },
+ {
+  "id": "marcescent",
+  "name": "Marcescent",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When it kills a creature, it gains that creature’s ATK, up to +4 in total.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "effect": "It gains [[atk]] equal to the dead creature’s ATK.",
+  "duration": "Until combat ends.",
+  "limit": "At most +4 [[atk]] in one combat.",
+  "notes": [
+   "Use the [[atk]] the creature had when it [[die-creature|Died]]. Bloodshed grows slower, but also adds [[def]]."
+  ]
+ },
+ {
+  "id": "opportunistic",
+  "name": "Opportunistic",
+  "power": 1,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+1 ATK against an Opposing card that cannot Strike.",
+  "trigger": "The [[opposing]] card has 0 [[atk]], is [[stunned]] or is [[submerged]]",
+  "effect": "This creature has +1 [[atk]].",
+  "notes": [
+   "[[terrain]] and [[corpse|Corpses]] have 0 [[atk]], so they count.",
+   "An enemy that can [[strike]], but aims at another [[space]], does not count."
+  ]
+ },
+ {
+  "id": "omni-strike",
+  "name": "Omni-Strike",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Strikes every enemy creature, or Strikes directly if there are none.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "All enemy creatures",
+  "effect": "[[strike]] each target once at full [[atk]]. If there are none, make one [[direct-strike]].",
+  "notes": [
+   "It skips empty [[space|Spaces]], so it never makes more than one [[direct-strike]]. Pinnacle [[strike]] does not skip them."
+  ]
+ },
+ {
+  "id": "overpower",
+  "name": "Overpower",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Creatures with less DEF than this creature cannot hurt it with Strikes.",
+  "trigger": "A creature with less [[def]] than this creature [[strike|Strikes]] it",
+  "effect": "That [[strike]] deals no damage to this creature.",
+  "notes": [
+   "Compare the [[def]] both have left at that moment.",
+   "Weapons, items, [[poisoned]] and [[burning]] still hurt it."
+  ]
+ },
+ {
+  "id": "painful-presence",
+  "name": "Painful Presence",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "At the end of your turn, every creature around it takes 1 damage.",
+  "trigger": "The end of your turn",
+  "target": "Your [[adjacent]] creatures, and enemy creatures in the [[opposing]] [[space]] and the Spaces beside it",
+  "effect": "Each target takes 1 damage.",
+  "limit": "Once per turn.",
+  "notes": [
+   "It hurts your own creatures. Place it at an edge or beside empty [[space|Spaces]]."
+  ]
+ },
+ {
+  "id": "pack-tactics",
+  "name": "Pack Tactics",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+1 ATK and +1 DEF for each other ally with this Sigil, up to +2 each.",
+  "target": "Your other creatures in play with Pack Tactics",
+  "effect": "This creature has +1 [[atk]] and +1 [[def]] for each target.",
+  "limit": "At most +2 [[atk]] and +2 [[def]].",
+  "notes": [
+   "When an ally leaves, the bonus goes too. This cannot take [[def]] below 1."
+  ]
+ },
+ {
+  "id": "piercing",
+  "name": "Piercing",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Its Strike also hits the Queued card behind, or adds 1 Weight if there is none.",
+  "trigger": "This creature [[strike|Strikes]] a card",
+  "effect": "A [[queue|Queued]] card behind the target takes the same damage. If there is none, the enemy takes 1 [[weight]].",
+  "limit": "The 1 [[weight]] happens once per turn.",
+  "notes": [
+   "The extra damage is not [[overflow]]. Real Overflow is still worked out as normal.",
+   "It cannot hit cards on its own side."
+  ]
+ },
+ {
+  "id": "point-nemo",
+  "name": "Point Nemo",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When you play it, every creature goes underwater between turns for 2 Rounds.",
+  "trigger": "You play this creature",
+  "target": "All creatures in play, on both sides",
+  "effect": "Each target gains [[sigil:waterborne|Waterborne]].",
+  "duration": "2 [[round|Rounds]].",
+  "limit": "Once per combat.",
+  "notes": [
+   "Creatures played later do not gain it. With everyone [[submerged]], [[strike|Strikes]] hit the players, so count your [[weight]] first."
+  ]
+ },
+ {
+  "id": "propagation",
+  "name": "Propagation",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Kill a creature to create a set card beside this one.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "target": "One empty [[space]] [[adjacent]] to this creature",
+  "effect": "Create a [[conjured]] {x} in the target [[space]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "If both [[space|Spaces]] are full, nothing is created."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "poisonous",
+  "name": "Poisonous",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Whoever kills this creature is Poisoned for the number of turns shown.",
+  "trigger": "This creature [[die-creature]] from a creature’s [[strike]]",
+  "target": "The attacker",
+  "effect": "The attacker is [[poisoned]] for {x} turns.",
+  "notes": [
+   "Creatures with [[sigil:stone|Stone]] or [[sigil:poison-resistant|Poison Resistant]] are safe.",
+   "Poison does not add up. The longer one counts."
+  ],
+  "param": "turns"
+ },
+ {
+  "id": "preemptive-strike",
+  "name": "Preemptive Strike",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes once at the moment it enters play.",
+  "trigger": "This creature enters play, or transforms into a form with this [[sigil]]",
+  "effect": "It [[strike|Strikes]] once at once. It can still Strike in your Attack step.",
+  "limit": "Once per combat.",
+  "notes": [
+   "Eager and Ambush make a normal [[strike]] bigger. This adds a Strike."
+  ]
+ },
+ {
+  "id": "pinnacle-strike",
+  "name": "Pinnacle Strike",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Strikes all 4 enemy Spaces. Only its first Direct Strike deals full Weight.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "All 4 enemy [[space|Spaces]]",
+  "effect": "[[strike]] each target. After the first [[direct-strike]], each further one that turn adds only 1 [[weight]].",
+  "notes": [
+   "[[strike|Strikes]] against cards always use full [[atk]]."
+  ]
+ },
+ {
+  "id": "quickdraw",
+  "name": "Quickdraw",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Starts each combat in play, but Stunned.",
+  "trigger": "Combat starts, before opening Hands",
+  "effect": "Move this creature from your [[deck]] to an empty [[space]] on your side, for free. Your opponent chooses the Space. It starts [[stunned]].",
+  "limit": "One Quickdraw creature on each side per combat.",
+  "notes": [
+   "Drop needs the card in your opening [[hand]]. Quickdraw always works."
+  ]
+ },
+ {
+  "id": "return-strike",
+  "name": "Return Strike",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When Struck, it Strikes the attacker back.",
+  "trigger": "A creature [[strike|Strikes]] this creature and it survives",
+  "target": "The attacker",
+  "effect": "It [[strike|Strikes]] the target once.",
+  "notes": [
+   "It works once in a Chain, so two of these cards cannot go on forever.",
+   "It reaches the attacker in any [[space]]."
+  ]
+ },
+ {
+  "id": "recall",
+  "name": "Recall",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "+1 ATK against Tribes it has killed or been hurt by this combat.",
+  "trigger": "This creature kills a creature, or a creature damages it",
+  "effect": "It remembers that creature’s [[tribe|Tribes]]. It has +1 [[atk]] when it [[strike|Strikes]] a creature of a remembered Tribe.",
+  "duration": "Until combat ends, even if this card returns to your [[hand]].",
+  "limit": "At most +1 [[atk]].",
+  "notes": [
+   "It also counts creatures with the same name. The bonus does not add up."
+  ]
+ },
+ {
+  "id": "ranger",
+  "name": "Ranger",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "When you play it, one enemy creature of your choice takes 5 damage.",
+  "trigger": "You play this creature",
+  "target": "One enemy creature in play",
+  "effect": "The target takes 5 damage.",
+  "limit": "Once per combat.",
+  "notes": [
+   "This is not a [[strike]]. It causes no [[overflow]], and it cannot hit a [[submerged]] or [[queue|Queued]] card."
+  ]
+ },
+ {
+  "id": "rupture",
+  "name": "Rupture",
+  "power": 8,
+  "color": "purple",
+  "group": "offensive",
+  "short": "Damaging a creature also adds half that damage to the enemy as Weight.",
+  "trigger": "This creature’s [[strike]] damages a creature",
+  "effect": "The enemy takes [[weight]] equal to half the damage dealt, rounded down.",
+  "limit": "Once for each [[strike]].",
+  "notes": [
+   "Count only the [[def]] the creature lost. [[overflow]] is added as normal.",
+   "Armor can reduce this [[weight]]."
+  ]
+ },
+ {
+  "id": "reflective",
+  "name": "Reflective",
+  "power": 6,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "While a creature is Opposing, this one adds that creature’s printed ATK to its own.",
+  "trigger": "An enemy creature is [[opposing]]",
+  "target": "That creature",
+  "effect": "This creature gains [[atk]] equal to the target’s printed ATK.",
+  "duration": "While it is [[opposing]].",
+  "limit": "At most +5 [[atk]].",
+  "notes": [
+   "Bonuses from [[sigil|Sigils]] do not count. A printed “?” counts as 0."
+  ]
+ },
+ {
+  "id": "savage-ritual",
+  "name": "Savage Ritual",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes once more as you Sacrifice it.",
+  "trigger": "You [[sacrifice]] this creature",
+  "effect": "It [[strike|Strikes]] once before it leaves play.",
+  "limit": "Once per combat.",
+  "notes": [
+   "The [[strike]] happens before the new card arrives."
+  ]
+ },
+ {
+  "id": "stinky",
+  "name": "Stinky",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "The Opposing creature has -1 ATK.",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "The target has -1 [[atk]].",
+  "duration": "While it is [[opposing]].",
+  "notes": [
+   "It adds to Idol. [[atk]] never goes below 0."
+  ]
+ },
+ {
+  "id": "sanguine",
+  "name": "Sanguine",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Once per turn, gains +1 ATK when you Sacrifice a creature, up to +3.",
+  "trigger": "You [[sacrifice]] another creature",
+  "effect": "This creature gains +1 [[atk]].",
+  "duration": "Until combat ends.",
+  "limit": "Once per turn, and at most +3 [[atk]] in one combat."
+ },
+ {
+  "id": "scavenger",
+  "name": "Scavenger",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Each kill gives 1 Bone. Its third kill in a combat gives a Find card instead.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "effect": "Gain 1 [[bone]]. On its third kill in a combat, draw 1 Find card instead. If you have not used it when combat ends, it is gone.",
+  "limit": "One Find card per combat",
+  "notes": [
+   "Find cards are the 20 small items marked “Find”. Shuffle them together."
+  ]
+ },
+ {
+  "id": "sharp-bones",
+  "name": "Sharp Bones",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "The attacker takes damage equal to half your Bones, up to 3.",
+  "trigger": "A creature [[strike|Strikes]] this creature",
+  "effect": "The attacker takes 1 damage for every 2 [[bone|Bones]] you have, rounded down.",
+  "limit": "At most 3 damage each time.",
+  "notes": [
+   "You do not spend the [[bone|Bones]]."
+  ]
+ },
+ {
+  "id": "stun",
+  "name": "Stun",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Creatures it Strikes are Stunned.",
+  "trigger": "This creature’s [[strike]] hits a creature",
+  "target": "That creature",
+  "effect": "The target is [[stunned]].",
+  "notes": [
+   "A creature that was just [[stunned]] has one free turn before it can be Stunned again."
+  ]
+ },
+ {
+  "id": "siphon",
+  "name": "Siphon",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Takes up to 3 ATK from the creature on its left.",
+  "target": "Your creature in the [[space]] to the left",
+  "effect": "The target loses up to 3 [[atk]]. This creature gains the same amount.",
+  "duration": "While they stay side by side.",
+  "limit": "At most 3 [[atk]].",
+  "notes": [
+   "If you have a row of these, work them out from left to right."
+  ]
+ },
+ {
+  "id": "solitary",
+  "name": "Solitary",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+1 ATK for each empty Space on your side.",
+  "target": "Empty [[space|Spaces]] on your side",
+  "effect": "This creature has +1 [[atk]] for each target.",
+  "notes": [
+   "A [[space]] with [[terrain]], a [[corpse]] or a [[submerged]] creature is not empty for this. The most you can get is +3."
+  ]
+ },
+ {
+  "id": "spurred",
+  "name": "Spurred",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "+2 ATK while the Opposing creature has more ATK than this one.",
+  "trigger": "An enemy creature with higher [[atk]] is [[opposing]]",
+  "effect": "This creature has +2 [[atk]].",
+  "notes": [
+   "Compare [[atk]] without the bonus from Spurred. Alert works on any enemy creature, but gives only +1."
+  ]
+ },
+ {
+  "id": "snapshot",
+  "name": "Snapshot",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Records the board when played. When this Dies, part of it comes back.",
+  "trigger": "This creature [[die-creature]] from damage",
+  "target": "Creatures that were in play when you played this card",
+  "effect": "Each recorded creature still in play gets its recorded [[atk]] and [[def]] back. Then each side may return 1 recorded creature that [[die-creature|Died]] to its recorded [[space]], if that is empty.",
+  "limit": "Once per combat.",
+  "notes": [
+   "Write down the [[space]], [[atk]] and [[def]] of each creature when you play this card.",
+   "It does not return itself, or creatures you [[sacrifice|Sacrificed]] or Hammered.",
+   "[[weight]], [[bone|Bones]], Hands and items do not go back."
+  ]
+ },
+ {
+  "id": "swooping-strike",
+  "name": "Swooping Strike",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes twice: first over blockers for 1, then a normal Strike.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "effect": "First make a [[strike]] that flies over cards like [[sigil:airborne|Airborne]] and deals 1 damage. Then make the normal Strike.",
+  "notes": [
+   "A creature with [[sigil:mighty-leap|Mighty Leap]] can stop the first [[strike]]."
+  ]
+ },
+ {
+  "id": "sweeping-strike",
+  "name": "Sweeping Strike",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the rightmost enemy creature. Overflow runs to the left.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The enemy creature in the highest-numbered [[space]]",
+  "effect": "[[strike]] the target. [[overflow]] hits the next enemy card to its left, and so on.",
+  "notes": [
+   "[[overflow]] left after the last card adds [[weight]] to the enemy. It skips the [[queue]].",
+   "If there is no enemy creature, it [[strike|Strikes]] the [[opposing]] [[space]]."
+  ]
+ },
+ {
+  "id": "toxic",
+  "name": "Toxic",
+  "power": 7,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When Struck and alive, the attacker takes 4 damage. Once per turn.",
+  "trigger": "A creature [[strike|Strikes]] this creature and it survives",
+  "target": "The attacker",
+  "effect": "The target takes 4 damage.",
+  "limit": "Once per turn.",
+  "notes": [
+   "Creatures with [[sigil:stone|Stone]] or [[sigil:poison-resistant|Poison Resistant]] are safe."
+  ]
+ },
+ {
+  "id": "telepathic",
+  "name": "Telepathic",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Your creatures all Strike the strongest enemy creature.",
+  "trigger": "Your creatures [[strike]]",
+  "target": "The enemy creature with the highest [[atk]] and [[def]] added together",
+  "effect": "Your creatures [[strike]] the target instead of the [[opposing]] [[space]].",
+  "duration": "While this creature is in play.",
+  "notes": [
+   "If there is a tie, you choose.",
+   "If the target [[die-creature]], the next creature picks a new one. With no enemy creature, they [[strike]] as normal.",
+   "For a creature with several [[strike|Strikes]], only the first is moved. [[sigil:airborne|Airborne]] creatures ignore this."
+  ]
+ },
+ {
+  "id": "turn-to-terrain",
+  "name": "Turn To Terrain",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Once per combat, turn the Opposing creature into a Terrain card.",
+  "trigger": "The end of your turn, if an enemy creature is [[opposing]]",
+  "target": "The [[opposing]] creature",
+  "effect": "Turn the target into {x}.",
+  "duration": "Until the [[terrain]] is destroyed or combat ends.",
+  "limit": "Once per combat.",
+  "notes": [
+   "When the [[terrain]] is destroyed, the creature goes to its owner’s [[discard]]. It leaves no [[corpse]].",
+   "After combat the creature goes back to its owner’s [[deck]]. It is not [[lost]]."
+  ],
+  "param": "terrain"
+ },
+ {
+  "id": "trapjaw",
+  "name": "Trapjaw",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Strikes twice: once to the left and once to the right, or ahead if those are empty.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The [[space]] to the left of the [[opposing]] Space, then the one to its right",
+  "effect": "[[strike]] each target once at full [[atk]]. If a target [[space]] holds no card, Strike the [[opposing]] Space instead.",
+  "notes": [
+   "A [[space]] off the board counts as holding no card."
+  ]
+ },
+ {
+  "id": "tempting-target",
+  "name": "Tempting Target",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Takes Strikes aimed at your cards beside it.",
+  "trigger": "An enemy creature would [[strike]] one of your cards [[adjacent]] to this creature",
+  "effect": "The [[strike]] hits this creature instead.",
+  "notes": [
+   "[[direct-strike|Direct Strikes]] and [[sigil:airborne|Airborne]] [[strike|Strikes]] are not moved.",
+   "If two of these could take the [[strike]], you choose one. A Strike is moved only once."
+  ]
+ },
+ {
+  "id": "the-train",
+  "name": "The Train",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "When you play it, every creature in play takes 4 damage, this one too.",
+  "trigger": "You play this creature",
+  "target": "All creatures in play, on both sides, including this one",
+  "effect": "Each target takes 4 damage. Creatures that [[die-creature|Die]] this way leave no [[corpse]] and give no [[bone|Bones]].",
+  "limit": "Once per combat."
+ },
+ {
+  "id": "trample",
+  "name": "Trample",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Its Overflow hits a creature beside the target instead.",
+  "trigger": "This creature’s [[strike]] causes [[overflow]]",
+  "target": "One enemy creature next to the [[space]] it [[strike|Struck]], chosen by you",
+  "effect": "The [[overflow]] hits the target instead of the [[queue]] and the owner.",
+  "notes": [
+   "If there is no such creature, [[overflow]] works as normal. Damage left after the second creature is lost."
+  ]
+ },
+ {
+  "id": "trophy-hunter",
+  "name": "Trophy Hunter",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the strongest enemy creature, wherever it is.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The enemy creature with the highest [[atk]] and [[def]] added together",
+  "effect": "[[strike]] the target instead of the [[opposing]] [[space]].",
+  "notes": [
+   "If there is a tie, you choose.",
+   "If there is no enemy creature, it [[strike|Strikes]] the [[opposing]] [[space]]."
+  ]
+ },
+ {
+  "id": "tug",
+  "name": "Tug",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When you play it, pull an enemy card into the empty Opposing Space.",
+  "trigger": "You play this creature and the [[opposing]] [[space]] is empty",
+  "target": "The [[queue|Queued]] card in that Lane. If there is none, one enemy creature next to the [[opposing]] [[space]]",
+  "effect": "Move the target into the [[opposing]] [[space]].",
+  "limit": "Once per combat.",
+  "notes": [
+   "Allure can do this each turn, but never pulls from the [[queue]]."
+  ]
+ },
+ {
+  "id": "toss",
+  "name": "Toss",
+  "power": 5,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Instead of dealing damage, throws the creature back to its owner’s Hand.",
+  "trigger": "This creature [[strike|Strikes]] a creature",
+  "target": "That creature",
+  "effect": "Return the target to its owner’s [[hand]] instead of dealing damage.",
+  "limit": "Each enemy card can be Tossed once per combat. After that, [[strike]] it as normal.",
+  "notes": [
+   "Damage and bonuses on the card are gone. [[fodder]] goes back to the Pool.",
+   "An NPC has no [[hand]]. Its card goes to an empty place in the [[queue]]. If the Queue is full, [[strike]] as normal."
+  ]
+ },
+ {
+  "id": "trifurcated-strike",
+  "name": "Trifurcated Strike",
+  "power": 7,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes the Opposing Space and the Spaces on both sides of it.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "The [[opposing]] [[space]] and the Spaces to its left and right",
+  "effect": "[[strike]] each target at full [[atk]].",
+  "notes": [
+   "In [[space]] 1 or 4, one of the 3 [[strike|Strikes]] is lost."
+  ]
+ },
+ {
+  "id": "thief",
+  "name": "Thief",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "Once per combat, it may steal a card or an item instead of a Direct Strike.",
+  "trigger": "This creature would make a [[direct-strike]]",
+  "target": "The enemy",
+  "effect": "You may steal instead. Take 1 random card from their [[hand]], or 1 random item with [[power]] 3 or less.",
+  "duration": "Stolen cards and unused items go back after combat.",
+  "limit": "Once per combat",
+  "notes": [
+   "If you steal, no [[weight]] is added.",
+   "An NPC has no [[hand]], so you can take only its item."
+  ]
+ },
+ {
+  "id": "unfocused-strike",
+  "name": "Unfocused Strike",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Strikes enemy Space 1, then 2, then 3, then 4, whatever Space it is in.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "target": "One enemy [[space]], in order",
+  "effect": "[[strike]] enemy Space 1 first. Each later Strike hits the next Space. After Space 4, start again.",
+  "notes": [
+   "The order starts again in each combat."
+  ]
+ },
+ {
+  "id": "vicious",
+  "name": "Vicious",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Each time it is Struck, it gains +1 ATK, up to +3.",
+  "trigger": "This creature is [[strike|Struck]]",
+  "effect": "It gains +1 [[atk]].",
+  "duration": "Until combat ends.",
+  "limit": "At most +3 [[atk]] in one combat.",
+  "notes": [
+   "It counts even if the [[strike]] deals no damage."
+  ]
+ },
+ {
+  "id": "visceral",
+  "name": "Visceral",
+  "power": 1,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Gives Bones for the extra value when you pay too much with it.",
+  "trigger": "You [[sacrifice]] this creature as the last payment for a card",
+  "effect": "Gain 1 [[bone]] for each point you paid above the cost.",
+  "limit": "At most 3 [[bone|Bones]] per turn.",
+  "notes": [
+   "This is on top of the normal [[bone]] for a [[sacrifice]]. Example: it counts as 2, the card needed 1 more, so you gain 1 extra Bone."
+  ]
+ },
+ {
+  "id": "venomous",
+  "name": "Venomous",
+  "power": 0,
+  "color": "green",
+  "group": "offensive",
+  "short": "A creature it damages Dies at the end of its owner’s next turn.",
+  "trigger": "This creature’s [[strike]] damages a creature and it survives",
+  "target": "That creature",
+  "effect": "The target [[die-creature]] at the end of its owner’s next turn. A [[rare]] creature, or one of [[power]] 6 or more, takes 4 damage then instead.",
+  "limit": "Once per turn.",
+  "notes": [
+   "If the card leaves play first, the venom is gone. Its owner may [[sacrifice]] it in time.",
+   "Creatures with [[sigil:stone|Stone]] or [[sigil:poison-resistant|Poison Resistant]] are safe."
+  ]
+ },
+ {
+  "id": "volatile",
+  "name": "Volatile",
+  "power": 7,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When it Dies, cards around it take 4 damage.",
+  "trigger": "This creature [[die-creature]]",
+  "target": "Your [[adjacent]] cards and the [[opposing]] card",
+  "effect": "Each target takes 4 damage.",
+  "limit": "Once per combat.",
+  "notes": [
+   "It hurts your own cards.",
+   "[[sacrifice]] and the [[hammer]] count, because the creature [[die-creature]]."
+  ]
+ },
+ {
+  "id": "warder",
+  "name": "Warder",
+  "power": 4,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Moves to face the newest enemy creature.",
+  "trigger": "An enemy creature enters play",
+  "target": "That creature. If several enter together, the one with the highest [[atk]]",
+  "effect": "You may move this creature to your empty [[space]] [[opposing]] the target.",
+  "limit": "Once per turn.",
+  "notes": [
+   "If [[atk]] is tied, face the one furthest to the right.",
+   "If your [[space]] there is full, it stays where it is."
+  ]
+ },
+ {
+  "id": "web",
+  "name": "Web",
+  "power": 1,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "Insects cannot hurt it with Strikes.",
+  "trigger": "A creature of the Insect [[tribe]] would [[strike]] this creature",
+  "effect": "That [[strike]] does nothing.",
+  "notes": [
+   "The Insect does not pick a new target."
+  ]
+ },
+ {
+  "id": "wriggle",
+  "name": "Wriggle",
+  "power": 3,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When you play it, all enemy creatures take 1 damage.",
+  "trigger": "You play this creature",
+  "target": "All enemy creatures in play",
+  "effect": "Each target takes 1 damage.",
+  "limit": "Once per combat."
+ },
+ {
+  "id": "writhe",
+  "name": "Writhe",
+  "power": 2,
+  "color": "yellow",
+  "group": "offensive",
+  "short": "When it Dies from damage, all enemy creatures take 1 damage.",
+  "trigger": "This creature [[die-creature]] from damage",
+  "target": "All enemy creatures in play",
+  "effect": "Each target takes 1 damage.",
+  "limit": "Once per combat.",
+  "notes": [
+   "[[sacrifice]] and the [[hammer]] do not set it off. Wriggle works when you play the card instead."
+  ]
+ },
+ {
+  "id": "bandage-weaver",
+  "name": "Bandage Weaver",
+  "power": 2,
+  "color": "yellow",
+  "group": "support",
+  "short": "At the end of your turn, creatures beside it Heal 1 DEF.",
+  "trigger": "The end of your turn",
+  "target": "Your creatures [[adjacent]] to this one",
+  "effect": "Each target [[heal|Heals]] 1 [[def]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "It does not [[heal|Heal]] itself. Healing never goes past full [[def]]."
+  ]
+ },
+ {
+  "id": "bloodfiend",
+  "name": "Bloodfiend",
+  "power": 1,
+  "color": "yellow",
+  "group": "support",
+  "short": "Heals 1 DEF when it damages a creature or the enemy.",
+  "trigger": "This creature’s [[strike]] deals damage or adds [[weight]]",
+  "effect": "This creature [[heal|Heals]] 1 [[def]].",
+  "limit": "Once for each [[strike]].",
+  "notes": [
+   "Healing never goes past full [[def]]."
+  ]
+ },
+ {
+  "id": "blood-gusher",
+  "name": "Blood Gusher",
+  "power": 3,
+  "color": "yellow",
+  "group": "support",
+  "short": "Kill a creature to Heal 1 DEF on this creature and those beside it.",
+  "trigger": "This creature kills a creature with a [[strike]]",
+  "target": "Your [[adjacent]] creatures",
+  "effect": "This creature and each target [[heal|Heal]] 1 [[def]].",
+  "notes": [
+   "Healing never goes past full [[def]]. Bloodfiend needs only damage, but [[heal|Heals]] only itself."
+  ]
+ },
+ {
+  "id": "eternal",
+  "name": "Eternal",
+  "power": 8,
+  "color": "purple",
+  "group": "support",
+  "short": "Once per combat, when you would Faint or Die, you stay 1 Weight from your Scale.",
+  "trigger": "You would [[faint]] or [[die-creature|Die]] while this creature is in play",
+  "effect": "Your [[weight]] becomes 1 less than your [[scale]] instead. Then this creature [[die-creature]].",
+  "limit": "Once per combat.",
+  "notes": [
+   "You have one Eternal save per combat, even with several of these cards.",
+   "It does not work against [[deep-freeze]]."
+  ]
+ },
+ {
+  "id": "flag-bearer",
+  "name": "Flag Bearer",
+  "power": 4,
+  "color": "yellow",
+  "group": "support",
+  "short": "Creatures beside it have +2 DEF.",
+  "target": "Your creatures [[adjacent]] to this one",
+  "effect": "Each target has +2 [[def]].",
+  "duration": "While they are [[adjacent]] to it.",
+  "limit": "A creature gets this bonus from one Flag Bearer only.",
+  "notes": [
+   "Damage uses up the bonus first. Moving away and back does not refill it this combat.",
+   "When the bonus ends, [[def]] does not drop below 1."
+  ]
+ },
+ {
+  "id": "undead-nature",
+  "name": "Undead Nature",
+  "power": 0,
+  "color": "green",
+  "group": "support",
+  "short": "This creature never gets hungry.",
+  "effect": "It has no [[hunger-point|Hunger Points]] and never eats. It can never be [[starving]], so it never turns Hostile.",
+  "notes": [
+   "It gains nothing from food or from Hunger effects."
+  ]
+ },
+ {
+  "id": "hive-mind",
+  "name": "Hive Mind",
+  "power": 2,
+  "color": "yellow",
+  "group": "support",
+  "short": "+1 ATK for each other creature on your side that shares its Tribe.",
+  "target": "Your other creatures in play that share a [[tribe]] with it",
+  "effect": "This creature has +1 [[atk]] for each target.",
+  "notes": [
+   "[[fodder]] does not count. The most you can get is +3. Pack Tactics needs the [[sigil]] on every card, but also gives [[def]]."
+  ]
+ },
+ {
+  "id": "healer",
+  "name": "Healer",
+  "power": 2,
+  "color": "yellow",
+  "group": "support",
+  "short": "At the end of your turn, one of your creatures Heals 2 DEF.",
+  "trigger": "The end of your turn",
+  "target": "One of your creatures in play, chosen by you",
+  "effect": "The target [[heal|Heals]] 2 [[def]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "It may choose itself. Healing never goes past full [[def]]."
+  ]
+ },
+ {
+  "id": "leader",
+  "name": "Leader",
+  "power": 4,
+  "color": "yellow",
+  "group": "support",
+  "short": "Your other creatures have +1 ATK, up to +2 with several Leaders.",
+  "target": "Your other creatures in play",
+  "effect": "Each target has +1 [[atk]].",
+  "duration": "While this creature is in play.",
+  "limit": "A creature gets at most +2 [[atk]] from Leaders.",
+  "notes": [
+   "It does not raise its own [[atk]]."
+  ]
+ },
+ {
+  "id": "martyr",
+  "name": "Martyr",
+  "power": 3,
+  "color": "yellow",
+  "group": "support",
+  "short": "When it Dies, all your creatures Heal 2 DEF.",
+  "trigger": "This creature [[die-creature]]",
+  "target": "Your creatures in play",
+  "effect": "Each target [[heal|Heals]] 2 [[def]].",
+  "notes": [
+   "[[sacrifice]] and the [[hammer]] count. Healing never goes past full [[def]]."
+  ]
+ },
+ {
+  "id": "teleporter",
+  "name": "Teleporter",
+  "power": 3,
+  "color": "yellow",
+  "group": "support",
+  "short": "At the end of your turn, the cards to its left and right trade places.",
+  "trigger": "The end of your turn",
+  "target": "The 2 [[space|Spaces]] [[adjacent]] to this creature",
+  "effect": "You may swap the targets.",
+  "limit": "Once per turn.",
+  "notes": [
+   "One of the two [[space|Spaces]] may be empty. In Space 1 or 4, nothing happens.",
+   "Teleportation moves this creature. Teleporter moves its neighbors."
+  ]
+ },
+ {
+  "id": "tree-hugger",
+  "name": "Tree Hugger",
+  "power": 8,
+  "color": "purple",
+  "group": "support",
+  "short": "When you play it, grow up to 2 Mighty Oaks. It Heals them 1 DEF each turn.",
+  "trigger": "You play this creature",
+  "target": "Up to 2 empty [[space|Spaces]] on your side",
+  "effect": "Create a [[item:mighty-oak|Mighty Oak]] in each target [[space]]. At the start of each of your turns, your Mighty Oaks [[heal|Heal]] 1 [[def]].",
+  "limit": "Create Mighty Oaks once per combat.",
+  "notes": [
+   "A Mighty Oak made this way is a [[conjured]] 0 [[atk]] / 4 [[def]] [[terrain]] card."
+  ]
+ },
+ {
+  "id": "wool",
+  "name": "Wool",
+  "power": 1,
+  "color": "yellow",
+  "group": "support",
+  "short": "When it Dies, add a Pelt to your Hand and keep it after combat.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Add a [[creature:pelt|Pelt]] to your [[hand]]. It is a free 0 [[atk]] / 2 [[def]] creature.",
+  "duration": "The Pelt stays in your [[deck]] after combat.",
+  "limit": "One Pelt per combat.",
+  "notes": [
+   "The [[deck]] limits still count: 12 cards, and 3 copies of the same card."
+  ]
+ },
+ {
+  "id": "airborne",
+  "name": "Airborne",
+  "power": 7,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Strikes fly over cards and hit the enemy directly.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "effect": "It makes a [[direct-strike]], even if a card is in the way.",
+  "notes": [
+   "Blockers take no damage, and there is no [[overflow]].",
+   "A creature with [[sigil:mighty-leap|Mighty Leap]] in that [[space]] can stop it."
+  ]
+ },
+ {
+  "id": "burrower",
+  "name": "Burrower",
+  "power": 5,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Goes underground after it Strikes, and may come up 1 Space away.",
+  "trigger": "It finishes its [[strike|Strikes]]",
+  "effect": "It becomes [[submerged]]. When it comes back, you may move it 1 [[space]] to an [[adjacent]] empty Space.",
+  "duration": "Until the start of your next turn.",
+  "notes": [
+   "[[strike|Strikes]] into its [[space]] are [[direct-strike|Direct Strikes]], so it cannot protect you.",
+   "While it is [[submerged]], its [[sigil|Sigils]] do not change other cards."
+  ]
+ },
+ {
+  "id": "cautious",
+  "name": "Cautious",
+  "power": 3,
+  "color": "yellow",
+  "group": "movement",
+  "short": "At the end of your turn, steps away from an enemy creature.",
+  "trigger": "The end of your turn, if an enemy creature is [[opposing]]",
+  "target": "An empty [[adjacent]] [[space]] with no [[opposing]] creature",
+  "effect": "Move it to the target [[space]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "If both sides are safe, you choose. If neither is, it stays."
+  ]
+ },
+ {
+  "id": "flighty",
+  "name": "Flighty",
+  "power": 2,
+  "color": "yellow",
+  "group": "movement",
+  "short": "At the end of your turn, your opponent moves it to another empty Space on your side.",
+  "trigger": "The end of your turn",
+  "target": "An empty [[space]] on your side that your opponent chooses",
+  "effect": "Move it to the target [[space]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "If you have no empty [[space]], it stays. You cannot refuse the move."
+  ]
+ },
+ {
+  "id": "jumper",
+  "name": "Jumper",
+  "power": 2,
+  "color": "yellow",
+  "group": "movement",
+  "short": "When an enemy creature comes to face it, it jumps to a safe Space beside it.",
+  "trigger": "An enemy creature enters the [[opposing]] [[space]]",
+  "target": "An empty [[adjacent]] [[space]] with no [[opposing]] creature",
+  "effect": "Move it to the target [[space]]. If there is none, put it on the bottom of your [[deck]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "If both sides are safe, you choose. If it goes to your [[deck]], its damage and bonuses are gone."
+  ]
+ },
+ {
+  "id": "reroute",
+  "name": "Reroute",
+  "power": 2,
+  "color": "yellow",
+  "group": "movement",
+  "short": "At the end of your turn, it swaps places with the creature next to it.",
+  "trigger": "The end of your turn",
+  "target": "The creature in the next [[space]] to the right. From the last one, go back to Space 1",
+  "effect": "Swap the [[space|Spaces]] of this creature and the target.",
+  "limit": "Once per turn.",
+  "notes": [
+   "Skip empty Spaces and Terrain. You cannot refuse the swap. Teleportation lets you choose, but needs an empty [[space]]."
+  ]
+ },
+ {
+  "id": "shove",
+  "name": "Shove",
+  "power": 4,
+  "color": "yellow",
+  "group": "movement",
+  "short": "When you play it, pushes the Opposing creature back into the Queue or Hand.",
+  "trigger": "You play this creature",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "Push the target back 1 row: into the [[queue]] for an NPC, or into the [[hand]] of a player.",
+  "limit": "Once per combat.",
+  "notes": [
+   "If the [[queue]] is full there, nothing happens.",
+   "Toss does this with its [[strike|Strikes]]. Shove does it once, before your Attack step."
+  ]
+ },
+ {
+  "id": "sprinter",
+  "name": "Sprinter",
+  "power": 3,
+  "color": "yellow",
+  "group": "movement",
+  "short": "At the end of your turn, moves 1 Space. It turns around when blocked.",
+  "trigger": "The end of your turn",
+  "effect": "Move it 1 [[space]] to the right. If that Space is full or off the board, it turns around and moves left instead.",
+  "limit": "Once per turn.",
+  "notes": [
+   "It keeps its direction until it is blocked again. If both sides are blocked, it stays.",
+   "Hefty pushes cards out of the way. Sprinter does not."
+  ]
+ },
+ {
+  "id": "hefty",
+  "name": "Hefty",
+  "power": 4,
+  "color": "yellow",
+  "group": "movement",
+  "short": "At the end of your turn, moves 1 Space and pushes your cards along.",
+  "trigger": "The end of your turn",
+  "effect": "Move it 1 [[space]] to the right and push the cards in the way 1 Space too. If they cannot move, it turns around and moves left instead.",
+  "limit": "Once per turn.",
+  "notes": [
+   "It pushes only cards on your side. No card is pushed off the board.",
+   "If neither side has room, it stays."
+  ]
+ },
+ {
+  "id": "lurk",
+  "name": "Lurk",
+  "power": 7,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Hides on the enemy’s turn and bites a creature that comes to face it for 1.",
+  "trigger": "Your turn ends",
+  "effect": "It becomes [[submerged]]. Once per turn, an enemy creature that enters the [[opposing]] [[space]] takes 1 damage.",
+  "duration": "Until the start of your next turn.",
+  "notes": [
+   "[[strike|Strikes]] into its [[space]] are [[direct-strike|Direct Strikes]], so it cannot protect you.",
+   "The 1 damage is not its normal [[strike]]. It causes no [[overflow]].",
+   "While it is [[submerged]], its [[sigil|Sigils]] do not change other cards."
+  ]
+ },
+ {
+  "id": "waterborne",
+  "name": "Waterborne",
+  "power": 5,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Goes underwater after it Strikes, until your next turn.",
+  "trigger": "It finishes its [[strike|Strikes]]",
+  "effect": "It becomes [[submerged]].",
+  "duration": "Until the start of your next turn.",
+  "notes": [
+   "[[strike|Strikes]] into its [[space]] are [[direct-strike|Direct Strikes]], so it cannot protect you.",
+   "While it is [[submerged]], its [[sigil|Sigils]] do not change other cards.",
+   "Burrower can come up 1 [[space]] away. Lurk bites while it hides."
+  ]
+ },
+ {
+  "id": "wavering-strike",
+  "name": "Wavering Strike",
+  "power": 2,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Its Strikes shift 1 Space right on one turn, then 1 Space left on the next.",
+  "trigger": "This creature [[strike|Strikes]]",
+  "effect": "Move each of its targets 1 [[space]] to the right on its first turn, then 1 Space to the left on the next. Keep switching.",
+  "notes": [
+   "A [[strike]] moved off the board is lost. It never Strikes straight ahead, unless another [[sigil]] changes its targets."
+  ]
+ },
+ {
+  "id": "wingrider",
+  "name": "Wingrider",
+  "power": 6,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Joins play for free from your Hand when you play an Airborne creature.",
+  "trigger": "You play a creature with [[sigil:airborne|Airborne]] from your [[hand]]",
+  "target": "An empty [[space]] [[adjacent]] to that creature",
+  "effect": "You may play this creature from your [[hand]] for free in the target [[space]].",
+  "limit": "Once per combat, and one Wingrider for each Airborne creature you play."
+ },
+ {
+  "id": "woodcutter",
+  "name": "Woodcutter",
+  "power": 4,
+  "color": "yellow",
+  "group": "movement",
+  "short": "Once per turn, a creature that moves in front of it takes damage equal to its ATK.",
+  "trigger": "An enemy creature already in play or in the [[queue]] moves into the [[opposing]] [[space]]",
+  "target": "That creature",
+  "effect": "The target takes damage equal to this creature’s [[atk]].",
+  "limit": "Once per turn.",
+  "notes": [
+   "Playing a card from the [[hand]] is not a move. Overwatch covers that.",
+   "This is not a [[strike]], so it causes no [[overflow]]."
+  ]
+ },
+ {
+  "id": "dawnlight",
+  "name": "Dawnlight",
+  "power": 0,
+  "color": "green",
+  "group": "time",
+  "short": "Active by Day and at Night.",
+  "effect": "This creature is [[active]] by [[day]] and at [[night]].",
+  "notes": [
+   "It has +1 [[def]] in combat during both, as an [[active]] creature does."
+  ]
+ },
+ {
+  "id": "shadelight",
+  "name": "Shadelight",
+  "power": 0,
+  "color": "green",
+  "group": "time",
+  "short": "Active at Night and at Twilight.",
+  "effect": "This creature is [[active]] at [[night]] and at [[twilight]].",
+  "notes": [
+   "It has +1 [[def]] in combat during both, as an [[active]] creature does."
+  ]
+ },
+ {
+  "id": "broadlight",
+  "name": "Broadlight",
+  "power": 0,
+  "color": "green",
+  "group": "time",
+  "short": "Active by Day and at Twilight.",
+  "effect": "This creature is [[active]] by [[day]] and at [[twilight]].",
+  "notes": [
+   "It has +1 [[def]] in combat during both, as an [[active]] creature does."
+  ]
+ },
+ {
+  "id": "transfigure",
+  "name": "Transfigure",
+  "power": 0,
+  "color": "green",
+  "group": "time",
+  "short": "Takes another form during the Period on its card.",
+  "trigger": "The [[period]] on its card starts",
+  "effect": "This creature becomes its other form: {x}.",
+  "duration": "Until that [[period]] ends. Then it changes back.",
+  "notes": [
+   "Time does not pass in combat, so it cannot change in the middle of a battle.",
+   "Permanent bonuses, [[hunger-point|Hunger Points]] and injuries stay with it in both forms."
+  ],
+  "param": "period and form"
+ },
+ {
+  "id": "artistic-license",
+  "name": "Artistic License",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "When played, the Opposing creature loses all its Sigils while this creature is in play.",
+  "trigger": "When you play this creature",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "The target loses all its Sigils.",
+  "duration": "Until this creature leaves play",
+  "notes": [
+   "The effect stays on the same creature, even if either one is [[reposition|Repositioned]].",
+   "A Foolhardy creature keeps its Sigils."
+  ]
+ },
+ {
+  "id": "blood-artist",
+  "name": "Blood Artist",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "After 3 creatures Die, make a new card from them: the cost, the stats and the Sigils.",
+  "trigger": "The third creature [[die-creature]] while this creature is in play",
+  "effect": "Put a [[conjured]] Deathcard in your [[hand]]. It has the cost of the first creature, the ATK and DEF of the second and the Sigils of the third.",
+  "limit": "Once per combat",
+  "notes": [
+   "Count creatures on both sides. [[fodder]] and [[conjured]] cards do not count.",
+   "If the first creature was free, the Deathcard costs 1 [[sacrifice]].",
+   "Purple Sigils and Blood Artist are not copied."
+  ]
+ },
+ {
+  "id": "backup",
+  "name": "Backup",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When this creature Dies to a Strike, a cheap creature from your Hand takes its place for free.",
+  "trigger": "This creature [[die-creature]] to a [[strike]]",
+  "effect": "Put a creature that costs 2 or less from your [[hand]] into this [[space]] for free. This creature leaves no [[corpse]], and you gain its [[bone]] at once.",
+  "limit": "Once per combat",
+  "notes": [
+   "This is your choice. You may leave the [[space]] to the [[corpse]].",
+   "The cost counts as printed, in any currency.",
+   "The new creature is put into play, not played. Its “when played” Sigils do not go off."
+  ]
+ },
+ {
+  "id": "buzz-off",
+  "name": "Buzz Off",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "At the end of your turn, it moves 1 Space and leaves a 0/1 Rotfly behind.",
+  "trigger": "At the end of your turn",
+  "effect": "Move this creature 1 [[space]] left or right into an empty Space. Put a [[conjured]] [[creature:rotfly|Rotfly]] (0 ATK / 1 DEF) in the Space it left.",
+  "limit": "3 times per combat",
+  "notes": [
+   "If both [[adjacent]] [[space|Spaces]] are full, nothing happens and no use is spent."
+  ]
+ },
+ {
+  "id": "brittle",
+  "name": "Brittle",
+  "power": 1,
+  "color": "red",
+  "group": "tactical",
+  "short": "After this creature Strikes, it Dies.",
+  "trigger": "This creature has finished its [[strike|Strikes]] for the turn",
+  "effect": "This creature [[die-creature]].",
+  "notes": [
+   "If it did not [[strike]], it lives.",
+   "It leaves a [[corpse]] as normal."
+  ]
+ },
+ {
+  "id": "bestial",
+  "name": "Bestial",
+  "power": 1,
+  "color": "red",
+  "group": "tactical",
+  "short": "You cannot play it on the turn it enters your Hand.",
+  "trigger": "When you try to play this creature",
+  "effect": "You cannot play it on the turn you draw it.",
+  "notes": [
+   "A card in your opening Hand cannot be played on your first turn."
+  ]
+ },
+ {
+  "id": "bewilder",
+  "name": "Bewilder",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, swap one creature's ATK and DEF until combat ends.",
+  "trigger": "When you play this creature",
+  "target": "One creature in play, on either side",
+  "effect": "Swap the target's current ATK and DEF. Its DEF becomes at least 1.",
+  "duration": "Until combat ends",
+  "notes": [
+   "Stubborn and Foolhardy creatures cannot be chosen."
+  ]
+ },
+ {
+  "id": "blood-from-stone",
+  "name": "Blood From Stone",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "You may Sacrifice your Terrain cards to pay for this creature.",
+  "trigger": "When you pay for this creature",
+  "effect": "You may [[sacrifice]] your [[terrain]] cards to pay this creature's cost. Each one counts as 1 Sacrifice.",
+  "notes": [
+   "[[terrain]] gives no [[bone|Bones]] when it leaves play.",
+   "[[conjured]] [[terrain]] counts."
+  ]
+ },
+ {
+  "id": "bloodborn",
+  "name": "Bloodborn",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When Sacrificed, it turns into its other form instead of leaving play.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature still pays the [[sacrifice]], but it stays in play and becomes {x}.",
+  "limit": "Once per combat",
+  "notes": [
+   "It gives no [[bone]], because it did not leave play.",
+   "Damage it has taken stays. Its new DEF is at least 1."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "bonelust",
+  "name": "Bonelust",
+  "power": 3,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When it kills a creature, you gain 3 Bones. Once per turn.",
+  "trigger": "A creature [[die-creature]] to this creature's [[strike]]",
+  "effect": "You gain 3 [[bone|Bones]].",
+  "limit": "Once per turn",
+  "notes": [
+   "The [[corpse]] still gives its owner 1 [[bone]] when it leaves play."
+  ]
+ },
+ {
+  "id": "bone-digger",
+  "name": "Bone Digger",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "At the end of your turn, gain 1 Bone. Up to 5 per combat.",
+  "trigger": "At the end of your turn",
+  "effect": "You gain 1 [[bone]].",
+  "limit": "5 times per combat"
+ },
+ {
+  "id": "broodmother",
+  "name": "Broodmother",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When hit by a Strike, put a 1/1 Spiderling in your Hand. Up to 3 per combat.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[creature:spiderling|Spiderling]] (1 ATK / 1 DEF, free) in your [[hand]].",
+  "limit": "3 times per combat"
+ },
+ {
+  "id": "copy",
+  "name": "Copy",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When played, it becomes a copy of the Opposing creature.",
+  "trigger": "When you play this creature",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "This creature gains the target's current ATK, full DEF, [[hostility]] and Sigils.",
+  "duration": "Until combat ends",
+  "notes": [
+   "With no [[opposing]] creature, it is 0 ATK / 1 DEF.",
+   "Purple Sigils are not copied. Copied “when played” Sigils do not go off.",
+   "It copies once. It does not change when it faces another creature.",
+   "Outside combat its [[hostility]] is 3."
+  ]
+ },
+ {
+  "id": "converge",
+  "name": "Converge",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Next to a creature with the same name, both merge into one stronger free card in your Hand.",
+  "trigger": "This creature is [[adjacent]] to another of your creatures with the same name",
+  "effect": "Remove both creatures from play. Put {x} in your [[hand]]. It is free and [[conjured]]. You can play it from your next turn.",
+  "notes": [
+   "The two creatures leave no [[corpse]] and give no [[bone|Bones]]. They return after combat."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "covert",
+  "name": "Covert",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "You may play this creature face down. Your opponent does not learn what it is.",
+  "trigger": "When you play this creature",
+  "effect": "You may play this creature face down. Tell your opponent only what you paid.",
+  "duration": "Until it [[strike|Strikes]], is hit by a Strike or leaves play",
+  "notes": [
+   "While face down it has no Sigils and cannot be chosen by name.",
+   "It turns face up just before its [[strike]] or the Strike against it. Its Sigils then work.",
+   "Mirage shows a false card instead. Conceal hides a creature under another card."
+  ]
+ },
+ {
+  "id": "colossal",
+  "name": "Colossal",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "This creature fills 2 Spaces instead of 1.",
+  "effect": "This creature fills 2 [[adjacent]] [[space|Spaces]] on your side.",
+  "notes": [
+   "You need 2 empty [[space|Spaces]] to play it, counting Spaces your [[sacrifice|Sacrifices]] empty.",
+   "It has one DEF. A single attack that hits several of its [[space|Spaces]] hurts it once.",
+   "It [[strike|Strikes]] once per turn, at any one [[space]] [[opposing]] it. You choose.",
+   "When it [[die-creature]], it leaves one [[corpse]], in its leftmost [[space]]."
+  ]
+ },
+ {
+  "id": "carnivore",
+  "name": "Carnivore",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "This creature eats only Meat.",
+  "effect": "You can Feed this creature only Meat. It cannot eat Vegetables or Fruits."
+ },
+ {
+  "id": "corrector",
+  "name": "Corrector",
+  "power": 2,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When drawn, move up to 2 points between its ATK and DEF until combat ends.",
+  "trigger": "You draw this creature",
+  "effect": "Move up to 2 points between this creature's ATK and DEF. Its DEF must stay at least 1.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "A creature in your opening [[hand]] counts as drawn.",
+   "Show the change when you play it."
+  ]
+ },
+ {
+  "id": "controlled",
+  "name": "Controlled",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "You choose each turn whether this creature Strikes.",
+  "trigger": "In your [[combat-turn|Attack step]]",
+  "effect": "You may choose that this creature does not [[strike]] this turn."
+ },
+ {
+  "id": "card-shedder",
+  "name": "Card Shedder",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "After it Strikes, it moves 1 Space and leaves a set card behind.",
+  "trigger": "This creature has finished its [[strike|Strikes]] for the turn",
+  "effect": "Move this creature 1 [[space]] left or right into an empty Space. Put a [[conjured]] {x} in the Space it left.",
+  "limit": "Once per combat",
+  "notes": [
+   "If both [[adjacent]] [[space|Spaces]] are full, nothing happens and the use is not spent."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "divination",
+  "name": "Divination",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "The next card you draw is doubled. Then this Sigil is gone for the combat.",
+  "trigger": "You draw a card while this creature is in play",
+  "effect": "Put a [[conjured]] copy of that card in your [[hand]].",
+  "limit": "Once per combat",
+  "notes": [
+   "It copies the first card you draw after this creature enters play.",
+   "The copy has the normal cost and no Divination."
+  ]
+ },
+ {
+  "id": "distraction",
+  "name": "Distraction",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Before a Strike hits it, it slips aside and a set card takes the hit.",
+  "trigger": "This creature would be hit by a [[strike]]",
+  "effect": "Move this creature 1 [[space]] left or right into an empty Space. Put a [[conjured]] {x} in the Space it left, and the [[strike]] hits that card.",
+  "limit": "Once per combat",
+  "notes": [
+   "If both [[adjacent]] [[space|Spaces]] are full, nothing happens and the use is not spent.",
+   "Distraction avoids the hit. Loose Tail moves only after the hit."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "displacement",
+  "name": "Displacement",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, push the Opposing creature 1 Space aside, or back to its owner's Hand.",
+  "trigger": "When you play this creature",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "Move the target 1 [[space]] left or right into an empty Space of your choice. If neither is empty, return it to its owner's [[hand]].",
+  "notes": [
+   "[[fodder]] returns to the Fodder Pool instead.",
+   "An NPC puts the returned card back in its [[queue]] when a place is free.",
+   "Anchor Down stops this."
+  ]
+ },
+ {
+  "id": "docile",
+  "name": "Docile",
+  "power": 1,
+  "color": "red",
+  "group": "tactical",
+  "short": "This creature Strikes only every other turn.",
+  "trigger": "This creature has finished its [[strike|Strikes]] for the turn",
+  "effect": "This creature does not [[strike]] on your next turn.",
+  "notes": [
+   "It can [[strike]] on the turn you play it."
+  ]
+ },
+ {
+  "id": "downdraft",
+  "name": "Downdraft",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "At the start of your turn, one Adjacent creature gains Airborne for the turn.",
+  "trigger": "At the start of your turn",
+  "target": "One creature [[adjacent]] to this one",
+  "effect": "The target has [[sigil:airborne]].",
+  "duration": "Until the end of your turn",
+  "notes": [
+   "Nothing happens on the turn you play this creature."
+  ]
+ },
+ {
+  "id": "disembowel",
+  "name": "Disembowel",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When Sacrificed, put 1 Guts card in your Hand for each DEF it has left, up to 2.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "Put 1 [[item:guts|Guts card]] (0 ATK / 2 DEF [[terrain]], free, [[conjured]]) in your [[hand]] for each DEF it has left, up to 2. Each has one other Sigil of this creature that your opponent chooses.",
+  "limit": "Once per combat",
+  "notes": [
+   "Purple Sigils are not passed on. If it has no other Sigil, the Guts have none."
+  ]
+ },
+ {
+  "id": "draw",
+  "name": "Draw",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When played, draw the listed number of cards.",
+  "trigger": "When you play this creature",
+  "effect": "Draw {x} cards.",
+  "limit": "Once per combat",
+  "notes": [
+   "If your [[deck]] is empty, you draw nothing."
+  ],
+  "param": "cards"
+ },
+ {
+  "id": "drop",
+  "name": "Drop",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "If it is in your opening Hand, it enters play for free.",
+  "trigger": "You keep an opening [[hand]] with this creature in it",
+  "effect": "Put this creature in an empty [[space]] for free. It does not [[strike]] on your first turn.",
+  "limit": "One creature with Drop per combat",
+  "notes": [
+   "Use it after you decide whether to shuffle your [[hand]] back.",
+   "It is put into play, not played. Its “when played” Sigils do not go off."
+  ]
+ },
+ {
+  "id": "exploding-corpse",
+  "name": "Exploding Corpse",
+  "power": 3,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When this creature Dies, Guts cards fill the empty Spaces next to it.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Put a [[item:guts|Guts card]] (0 ATK / 2 DEF [[terrain]], [[conjured]]) in each empty [[space]] [[adjacent]] to it. Each has one other Sigil of this creature that your opponent chooses.",
+  "limit": "Once per combat",
+  "notes": [
+   "Only your side is filled. Purple Sigils are not passed on."
+  ]
+ },
+ {
+  "id": "exhume",
+  "name": "Exhume",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, take a card from your Discard Pile into your Hand.",
+  "trigger": "When you play this creature",
+  "effect": "Look through your [[discard]] and put one card from it in your [[hand]].",
+  "limit": "Once per combat",
+  "notes": [
+   "You cannot take a card that has Exhume, and you cannot play the card until your next turn."
+  ]
+ },
+ {
+  "id": "entangle",
+  "name": "Entangle",
+  "power": 3,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "The creature that kills it has half ATK on its next turn.",
+  "trigger": "This creature [[die-creature]] to a creature's [[strike]]",
+  "target": "The creature that [[strike|Struck]] it",
+  "effect": "The target has half its ATK, rounded down.",
+  "duration": "Until the end of its owner's next turn"
+ },
+ {
+  "id": "esprit-de-corps",
+  "name": "Esprit De Corps",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Your other creatures in Spaces 1 and 4 have +1 ATK.",
+  "effect": "Your other creatures in [[space|Spaces]] 1 and 4 have +1 ATK.",
+  "duration": "While this creature is in play",
+  "notes": [
+   "Two creatures with this Sigil do not add together.",
+   "Leader helps every [[space]] and costs more. This one helps only the ends."
+  ]
+ },
+ {
+  "id": "expulsion",
+  "name": "Expulsion",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it takes damage, it spits out a set card into an empty Space beside it.",
+  "trigger": "This creature takes damage",
+  "effect": "Put a [[conjured]] {x} in the empty [[space]] to its right. If that Space is full, use the one to its left.",
+  "limit": "Once per combat",
+  "notes": [
+   "If both [[space|Spaces]] are full, nothing happens and the use is not spent."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "exploitation",
+  "name": "Exploitation",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When your opponent uses an item, you may put this creature on their side for free.",
+  "trigger": "Your opponent uses an item in combat",
+  "effect": "You may put this creature from your [[hand]] into an empty [[space]] on their side for free. Each turn, it makes a [[direct-strike]] on that opponent for at most 2 [[weight]].",
+  "limit": "Once per combat",
+  "notes": [
+   "It is still your creature. Your opponent cannot [[sacrifice]] it or use the [[hammer]] on it.",
+   "Enemy creatures [[adjacent]] to it may [[strike]] it instead of their [[opposing]] [[space]].",
+   "If they have no empty [[space]], nothing happens."
+  ]
+ },
+ {
+  "id": "exceptional-sacrifice",
+  "name": "Exceptional Sacrifice",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "Counts as 4 Sacrifices instead of 1.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature counts as 4 [[sacrifice|Sacrifices]].",
+  "notes": [
+   "Extra value is wasted. You still gain only 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "flipper",
+  "name": "Flipper",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "At the end of your turn, swap its ATK and DEF.",
+  "trigger": "At the end of your turn",
+  "effect": "Swap this creature's current ATK and DEF. Its DEF becomes at least 1.",
+  "duration": "Until the next swap or until combat ends"
+ },
+ {
+  "id": "fodder-king",
+  "name": "Fodder King",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When its Strike damages a creature, gain 1 Fodder. Once per turn.",
+  "trigger": "This creature's [[strike]] damages a creature",
+  "effect": "Add 1 [[fodder]] to your Fodder Pool.",
+  "duration": "Until combat ends",
+  "limit": "Once per turn",
+  "notes": [
+   "The Pool can go above its normal size this way.",
+   "You can still play only 2 [[fodder]] a turn."
+  ]
+ },
+ {
+  "id": "foolhardy",
+  "name": "Foolhardy",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Nothing but damage can change this creature.",
+  "effect": "Other cards, items and Features cannot change this creature's ATK, DEF, cost or Sigils.",
+  "notes": [
+   "It can still take damage and have DEF [[heal|Restored]].",
+   "Its own Sigils work as normal.",
+   "Conditions such as [[stunned]] still affect it.",
+   "Stubborn stops only swapped or set numbers. Weak Soul protects only Sigils."
+  ]
+ },
+ {
+  "id": "fecundity",
+  "name": "Fecundity",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When played, put a copy of it in your Hand. Once per combat.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[conjured]] copy of this creature in your [[hand]]. The copy has no Fecundity.",
+  "limit": "Once per combat",
+  "notes": [
+   "The copy has the normal cost."
+  ]
+ },
+ {
+  "id": "fog",
+  "name": "Fog",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Every creature Strikes 1 Space to the right while this creature is in play.",
+  "effect": "Each creature on both sides [[strike|Strikes]] 1 [[space]] to the right of its normal target. From Space 4, it Strikes Space 1.",
+  "duration": "While this creature is in play, and until the end of the next turn after it [[die-creature]]",
+  "notes": [
+   "A creature with several [[strike|Strikes]] moves each of them.",
+   "Left and right are seen from your side of the board.",
+   "Weapons are not affected."
+  ]
+ },
+ {
+  "id": "frozen-away",
+  "name": "Frozen Away",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it Dies, the creature inside is set free in its Space.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Put a [[conjured]] {x} in this [[space]] instead of a [[corpse]]. The [[strike]] causes no [[overflow]].",
+  "limit": "Once per combat",
+  "notes": [
+   "You do not gain a [[bone]].",
+   "Graveyard Shift does the same but lets [[overflow]] through."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "freefall",
+  "name": "Freefall",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Your Airborne creatures cost 1 less while it is in play.",
+  "effect": "Your creatures with [[sigil:airborne]] cost 1 less, in any currency.",
+  "duration": "While this creature is in play",
+  "notes": [
+   "A cost cannot go below 1 this way.",
+   "Two creatures with Freefall do not add together."
+  ]
+ },
+ {
+  "id": "gold-digger",
+  "name": "Gold Digger",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "At the end of your turn, gain 1 Gold. Up to 5 per combat.",
+  "trigger": "At the end of your turn",
+  "effect": "You gain 1 [[gold]].",
+  "limit": "5 [[gold]] per combat from all your Gold Diggers together",
+  "notes": [
+   "You gain nothing in a battle against a player in your [[team]]."
+  ]
+ },
+ {
+  "id": "graveyard-shift",
+  "name": "Graveyard Shift",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When this creature Dies, a set card takes its place.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Put a [[conjured]] {x} in this [[space]] instead of a [[corpse]].",
+  "limit": "Once per combat",
+  "notes": [
+   "You do not gain a [[bone]]. [[overflow]] works as normal."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "herbivore",
+  "name": "Herbivore",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "This creature eats only Vegetables and Fruits.",
+  "effect": "You can Feed this creature only Vegetables and Fruits. It cannot eat Meat."
+ },
+ {
+  "id": "haunter",
+  "name": "Haunter",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it Dies, its other Sigils wait in its Space for your next creature there.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Its other Sigils stay in this [[space]]. The next creature that enters the Space gains them.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "Purple Sigils do not stay.",
+   "“When played” Sigils gained this way do not go off.",
+   "A [[corpse]] does not count as a creature."
+  ]
+ },
+ {
+  "id": "hunger",
+  "name": "Hunger",
+  "power": 1,
+  "color": "red",
+  "group": "tactical",
+  "short": "Discard a card from your Hand each turn, or this creature does not Strike.",
+  "trigger": "At the start of your [[combat-turn|Attack step]]",
+  "effect": "Discard 1 card from your [[hand]]. If you do not, this creature does not [[strike]] this turn.",
+  "notes": [
+   "[[fodder]] in your Fodder Pool is not in your [[hand]], so it does not count.",
+   "This has nothing to do with Hunger Points."
+  ]
+ },
+ {
+  "id": "hypermorphic",
+  "name": "Hypermorphic",
+  "power": 7,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "At the end of your turn, it becomes a random creature of the same rarity.",
+  "trigger": "At the end of your turn",
+  "effect": "Draw the next creature card of the same rarity. This creature becomes that card and keeps Hypermorphic.",
+  "notes": [
+   "Damage it has taken stays. Its new DEF is at least 1.",
+   "Purple Sigils on the new form do not work, and “when played” Sigils do not go off.",
+   "After combat it is the original card again.",
+   "Before combat, shuffle the Common or the Rare creature cards that nobody owns."
+  ]
+ },
+ {
+  "id": "hoarder",
+  "name": "Hoarder",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, take any card from your Deck into your Hand.",
+  "trigger": "When you play this creature",
+  "effect": "Choose 1 card from your [[deck]] and put it in your [[hand]]. Then shuffle your Deck.",
+  "limit": "Once per combat",
+  "notes": [
+   "You do not have to show the card.",
+   "Prophecy plans your next 3 draws. Hoarder gives 1 card now."
+  ]
+ },
+ {
+  "id": "impersonate",
+  "name": "Impersonate",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "When played, it becomes a copy of a creature from your opponent's Deck.",
+  "trigger": "When you play this creature",
+  "effect": "Your opponent shows 3 random creatures from their [[deck]]. Choose 1. This creature gains its ATK, DEF and Sigils.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "Purple Sigils are not copied. Copied “when played” Sigils do not go off.",
+   "The shown cards are shuffled back. If there are fewer than 3, they show what they have.",
+   "If there are none, nothing changes."
+  ]
+ },
+ {
+  "id": "inspiring-sacrifice",
+  "name": "Inspiring Sacrifice",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When Sacrificed, the creature you play gains its other Sigils until combat ends.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "target": "The creature you [[sacrifice|Sacrificed]] it for",
+  "effect": "The target gains this creature's other Yellow and Red Sigils.",
+  "duration": "Until combat ends",
+  "notes": [
+   "Inspiring Sacrifice itself is not passed on.",
+   "Green and Purple Sigils are not passed on.",
+   "Potent gives one small Sigil instead."
+  ]
+ },
+ {
+  "id": "kleptomorph",
+  "name": "Kleptomorph",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "Its first Strike on a creature steals all that creature's Sigils, or trades with them.",
+  "trigger": "This creature [[strike|Strikes]] a creature",
+  "target": "The creature it [[strike|Strikes]]",
+  "effect": "This creature takes all the target's Sigils and loses Kleptomorph. If this creature has other Sigils, the two creatures trade Sigils instead.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "Take the Sigils before damage is dealt.",
+   "“When played” Sigils gained this way do not go off.",
+   "Foolhardy and Weak Soul stop this."
+  ]
+ },
+ {
+  "id": "legion",
+  "name": "Legion",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When hit, it breaks apart into set cards in your Hand, 1 for each DEF it has left.",
+  "trigger": "This creature is hit by a [[strike]] and lives",
+  "effect": "Put 1 [[conjured]] {x} in your [[hand]] for each DEF it has left, up to 4. Then this creature [[die-creature]].",
+  "limit": "Once per combat",
+  "param": "card"
+ },
+ {
+  "id": "lengthy",
+  "name": "Lengthy",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "This creature fills 3 Spaces instead of 1.",
+  "effect": "This creature fills 3 [[adjacent]] [[space|Spaces]] on your side.",
+  "notes": [
+   "You need 3 empty [[space|Spaces]] to play it, counting Spaces your [[sacrifice|Sacrifices]] empty.",
+   "It has one DEF. A single attack that hits several of its [[space|Spaces]] hurts it once.",
+   "It [[strike|Strikes]] once per turn, at any one [[space]] [[opposing]] it. You choose.",
+   "When it [[die-creature]], it leaves one [[corpse]], in its leftmost [[space]]."
+  ]
+ },
+ {
+  "id": "leviathan",
+  "name": "Leviathan",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "This creature fills 4 Spaces instead of 1.",
+  "effect": "This creature fills all 4 [[space|Spaces]] on your side.",
+  "notes": [
+   "You need 4 empty [[space|Spaces]] to play it, counting Spaces your [[sacrifice|Sacrifices]] empty.",
+   "It has one DEF. A single attack that hits several of its [[space|Spaces]] hurts it once.",
+   "It [[strike|Strikes]] once per turn, at any one [[space]] [[opposing]] it. You choose.",
+   "When it [[die-creature]], it leaves one [[corpse]], in its leftmost [[space]]."
+  ]
+ },
+ {
+  "id": "loose-tail",
+  "name": "Loose Tail",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When hit and still alive, it moves 1 Space right and leaves a 0/2 tail behind.",
+  "trigger": "This creature is hit by a [[strike]] and lives",
+  "effect": "Move this creature 1 [[space]] right into an empty Space. Put a [[conjured]] [[creature:tail|Tail]] (0 ATK / 2 DEF) in the Space it left.",
+  "limit": "Once per combat",
+  "notes": [
+   "If the [[space]] to its right is full, nothing happens and the use is not spent."
+  ]
+ },
+ {
+  "id": "mirage",
+  "name": "Mirage",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When played, it looks like another creature from your Deck until it Strikes or is hit.",
+  "trigger": "When you play this creature",
+  "effect": "Put a random creature card from your [[deck]] on top of this one. Your opponent sees only that card.",
+  "duration": "Until this creature [[strike|Strikes]], is hit by a Strike or leaves play",
+  "notes": [
+   "You pay the real cost. Tell your opponent the amount.",
+   "Its other Sigils still work. Using one ends the disguise.",
+   "When it ends, shuffle the top card back into your [[deck]].",
+   "Covert plays the card face down instead."
+  ]
+ },
+ {
+  "id": "manipulate",
+  "name": "Manipulate",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Facing a Corpse, it brings that creature back on your side with half its DEF.",
+  "trigger": "This creature is [[opposing]] a [[corpse]] when you play it or at the end of your turn",
+  "effect": "Remove the [[corpse]]. Put a [[conjured]] copy of that creature in this [[space]], on top of this creature, with half its DEF, rounded up.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "This is your choice. The owner of the [[corpse]] gains its [[bone]] as normal.",
+   "While it is underneath, this creature does not [[strike]] and cannot be hit.",
+   "When the copy [[die-creature]], this creature is in the [[space]] again.",
+   "The copy has no Purple Sigils."
+  ]
+ },
+ {
+  "id": "mockery",
+  "name": "Mockery",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, its DEF can become the same as the Opposing creature's DEF, up to 8.",
+  "trigger": "When you play this creature",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "This creature's DEF may become equal to the target's current DEF, up to 8.",
+  "duration": "Until combat ends"
+ },
+ {
+  "id": "nick",
+  "name": "Nick",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, steal one Sigil of Power 2 to 5 from an enemy creature for this combat.",
+  "trigger": "When you play this creature",
+  "target": "One enemy creature in play",
+  "effect": "Take one Yellow Sigil of Power 2 to 5 from the target. This creature has it instead.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "A “when played” Sigil you steal does not go off.",
+   "Foolhardy and Weak Soul stop this."
+  ]
+ },
+ {
+  "id": "overwatch",
+  "name": "Overwatch",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When your opponent plays a creature, this creature Strikes it at once. Once per turn.",
+  "trigger": "Your opponent plays a creature",
+  "target": "The creature they played",
+  "effect": "This creature [[strike|Strikes]] the target, in any [[space]]. This Strike causes no [[overflow]].",
+  "limit": "Once per turn",
+  "notes": [
+   "It is your choice which creature to [[strike]], if they play several.",
+   "For an NPC, use it when a creature moves from the [[queue]] into a [[space]]."
+  ]
+ },
+ {
+  "id": "pathetic-sacrifice",
+  "name": "Pathetic Sacrifice",
+  "power": 1,
+  "color": "red",
+  "group": "tactical",
+  "short": "You cannot Sacrifice this creature or use the Hammer on it.",
+  "effect": "You cannot [[sacrifice]] this creature or use the [[hammer]] on it."
+ },
+ {
+  "id": "predator",
+  "name": "Predator",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "+2 ATK against smaller creatures.",
+  "trigger": "This creature [[strike|Strikes]] a creature",
+  "effect": "This creature has +2 ATK against a creature of a smaller size.",
+  "notes": [
+   "From small to big: Tiny, Small, Medium, Large. Use the sizes on the cards.",
+   "[[fodder]] is Small unless its card says otherwise."
+  ]
+ },
+ {
+  "id": "pinned-down",
+  "name": "Pinned Down",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "The Opposing creature cannot be Repositioned and Strikes only once per turn.",
+  "target": "The [[opposing]] enemy creature",
+  "effect": "The target cannot be [[reposition|Repositioned]]. It makes only 1 [[strike]] per turn, at the [[space]] [[opposing]] it.",
+  "duration": "While it is [[opposing]] this creature"
+ },
+ {
+  "id": "play-dead",
+  "name": "Play Dead",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "You may play it as a Corpse. It gets up at the start of your next turn.",
+  "trigger": "When you play this creature",
+  "effect": "You may put this creature in its [[space]] as a [[corpse]] (0 ATK / 1 DEF). At the start of your next turn, it stands up as itself.",
+  "notes": [
+   "Pay its normal cost.",
+   "When it stands up, you gain no [[bone]].",
+   "If it is hit while playing dead, it [[die-creature]] and you gain 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "poltergeist",
+  "name": "Poltergeist",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "Strikes cannot hurt it for 1 Round after you play it.",
+  "trigger": "When you play this creature",
+  "effect": "[[strike|Strikes]], weapons and items deal no damage to this creature, and cause no [[overflow]].",
+  "duration": "1 [[round]]",
+  "limit": "Once per combat",
+  "notes": [
+   "Airborne creatures still fly over it."
+  ]
+ },
+ {
+  "id": "potent",
+  "name": "Potent",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When Sacrificed, the creature you play gains a Yellow Sigil of Power 1.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "target": "The creature you [[sacrifice|Sacrificed]] it for",
+  "effect": "The target gains a Yellow Sigil of [[power]] 1 that you choose.",
+  "duration": "Until combat ends",
+  "limit": "One Sigil from Potent per creature"
+ },
+ {
+  "id": "prophecy",
+  "name": "Prophecy",
+  "power": 7,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, choose your next 3 draws and their order.",
+  "trigger": "When you play this creature",
+  "effect": "Look at your [[deck]] and choose 3 cards. Shuffle the rest, then put the 3 cards on top in any order.",
+  "limit": "Once per combat",
+  "notes": [
+   "With fewer than 3 cards, put them all in any order."
+  ]
+ },
+ {
+  "id": "proper-sacrifice",
+  "name": "Proper Sacrifice",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Counts as 2 Sacrifices instead of 1.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature counts as 2 [[sacrifice|Sacrifices]].",
+  "notes": [
+   "Extra value is wasted. You still gain only 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "phenomenal-sacrifice",
+  "name": "Phenomenal Sacrifice",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Counts as 5 Sacrifices instead of 1.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature counts as 5 [[sacrifice|Sacrifices]].",
+  "notes": [
+   "Extra value is wasted. You still gain only 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "queen-nest",
+  "name": "Queen Nest",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When another creature Dies, put a 1/1 Worker Bee in your Hand. Once per turn.",
+  "trigger": "Another creature [[die-creature]], on either side",
+  "effect": "Put a [[conjured]] [[creature:worker-bee|Worker Bee]] in your [[hand]]. It is 1 ATK / 1 DEF with [[sigil:airborne]] and costs 1 [[bone]].",
+  "limit": "Once per turn, 4 times per combat",
+  "notes": [
+   "A Worker Bee that [[die-creature]] does not count."
+  ]
+ },
+ {
+  "id": "remembrance",
+  "name": "Remembrance",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, it gains the Sigils of a creature in your Discard Pile.",
+  "trigger": "When you play this creature",
+  "effect": "Choose a creature in your [[discard]]. This Sigil is replaced by that creature's Sigils.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "Purple Sigils are not gained, and “when played” Sigils do not go off.",
+   "The chosen card stays in the [[discard]]."
+  ]
+ },
+ {
+  "id": "rampage",
+  "name": "Rampage",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "It walks 1 Space each turn. Once per combat it drags a creature into your Deck.",
+  "trigger": "At the end of your turn",
+  "effect": "Move this creature 1 [[space]] right at the end of your turn. If that Space is full or off the edge, turn around and move left.",
+  "limit": "It can take one creature per combat",
+  "notes": [
+   "If the same enemy creature is [[opposing]] it at the end of your turn and at the end of your opponent's next turn, shuffle that creature into your [[deck]].",
+   "The creature goes back to its owner when combat ends.",
+   "It cannot take a boss or a creature with Anchor Down."
+  ]
+ },
+ {
+  "id": "scrambler",
+  "name": "Scrambler",
+  "power": 6,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When Sacrificed, it adds up to 3 ATK and 3 DEF to your new creature, then evens out its stats.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "target": "The creature you [[sacrifice|Sacrificed]] it for",
+  "effect": "Add this creature's ATK and DEF to the target, up to 3 each. Then share all its points evenly between ATK and DEF. An odd point goes to DEF.",
+  "duration": "Until combat ends",
+  "limit": "Once per target per combat",
+  "notes": [
+   "Example: 3 ATK / 6 DEF is 9 points. It becomes 4 ATK / 5 DEF."
+  ]
+ },
+ {
+  "id": "spiders-web",
+  "name": "Spiders Web",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When an enemy creature is Repositioned, it takes 1 damage.",
+  "trigger": "An enemy creature is [[reposition|Repositioned]]",
+  "target": "That creature",
+  "effect": "The target takes 1 damage.",
+  "duration": "While this creature is in play",
+  "limit": "Once per creature per turn",
+  "notes": [
+   "Playing a card is not a [[reposition]].",
+   "This is damage, not a [[strike]]. Sigils that need a Strike do not go off."
+  ]
+ },
+ {
+  "id": "snare",
+  "name": "Snare",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "It swallows the first creature that Strikes it and takes no damage. Once per combat.",
+  "trigger": "This creature is hit by a creature's [[strike]]",
+  "effect": "This creature takes no damage. Remove the attacker from play and hold it.",
+  "duration": "2 [[round|Rounds]], or until this creature leaves play",
+  "limit": "Once per combat",
+  "notes": [
+   "The held creature then returns to the [[opposing]] [[space]]. If that Space is full, it goes to its owner's [[hand]].",
+   "It keeps its damage and its Sigils.",
+   "It cannot hold a boss."
+  ]
+ },
+ {
+  "id": "stubborn",
+  "name": "Stubborn",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Its ATK and DEF cannot be swapped, or set to a number, by another card.",
+  "effect": "Other cards, items and Features cannot swap this creature's ATK and DEF or set them to a number.",
+  "notes": [
+   "Bonuses, penalties and damage still work.",
+   "It stops Bewilder, for example.",
+   "Foolhardy stops every change, and costs more."
+  ]
+ },
+ {
+  "id": "schooling",
+  "name": "Schooling",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it Strikes a creature, put a 1/1 Piranha in your Hand. Once per turn.",
+  "trigger": "This creature [[strike|Strikes]] a creature",
+  "effect": "Put a [[conjured]] [[creature:piranha|Piranha]] (1 ATK / 1 DEF, free) in your [[hand]].",
+  "limit": "Once per turn, 3 times per combat"
+ },
+ {
+  "id": "transformer",
+  "name": "Transformer",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "At the end of each of your turns, it changes to its other form.",
+  "trigger": "At the end of your turn",
+  "effect": "This creature becomes {x}.",
+  "notes": [
+   "Damage it has taken stays. Its new DEF is at least 1.",
+   "Its other form changes back in the same way."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "twister",
+  "name": "Twister",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When hit and still alive, it changes to its other form.",
+  "trigger": "This creature is hit by a [[strike]] and lives",
+  "effect": "This creature becomes {x}.",
+  "limit": "Once per turn",
+  "notes": [
+   "Damage it has taken stays. Its new DEF is at least 1."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "trophy-kill",
+  "name": "Trophy Kill",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it kills a creature, put a set card in your Hand. Once per turn.",
+  "trigger": "A creature [[die-creature]] to this creature's [[strike]]",
+  "effect": "Put a [[conjured]] {x} in your [[hand]].",
+  "limit": "Once per turn",
+  "notes": [
+   "Several kills in one turn still give one card."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "termite-king",
+  "name": "Termite King",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "Lets your Termatriarch make Termites while both are in play.",
+  "effect": "Your creature with [[sigil:termatriarch]] can make Termites.",
+  "duration": "While both are in play on your side",
+  "notes": [
+   "It does nothing without a Termatriarch."
+  ]
+ },
+ {
+  "id": "termatriarch",
+  "name": "Termatriarch",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "With a Termite King on your side, gain a 1/1 Termite at the start of your turn.",
+  "trigger": "At the start of your turn",
+  "requires": "A creature with [[sigil:termite-king]] is in play on your side",
+  "effect": "Put a [[conjured]] [[creature:termite|Termite]] (1 ATK / 1 DEF, free) in your [[hand]].",
+  "limit": "Once per turn, 4 times per combat",
+  "notes": [
+   "If both parents have a bonus to ATK or DEF, the Termite has +1 in that stat."
+  ]
+ },
+ {
+  "id": "terrain-shift",
+  "name": "Terrain Shift",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When played, its own Stadium comes into play for free.",
+  "trigger": "When you play this creature",
+  "effect": "Put the [[stadium]] {x} into play for free, even if you do not own the card. It replaces the Stadium in play.",
+  "notes": [
+   "It does not count as the one [[stadium]] you may play this turn.",
+   "The [[stadium]] is [[conjured]]."
+  ],
+  "param": "stadium"
+ },
+ {
+  "id": "twin-bond",
+  "name": "Twin Bond",
+  "power": 7,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, a twin appears beside it. They share one DEF and fall together.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[conjured]] copy of this creature in an [[adjacent]] [[space]]. Both share one DEF, and when one leaves play, so does the other.",
+  "limit": "Once per combat",
+  "notes": [
+   "If both [[adjacent]] [[space|Spaces]] are full, you may remove one of your cards there. It leaves no [[corpse]] and gives no [[bone|Bones]].",
+   "An attack that hits both creatures hurts the shared DEF twice.",
+   "The copy is created, not played, so “when played” Sigils on it do not go off."
+  ]
+ },
+ {
+  "id": "trio",
+  "name": "Trio",
+  "power": 8,
+  "color": "purple",
+  "group": "tactical",
+  "short": "When played, a Conjured copy appears on each side of it.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[conjured]] copy of this creature in each empty [[adjacent]] [[space]].",
+  "limit": "Once per combat",
+  "notes": [
+   "The copy is created, not played, so “when played” Sigils on it do not go off.",
+   "You can [[sacrifice]] a copy, but it gives no [[bone]]."
+  ]
+ },
+ {
+  "id": "teleportation",
+  "name": "Teleportation",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "At the start of your turn, you may move it to any empty Space on your side.",
+  "trigger": "At the start of your turn",
+  "effect": "You may move this creature to any empty [[space]] on your side.",
+  "notes": [
+   "This is a [[reposition]], so Anchor Down and Pinned Down stop it.",
+   "To swap two creatures, use Reroute or Teleporter."
+  ]
+ },
+ {
+  "id": "trinket-bearer",
+  "name": "Trinket Bearer",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, draw a Find card to use in this combat.",
+  "trigger": "When you play this creature",
+  "effect": "Draw 1 Find card. If you have not used it when combat ends, it is gone. You cannot sell it or give it away.",
+  "limit": "Once per combat",
+  "notes": [
+   "Find cards are the 20 small items marked “Find”. Shuffle them together.",
+   "It takes no [[pack]] slot, and using it still costs your [[bonus-action]]."
+  ]
+ },
+ {
+  "id": "venator",
+  "name": "Venator",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When it kills a creature, it changes to its other form.",
+  "trigger": "A creature [[die-creature]] to this creature's [[strike]]",
+  "effect": "This creature becomes {x}.",
+  "limit": "Once per turn",
+  "notes": [
+   "Damage it has taken stays. Its new DEF is at least 1.",
+   "Its other form changes back in the same way."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "valuable",
+  "name": "Valuable",
+  "power": 0,
+  "color": "green",
+  "group": "tactical",
+  "short": "When an enemy kills it, you gain Gold. Once per combat.",
+  "trigger": "This creature [[die-creature]] to an enemy [[strike]] or effect",
+  "effect": "You gain {x} [[gold]].",
+  "limit": "Once per combat for each creature",
+  "notes": [
+   "It gives nothing if you [[sacrifice]] it or use the [[hammer]] on it.",
+   "It gives nothing in a battle against a player in your [[team]]."
+  ],
+  "param": "gold"
+ },
+ {
+  "id": "weak-soul",
+  "name": "Weak Soul",
+  "power": 1,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Its Sigils cannot be moved to or from another card.",
+  "effect": "No effect can copy, move or steal this creature's Sigils, or give it new ones.",
+  "notes": [
+   "Its Sigils can still be switched off.",
+   "Foolhardy also protects its ATK and DEF."
+  ]
+ },
+ {
+  "id": "witness",
+  "name": "Witness",
+  "power": 4,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Pay 2 Bones: a creature gains 2 DEF, but takes 1 more damage from each hit.",
+  "cost": "free",
+  "price": "2 Bones",
+  "target": "One creature in play",
+  "effect": "The target has +2 DEF and takes 1 more damage from each hit.",
+  "duration": "Until combat ends",
+  "limit": "3 times per combat",
+  "notes": [
+   "Use it in your [[combat-turn|Main step]]. It can be used on the same creature more than once, and both parts add up.",
+   "You may choose an enemy creature."
+  ]
+ },
+ {
+  "id": "wing-clipper",
+  "name": "Wing Clipper",
+  "power": 5,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "When played, all enemy creatures in play lose Airborne until combat ends.",
+  "trigger": "When you play this creature",
+  "effect": "Each enemy creature in play loses [[sigil:airborne]].",
+  "duration": "Until combat ends",
+  "notes": [
+   "Creatures your opponent plays later are not affected."
+  ]
+ },
+ {
+  "id": "worthy-sacrifice",
+  "name": "Worthy Sacrifice",
+  "power": 7,
+  "color": "yellow",
+  "group": "tactical",
+  "short": "Counts as 3 Sacrifices instead of 1.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature counts as 3 [[sacrifice|Sacrifices]].",
+  "notes": [
+   "Extra value is wasted. You still gain only 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "absorber",
+  "name": "Absorber",
+  "power": 5,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "When an Adjacent creature is hit, it gains that much DEF, up to 4 per combat.",
+  "trigger": "A creature [[adjacent]] to this one is hit by a [[strike]]",
+  "effect": "This creature gains DEF equal to the damage dealt.",
+  "duration": "Until combat ends",
+  "limit": "At most 4 DEF per combat"
+ },
+ {
+  "id": "anchor-down",
+  "name": "Anchor Down",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "This creature cannot be Repositioned.",
+  "effect": "This creature cannot be [[reposition|Repositioned]] by any effect, from either side.",
+  "notes": [
+   "It also cannot be returned to a [[hand]] or a [[deck]] by an enemy."
+  ]
+ },
+ {
+  "id": "bodyguard",
+  "name": "Bodyguard",
+  "power": 4,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "It can be played on top of one of your creatures and takes the hits for it.",
+  "trigger": "When you play this creature",
+  "effect": "You may put this creature in the same [[space]] as one of your creatures, on top of it. [[strike|Strikes]] hit this creature first, and the one underneath cannot be targeted.",
+  "duration": "Until this creature leaves play",
+  "notes": [
+   "The creature underneath still [[strike|Strikes]]. This creature does not Strike while it is on top.",
+   "[[overflow]] from this creature hits the creature underneath.",
+   "When it [[die-creature]], it leaves no [[corpse]]. You gain its [[bone]] at once.",
+   "A [[space]] holds only one Bodyguard.",
+   "It cannot cover a creature that Strikes more than one Space."
+  ]
+ },
+ {
+  "id": "backstep",
+  "name": "Backstep",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Once per combat, it steps 1 Space left and a Strike misses it.",
+  "trigger": "This creature would be hit by a [[strike]]",
+  "effect": "Move this creature 1 [[space]] left into an empty Space. The [[strike]] misses and deals no damage.",
+  "limit": "Once per combat",
+  "notes": [
+   "It does not become a [[direct-strike]].",
+   "If the [[space]] to its left is full or off the edge, nothing happens and the use is not spent.",
+   "Jumper moves when an enemy arrives. Backstep moves when a [[strike]] comes."
+  ]
+ },
+ {
+  "id": "cowardly",
+  "name": "Cowardly",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It does not Strike a creature with 2 or more ATK above its own.",
+  "trigger": "This creature would [[strike]] a creature",
+  "effect": "This creature does not [[strike]] a creature whose ATK is at least 2 higher than its own.",
+  "notes": [
+   "It still [[strike|Strikes]] an empty [[space]]."
+  ]
+ },
+ {
+  "id": "cute",
+  "name": "Cute",
+  "power": 6,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "A creature that Strikes it is Stunned.",
+  "trigger": "This creature is hit by a creature's [[strike]]",
+  "effect": "The attacker is [[stunned]].",
+  "notes": [
+   "This works even if the [[strike]] kills this creature.",
+   "A creature that has just been [[stunned]] cannot be Stunned again at once.",
+   "Honk does this only 1 time in 4."
+  ]
+ },
+ {
+  "id": "caustic",
+  "name": "Caustic",
+  "power": 8,
+  "color": "purple",
+  "group": "defensive",
+  "short": "When it Dies to a Strike, the creature that killed it takes 5 damage.",
+  "trigger": "This creature [[die-creature]] to a creature's [[strike]]",
+  "effect": "The attacker takes 5 damage.",
+  "limit": "Once per combat",
+  "notes": [
+   "Stone and Poison Resistant creatures take no damage.",
+   "This damage causes no [[overflow]]."
+  ]
+ },
+ {
+  "id": "crunchy",
+  "name": "Crunchy",
+  "power": 1,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "When Sacrificed, it gives 1 more Bone.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "You gain 1 more [[bone]].",
+  "limit": "Once per turn",
+  "notes": [
+   "With the normal [[bone]], that makes 2."
+  ]
+ },
+ {
+  "id": "devour",
+  "name": "Devour",
+  "power": 7,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "When played, it gains the ATK and DEF of the creatures Sacrificed for it, up to 4 each.",
+  "trigger": "When you play this creature",
+  "effect": "This creature gains the current ATK and DEF of the creatures you [[sacrifice|Sacrificed]] to play it, up to 4 ATK and 4 DEF.",
+  "duration": "Until combat ends"
+ },
+ {
+  "id": "durable",
+  "name": "Durable",
+  "power": 5,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "It cannot lose more than 2 DEF from a single hit.",
+  "effect": "A single [[strike]] or effect takes at most 2 DEF from this creature.",
+  "notes": [
+   "Use this after doubling and other changes.",
+   "Damage it prevents does not become [[overflow]]."
+  ]
+ },
+ {
+  "id": "endangered",
+  "name": "Endangered",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It Dies at the end of your third turn with it in play.",
+  "trigger": "At the end of your turn, if this creature has been in play for 3 of your turns",
+  "effect": "This creature [[die-creature]]."
+ },
+ {
+  "id": "exhaustion",
+  "name": "Exhaustion",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It loses 1 ATK for each DEF it has lost.",
+  "effect": "This creature has 1 less ATK for each DEF it has lost.",
+  "notes": [
+   "If its DEF is [[heal|Restored]], its ATK comes back too.",
+   "ATK cannot go below 0."
+  ]
+ },
+ {
+  "id": "fearful",
+  "name": "Fearful",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "When hit and still alive, it runs back to your Hand.",
+  "trigger": "This creature is hit by a [[strike]] and lives",
+  "effect": "Return this creature to your [[hand]].",
+  "notes": [
+   "You cannot play it again until your next turn, and you pay its cost again.",
+   "It comes back with full DEF."
+  ]
+ },
+ {
+  "id": "fire-resistant",
+  "name": "Fire Resistant",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Burning does not hurt this creature.",
+  "effect": "This creature takes no damage from [[burning]].",
+  "notes": [
+   "[[strike|Strikes]] by Fire creatures still hurt it, even double.",
+   "It can still pass [[burning]] on."
+  ]
+ },
+ {
+  "id": "fluffy",
+  "name": "Fluffy",
+  "power": 1,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "The first Strike against it each combat deals 2 less damage.",
+  "trigger": "This creature is hit by a [[strike]] for the first time in a combat",
+  "effect": "Reduce the damage of that [[strike]] by 2.",
+  "limit": "Once per combat"
+ },
+ {
+  "id": "fragile",
+  "name": "Fragile",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It loses 1 DEF each time it has Struck.",
+  "trigger": "This creature has finished its [[strike|Strikes]] for the turn",
+  "effect": "This creature loses 1 DEF."
+ },
+ {
+  "id": "fixed-form",
+  "name": "Fixed Form",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "After 2 turns in play, it changes into a set creature.",
+  "trigger": "At the end of your turn, if this creature has been in play for 2 of your turns",
+  "effect": "This creature becomes {x}, with full DEF.",
+  "duration": "Until combat ends",
+  "notes": [
+   "The turn you play it does not count.",
+   "Turns count from zero again if it leaves play."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "fledgling",
+  "name": "Fledgling",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "After 3 turns in play, it grows up. Feeding it in combat saves 1 turn.",
+  "trigger": "At the end of your turn, if this creature has been in play for 3 of your turns",
+  "effect": "This creature becomes {x}, with full DEF.",
+  "duration": "Until combat ends",
+  "notes": [
+   "The turn you play it does not count.",
+   "Turns count from zero again if it leaves play.",
+   "If you Feed it in combat, that counts as 1 turn. This works once per turn."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "fatal-flank",
+  "name": "Fatal Flank",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "When it Dies, a set card appears on each side of it.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Put a [[conjured]] {x} in each empty [[adjacent]] [[space]].",
+  "limit": "Once per combat",
+  "param": "card"
+ },
+ {
+  "id": "flank-blast",
+  "name": "Flank Blast",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "When it Dies, your Adjacent creatures take 4 damage.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Your creatures [[adjacent]] to this one take 4 damage.",
+  "notes": [
+   "Firebomb also hits the enemy. This hits only your side."
+  ]
+ },
+ {
+  "id": "flammable",
+  "name": "Flammable",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It Dies if a Burning or Ignition creature Strikes it.",
+  "trigger": "This creature is hit by a [[strike]] from a creature that is [[burning]] or has [[sigil:ignition]]",
+  "effect": "This creature [[die-creature]].",
+  "notes": [
+   "There is no [[overflow]] beyond the normal damage of the [[strike]]."
+  ]
+ },
+ {
+  "id": "gigantic",
+  "name": "Gigantic",
+  "power": 7,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Strikes that would hit you hit this creature instead.",
+  "trigger": "You would be hit by a [[direct-strike]]",
+  "effect": "A [[direct-strike]] on you hits this creature instead.",
+  "notes": [
+   "Damage above its DEF is lost. It does not go on to you.",
+   "[[overflow]] from your other creatures still hits you.",
+   "With two Gigantic creatures, the leftmost one is hit."
+  ]
+ },
+ {
+  "id": "gathered-form",
+  "name": "Gathered Form",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "After 3 turns in play, it grows up. Feeding it in combat saves 1 turn.",
+  "trigger": "At the end of your turn, if this creature has been in play for 3 of your turns",
+  "effect": "This creature becomes {x}, with full DEF.",
+  "duration": "Until combat ends",
+  "notes": [
+   "The turn you play it does not count.",
+   "Turns count from zero again if it leaves play.",
+   "It is the same as Fixed Form, but 1 turn slower."
+  ],
+  "param": "card"
+ },
+ {
+  "id": "home-run",
+  "name": "Home Run",
+  "power": 1,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "It always Strikes the Space facing where you first played it.",
+  "effect": "This creature always [[strike|Strikes]] the [[space]] that [[opposing|Opposed]] it when you played it, even after it is [[reposition|Repositioned]].",
+  "duration": "Until combat ends",
+  "notes": [
+   "If it also has a Sigil that changes its target, use that Sigil instead."
+  ]
+ },
+ {
+  "id": "honk",
+  "name": "Honk",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "The first creature that Strikes it each combat is Stunned.",
+  "trigger": "This creature is hit by a creature's [[strike]]",
+  "effect": "The attacker is [[stunned]].",
+  "limit": "Once per combat"
+ },
+ {
+  "id": "incubator",
+  "name": "Incubator",
+  "power": 8,
+  "color": "purple",
+  "group": "defensive",
+  "short": "After 2 turns in play, gain a free Egg that hatches into the same creature.",
+  "trigger": "At the start of your turn, if this creature has been in play for 2 of your turns",
+  "effect": "Put a [[conjured]] [[creature:egg|Egg]] (0 ATK / 1 DEF, free) in your [[hand]]. At the start of your next turn after you play the Egg, it becomes a copy of this creature.",
+  "limit": "Once per combat",
+  "notes": [
+   "The copy is [[conjured]] and has no Incubator.",
+   "If the Egg [[die-creature]], it leaves no [[corpse]] and does not hatch."
+  ]
+ },
+ {
+  "id": "last-stand",
+  "name": "Last Stand",
+  "power": 1,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "When damage leaves it at 1 DEF, it has +2 ATK.",
+  "trigger": "Damage leaves this creature at exactly 1 DEF",
+  "effect": "This creature has +2 ATK.",
+  "duration": "While it has 1 DEF",
+  "notes": [
+   "It must have lost DEF in this combat. A creature with 1 full DEF gets nothing."
+  ]
+ },
+ {
+  "id": "mighty-leap",
+  "name": "Mighty Leap",
+  "power": 1,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Airborne creatures cannot fly over it.",
+  "trigger": "An Airborne creature would [[strike]] over this creature",
+  "effect": "A [[strike]] from an [[sigil:airborne]] creature at this [[space]] hits this creature instead of you."
+ },
+ {
+  "id": "metamorphosis",
+  "name": "Metamorphosis",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "After 2 turns in play, it becomes a random creature from your Deck of the same cost or less.",
+  "trigger": "At the end of your turn, if this creature has been in play for 2 of your turns",
+  "effect": "This creature becomes a [[conjured]] copy of a random creature in your [[deck]] with the same cost or less.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "The turn you play it does not count.",
+   "The copy has full DEF and no Metamorphosis. Its “when played” Sigils do not go off.",
+   "Compare only the amount of the cost, not the currency.",
+   "If no card fits, nothing happens."
+  ]
+ },
+ {
+  "id": "many-lives",
+  "name": "Many Lives",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "It can be Sacrificed several times before it leaves play.",
+  "trigger": "This creature is [[sacrifice|Sacrificed]]",
+  "effect": "This creature pays the [[sacrifice]] but stays in play. You can do this {x} times per combat.",
+  "limit": "Per card, until its lives are used up",
+  "notes": [
+   "It gives no [[bone]] while it stays in play.",
+   "Once the lives are gone, the next [[sacrifice]] removes it as normal.",
+   "[[strike|Strikes]] and other damage kill it as normal.",
+   "It can pay only once for the same card."
+  ],
+  "param": "times"
+ },
+ {
+  "id": "neutered",
+  "name": "Neutered",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "Its ATK is 0 until the end of its owner's next turn.",
+  "effect": "This creature's ATK is 0.",
+  "duration": "Until the end of its owner's next turn. Then this Sigil is gone until combat ends",
+  "notes": [
+   "If it is printed on a card, it counts from the turn you play the card."
+  ]
+ },
+ {
+  "id": "neutered-latch",
+  "name": "Neutered Latch",
+  "power": 4,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Action and 2 Bones: one creature has 0 ATK on its next turn. Costs 2 more each time.",
+  "cost": "action",
+  "price": "2 Bones",
+  "target": "One enemy creature",
+  "effect": "The target gains [[sigil:neutered]]. Each use after that costs 2 more [[bone|Bones]] this combat.",
+  "limit": "Once per turn"
+ },
+ {
+  "id": "pushover",
+  "name": "Pushover",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It Dies as soon as an enemy creature is Opposing it.",
+  "trigger": "An enemy creature is [[opposing]] this creature",
+  "effect": "This creature [[die-creature]].",
+  "notes": [
+   "A [[corpse]] or [[terrain]] card does not count.",
+   "If you play it [[opposing]] a creature, it [[die-creature]] at once."
+  ]
+ },
+ {
+  "id": "prickly",
+  "name": "Prickly",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "A creature that Strikes it takes 1 damage.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "The attacker takes 1 damage.",
+  "notes": [
+   "Prickly, Quills and Surging Quills do not add together. Use the highest.",
+   "This works even if the [[strike]] kills this creature."
+  ]
+ },
+ {
+  "id": "poison-resistant",
+  "name": "Poison Resistant",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Poison cannot hurt this creature.",
+  "effect": "This creature cannot be [[poisoned]]. [[sigil:poisonous]], [[sigil:venomous]], [[sigil:toxic]] and [[sigil:caustic]] do nothing to it.",
+  "notes": [
+   "Normal damage from the same [[strike]] still counts."
+  ]
+ },
+ {
+  "id": "quills",
+  "name": "Quills",
+  "power": 4,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "A creature that Strikes it takes 2 damage.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "The attacker takes 2 damage.",
+  "notes": [
+   "Prickly, Quills and Surging Quills do not add together. Use the highest.",
+   "This works even if the [[strike]] kills this creature."
+  ]
+ },
+ {
+  "id": "repulsion",
+  "name": "Repulsion",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "This creature cannot Strike.",
+  "effect": "This creature cannot [[strike]], whatever other Sigils say.",
+  "notes": [
+   "Other effects can still deal damage for it, such as Quills."
+  ]
+ },
+ {
+  "id": "regeneration",
+  "name": "Regeneration",
+  "power": 4,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "At the start of your turn, Restore 1 DEF to it.",
+  "trigger": "At the start of your turn",
+  "effect": "[[heal]] 1 DEF to this creature."
+ },
+ {
+  "id": "split",
+  "name": "Split",
+  "power": 8,
+  "color": "purple",
+  "group": "defensive",
+  "short": "When hurt and still alive, it splits into two half size copies beside it.",
+  "trigger": "This creature takes damage and lives",
+  "effect": "Remove this creature from play. Put a [[conjured]] copy in each empty [[adjacent]] [[space]], with half its current ATK and DEF, rounded up, and no Split.",
+  "limit": "Once per combat",
+  "notes": [
+   "It leaves no [[corpse]] and gives no [[bone]].",
+   "With one empty [[adjacent]] [[space]], you get one copy. With none, nothing happens."
+  ]
+ },
+ {
+  "id": "splash-zone",
+  "name": "Splash Zone",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "When hit, its neighbours and the Opposing creature take 1 damage.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "The creatures [[adjacent]] to this one and [[opposing]] it take 1 damage.",
+  "notes": [
+   "This is damage, not a [[strike]], so it does not set off another Splash Zone."
+  ]
+ },
+ {
+  "id": "safeguard",
+  "name": "Safeguard",
+  "power": 7,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "The first damage it would take each combat is prevented.",
+  "trigger": "This creature would take damage for the first time in a combat",
+  "effect": "Prevent all of that damage. Then this Sigil is gone until combat ends.",
+  "limit": "Once per combat",
+  "notes": [
+   "No damage also means no [[overflow]].",
+   "It does not come back if this creature returns to your [[hand]] or is given Safeguard again."
+  ]
+ },
+ {
+  "id": "spore",
+  "name": "Spore",
+  "power": 5,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "After a full turn in play, a 1/1 Myconid grows beside it each turn, up to 2 per combat.",
+  "trigger": "At the start of your turn",
+  "effect": "Put a [[conjured]] [[creature:myconid|Myconid]] (1 ATK / 1 DEF) in an empty [[adjacent]] [[space]] of your choice.",
+  "limit": "Once per turn, 2 times per combat",
+  "notes": [
+   "If both [[adjacent]] [[space|Spaces]] are full, nothing happens and the use is not spent."
+  ]
+ },
+ {
+  "id": "stone",
+  "name": "Stone",
+  "power": 3,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Only Strikes, weapons and items can damage it. Poison and fire do nothing to it.",
+  "effect": "Only [[strike|Strikes]], weapons and items can damage this creature. It cannot be [[poisoned]] or [[burning]].",
+  "notes": [
+   "These Sigils also do nothing to it: [[sigil:venomous]], [[sigil:toxic]], [[sigil:caustic]], [[sigil:envelope]]."
+  ]
+ },
+ {
+  "id": "staggered",
+  "name": "Staggered",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It loses 1 ATK at the start of each of your turns, until it reaches 0.",
+  "trigger": "At the start of your turn",
+  "effect": "This creature loses 1 ATK. At 0 ATK, this Sigil is gone.",
+  "duration": "Until combat ends"
+ },
+ {
+  "id": "subaquatic-spines",
+  "name": "Subaquatic Spines",
+  "power": 7,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "It dives on your opponent's turn. Creatures that Strike its Space take 1 damage.",
+  "trigger": "At the end of your turn",
+  "effect": "This creature is [[submerged]]. A creature that [[strike|Strikes]] its [[space]] takes 1 damage.",
+  "duration": "Until the start of your next turn",
+  "notes": [
+   "Its [[space]] counts as empty, so those [[strike|Strikes]] are [[direct-strike|Direct Strikes]] on you."
+  ]
+ },
+ {
+  "id": "soak",
+  "name": "Soak",
+  "power": 0,
+  "color": "green",
+  "group": "defensive",
+  "short": "Each hit deals 1 less damage. After enough hits, it Strikes back with its DEF and Dies.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "Reduce each damage to this creature by 1. After it has been hit by {x} [[strike|Strikes]] and lives, it Strikes with ATK equal to its current DEF, then [[die-creature]].",
+  "notes": [
+   "It [[strike|Strikes]] the [[opposing]] [[space]].",
+   "A [[strike]] that is reduced to 0 still counts as a hit."
+  ],
+  "param": "strikes"
+ },
+ {
+  "id": "surging-quills",
+  "name": "Surging Quills",
+  "power": 3,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "An attacker takes 1 damage for each time this creature was hurt, up to 3.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "The attacker takes 1 damage for each time this creature has taken damage in this combat, up to 3.",
+  "notes": [
+   "Count this [[strike]] too.",
+   "Prickly, Quills and Surging Quills do not add together. Use the highest."
+  ]
+ },
+ {
+  "id": "trajectile-quills",
+  "name": "Trajectile Quills",
+  "power": 3,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "When hit, you deal 1 damage to any enemy card.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "target": "One enemy card in play, chosen by you",
+  "effect": "The target takes 1 damage.",
+  "notes": [
+   "It does add to Prickly, Quills or Surging Quills, because it can hit another card."
+  ]
+ },
+ {
+  "id": "undying",
+  "name": "Undying",
+  "power": 8,
+  "color": "purple",
+  "group": "defensive",
+  "short": "When it Dies, it returns to your Hand. Once per combat.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Return this creature to your [[hand]] instead of the [[discard]].",
+  "limit": "Once per combat",
+  "notes": [
+   "It leaves no [[corpse]] and gives no [[bone]].",
+   "You cannot play it again until your next turn, and you pay its cost again."
+  ]
+ },
+ {
+  "id": "withering",
+  "name": "Withering",
+  "power": 1,
+  "color": "red",
+  "group": "defensive",
+  "short": "It loses 1 DEF at the end of each of your turns.",
+  "trigger": "At the end of your turn",
+  "effect": "This creature loses 1 DEF."
+ },
+ {
+  "id": "waste-not",
+  "name": "Waste Not",
+  "power": 4,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "Facing a Corpse, it eats it instead of Striking and gains 1 DEF.",
+  "trigger": "This creature would [[strike]] a [[corpse]]",
+  "effect": "Remove the [[corpse]] instead. This creature gains 1 DEF.",
+  "duration": "Until combat ends",
+  "notes": [
+   "The owner of the [[corpse]] still gains 1 [[bone]]."
+  ]
+ },
+ {
+  "id": "waterbird",
+  "name": "Waterbird",
+  "power": 2,
+  "color": "yellow",
+  "group": "defensive",
+  "short": "It can Strike Submerged creatures and makes them surface.",
+  "trigger": "This creature [[strike|Strikes]] a [[space]] with a [[submerged]] creature",
+  "effect": "The [[submerged]] creature comes back at once, and this creature [[strike|Strikes]] it instead of you."
+ },
+ {
+  "id": "burning",
+  "name": "Burning",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "Takes 1 damage at the end of every turn. Spreads to creatures that Strike it.",
+  "effect": "This creature is [[burning]]. It takes 1 damage at the end of each turn, yours and your opponent's.",
+  "notes": [
+   "A creature that [[strike|Strikes]] it is [[burning]] too, until combat ends.",
+   "Stone creatures cannot be [[burning]]. Fire Resistant creatures take no damage from it."
+  ]
+ },
+ {
+  "id": "corpse-counter",
+  "name": "Corpse Counter",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "When played, +1 ATK for each creature that has Died this combat, up to 4.",
+  "trigger": "When you play this creature",
+  "effect": "This creature has +1 ATK for each creature that has [[die-creature|Died]] or been [[sacrifice|Sacrificed]] in this combat, up to +4.",
+  "duration": "Until combat ends",
+  "notes": [
+   "Count both sides, and count [[fodder]].",
+   "The bonus is set when you play it. Later deaths do not add to it."
+  ]
+ },
+ {
+  "id": "crossbones",
+  "name": "Crossbones",
+  "power": 1,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played, gain 2 Bones.",
+  "trigger": "When you play this creature",
+  "effect": "You gain 2 [[bone|Bones]].",
+  "limit": "Once per combat"
+ },
+ {
+  "id": "dam-builder",
+  "name": "Dam Builder",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "When played, put a 0/3 Dam in each empty Space beside it.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[conjured]] [[item:dam|Dam]] (0 ATK / 3 DEF [[terrain]]) in each empty [[adjacent]] [[space]].",
+  "limit": "Once per combat"
+ },
+ {
+  "id": "envelope",
+  "name": "Envelope",
+  "power": 8,
+  "color": "purple",
+  "group": "environmental",
+  "short": "Once per combat, it swallows an Opposing creature with equal or lower DEF.",
+  "trigger": "This creature would [[strike]] the [[opposing]] creature",
+  "target": "The [[opposing]] creature, if its DEF is equal to or lower than this creature's DEF",
+  "effect": "Remove the target from play until combat ends. This creature gains +1 ATK, +1 DEF and the target's Sigils.",
+  "duration": "Until combat ends",
+  "limit": "Once per combat",
+  "notes": [
+   "It does this instead of its [[strike]].",
+   "The target leaves no [[corpse]]. Its owner gets it back after combat.",
+   "Purple Sigils are not gained.",
+   "Stone creatures and bosses cannot be swallowed."
+  ]
+ },
+ {
+  "id": "firebomb",
+  "name": "Firebomb",
+  "power": 2,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When it Dies, Adjacent and Opposing creatures take 2 damage and start Burning.",
+  "trigger": "This creature [[die-creature]]",
+  "effect": "Each creature [[adjacent]] to this one or [[opposing]] it takes 2 damage. Those that live are [[burning]].",
+  "notes": [
+   "Your own [[adjacent]] creatures are hit too, unless a Feature says otherwise."
+  ]
+ },
+ {
+  "id": "fan-tailed",
+  "name": "Fan Tailed",
+  "power": 3,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played, one of your other creatures has Airborne this turn.",
+  "trigger": "When you play this creature",
+  "target": "One of your other creatures in play",
+  "effect": "The target has [[sigil:airborne]].",
+  "duration": "Until the end of your turn"
+ },
+ {
+  "id": "gardener",
+  "name": "Gardener",
+  "power": 3,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When one of your creatures Dies, a 0/1 Sapling grows in its Space. Once per turn.",
+  "trigger": "One of your other creatures [[die-creature]]",
+  "effect": "You may put a [[conjured]] [[item:sapling|Sapling]] (0 ATK / 1 DEF [[terrain]]) in that [[space]] instead of a [[corpse]]. You still gain the [[bone]].",
+  "duration": "While this creature is in play",
+  "limit": "Once per turn"
+ },
+ {
+  "id": "gut-spewer",
+  "name": "Gut Spewer",
+  "power": 2,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played, put a Guts card with its other Sigils in your Hand.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[item:guts|Guts card]] (0 ATK / 2 DEF [[terrain]], free, [[conjured]]) in your [[hand]]. It has this creature's other Sigils.",
+  "limit": "Once per combat",
+  "notes": [
+   "Purple Sigils are not passed on."
+  ]
+ },
+ {
+  "id": "infection",
+  "name": "Infection",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "When it Strikes an Opposing Corpse or Terrain card, put a set card in your Hand.",
+  "trigger": "This creature [[strike|Strikes]] an [[opposing]] [[corpse]] or [[terrain]] card",
+  "effect": "Put a [[conjured]] {x} in your [[hand]].",
+  "limit": "Once per turn, 3 times per combat",
+  "param": "card"
+ },
+ {
+  "id": "landscaper",
+  "name": "Landscaper",
+  "power": 8,
+  "color": "purple",
+  "group": "environmental",
+  "short": "When played, take all Terrain cards in play into your Hand until combat ends.",
+  "trigger": "When you play this creature",
+  "effect": "Put every [[terrain]] card in play, from both sides, in your [[hand]].",
+  "duration": "Until combat ends. Then all cards go back to their owners",
+  "limit": "Once per combat",
+  "notes": [
+   "You pay the normal cost to play them.",
+   "At the end of your turn the [[hand]] limit of 7 counts.",
+   "[[corpse|Corpses]] are not [[terrain]]."
+  ]
+ },
+ {
+  "id": "loyalty",
+  "name": "Loyalty",
+  "power": 7,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "Its Hostility is always 0, and nobody can take it or turn it against you.",
+  "effect": "This creature's [[hostility]] is 0 and cannot change. Your opponent cannot take control of it or turn it [[hostile-creature]]."
+ },
+ {
+  "id": "mason",
+  "name": "Mason",
+  "power": 4,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played, put a free 0/3 Obelisk in your Hand.",
+  "trigger": "When you play this creature",
+  "effect": "Put a [[conjured]] [[item:obelisk|Obelisk]] (0 ATK / 3 DEF [[terrain]], free) in your [[hand]]. You can [[sacrifice]] it.",
+  "limit": "Once per combat"
+ },
+ {
+  "id": "peek-a-boo",
+  "name": "Peek A-Boo",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "When played, it hides in one of several Chests. Hit its Chest and it Strikes back.",
+  "trigger": "When you play this creature",
+  "effect": "Mix this creature face down with [[conjured]] [[item:chest|Chests]] (0 ATK / 1 DEF [[terrain]]). Fill all your empty [[space|Spaces]] with them, one in each.",
+  "limit": "Once per combat",
+  "notes": [
+   "An empty Chest that is destroyed causes no [[overflow]] and gives the attacker's owner 1 [[gold]], up to 3 Gold per Board.",
+   "When the Chest with this creature is hit, it takes no damage and is revealed. Then it [[strike|Strikes]] the attacker at once.",
+   "You may reveal it at the start of any of your turns. It cannot [[strike]] until then.",
+   "Look at the cards yourself, so you know where it is."
+  ]
+ },
+ {
+  "id": "roots",
+  "name": "Roots",
+  "power": 2,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played, 0/1 Thorny Vines grow in the empty Spaces beside it.",
+  "trigger": "When you play this creature",
+  "effect": "Put [[conjured]] [[item:thorny-vines|Thorny Vines]] (0 ATK / 1 DEF [[terrain]]) in each empty [[adjacent]] [[space]].",
+  "limit": "Once per combat",
+  "notes": [
+   "A creature that [[strike|Strikes]] the vines takes 1 damage."
+  ]
+ },
+ {
+  "id": "organ-thief",
+  "name": "Organ Thief",
+  "power": 3,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When it kills a creature, put a Guts card with one of that creature's Sigils in your Hand.",
+  "trigger": "A creature [[die-creature]] to this creature's [[strike]]",
+  "effect": "Put a [[item:guts|Guts card]] (0 ATK / 2 DEF [[terrain]], free, [[conjured]]) in your [[hand]]. It has one Yellow Sigil of the creature that [[die-creature|Died]], chosen by you.",
+  "limit": "Once per turn",
+  "notes": [
+   "If that creature had no Yellow Sigil, the Guts have none.",
+   "Gut Spewer uses its own Sigils instead."
+  ]
+ },
+ {
+  "id": "pumpkin-father",
+  "name": "Pumpkin Father",
+  "power": 0,
+  "color": "green",
+  "group": "environmental",
+  "short": "When it damages a creature, put a Pumpkin creature in your Hand. Once per turn.",
+  "trigger": "This creature's [[strike]] damages a creature",
+  "effect": "Put one [[conjured]] Pumpkin creature in your [[hand]], free to play: a [[creature:pumpkin-farmer|Farmer]], a [[creature:pumpkin-spider|Spider]] or a [[creature:pumpkin-mage|Mage]].",
+  "limit": "Once per turn, 3 times per combat",
+  "notes": [
+   "You choose which one.",
+   "Farmer: 0 ATK / 2 DEF, [[sigil:bandage-weaver]]. Spider: 1 ATK / 1 DEF, [[sigil:entangle]]. Mage: 1 ATK / 1 DEF, [[sigil:trajectile-quills]]."
+  ]
+ },
+ {
+  "id": "skin-animator",
+  "name": "Skin Animator",
+  "power": 2,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "Your Pelts have the same ATK as this creature.",
+  "effect": "Your [[creature:pelt|Pelts]] in play have ATK equal to this creature's current ATK.",
+  "duration": "While this creature is in play",
+  "notes": [
+   "They [[strike]] in your [[combat-turn|Attack step]], in the normal order.",
+   "You gain Pelts from Wool. A Pelt is 0 ATK / 2 DEF."
+  ]
+ },
+ {
+  "id": "sully",
+  "name": "Sully",
+  "power": 2,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When played beside or facing a Corpse, destroy it and gain 3 Bones.",
+  "trigger": "When you play this creature [[adjacent]] to a [[corpse]] or [[opposing]] one",
+  "target": "One [[corpse]]",
+  "effect": "Remove the [[corpse]] from play. You gain 3 [[bone|Bones]].",
+  "limit": "Once per combat",
+  "notes": [
+   "The owner of the [[corpse]] still gains 1 [[bone]]. If it is yours, you gain 4 in total."
+  ]
+ },
+ {
+  "id": "sticky-trail",
+  "name": "Sticky Trail",
+  "power": 3,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "It leaves slime in front of it. Enemy creatures in a slimed Space have 1 less ATK.",
+  "trigger": "This creature enters a [[space]]",
+  "effect": "Mark the [[opposing]] [[space]] with slime. Enemy creatures in a marked Space have 1 less ATK.",
+  "duration": "Until combat ends",
+  "notes": [
+   "A [[space]] can be marked only once.",
+   "Creatures with Sticky Trail ignore slime.",
+   "The slime stays when this creature moves or [[die-creature]]."
+  ]
+ },
+ {
+  "id": "terrain-eater",
+  "name": "Terrain Eater",
+  "power": 7,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "It eats Terrain as it is played and gains its stats and Yellow Sigils.",
+  "trigger": "Any player plays a [[terrain]] card",
+  "effect": "Remove that card from play. This creature gains its ATK and DEF, up to 2 ATK and 6 DEF per combat, and its Yellow Sigils.",
+  "duration": "Until combat ends",
+  "limit": "Once per turn",
+  "notes": [
+   "Created [[terrain]], such as a Dam, is not played, so it is safe.",
+   "The eaten card goes back to its owner after combat."
+  ]
+ },
+ {
+  "id": "weighed-down",
+  "name": "Weighed Down",
+  "power": 3,
+  "color": "yellow",
+  "group": "environmental",
+  "short": "When hit, it drops a 0/2 Rubble on each side. Pay 1 Gold to add 1 DEF to one.",
+  "trigger": "This creature is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[item:rubble|Rubble]] (0 ATK / 2 DEF [[terrain]]) in each empty [[adjacent]] [[space]].",
+  "limit": "Once per combat",
+  "notes": [
+   "In your [[combat-turn|Main step]], you may pay 1 [[gold]] to give one Rubble +1 DEF. This works once for each Rubble."
+  ]
+ },
+ {
+  "id": "aquatic-ecosystem",
+  "name": "Aquatic Ecosystem",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When hit, gain a copy of a random Water creature from your Deck.",
+  "trigger": "This [[terrain]] card is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] copy of a random Water creature from your [[deck]] in your [[hand]].",
+  "limit": "Once per combat",
+  "notes": [
+   "The copy has the normal cost.",
+   "If your [[deck]] has no Water creature, nothing happens."
+  ]
+ },
+ {
+  "id": "boulders-inside",
+  "name": "Boulders Inside",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When hit, put a 0/4 Boulder in your Hand. Once per combat.",
+  "trigger": "This [[terrain]] card is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[item:boulder|Boulder]] (0 ATK / 4 DEF [[terrain]], free) in your [[hand]].",
+  "limit": "Once per combat",
+  "notes": [
+   "This works even if the [[strike]] destroys it."
+  ]
+ },
+ {
+  "id": "conceal",
+  "name": "Conceal",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "You may hide it face down under one of your other cards, which takes the hits first.",
+  "trigger": "When you play this card",
+  "effect": "You may put this card face down in the same [[space]] as one of your other cards, underneath it. [[strike|Strikes]] hit the top card first.",
+  "duration": "Until this card [[strike|Strikes]] or the top card leaves play",
+  "notes": [
+   "Say that a card is there, but not which one.",
+   "If both are creatures, only one of them [[strike|Strikes]] each turn. You choose.",
+   "[[overflow]] from the top card hits this card and reveals it.",
+   "A [[space]] holds only one hidden card."
+  ]
+ },
+ {
+  "id": "selective-ashes",
+  "name": "Selective Ashes",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "Only Fire, Void and Earth creatures can enter the Crater.",
+  "effect": "Only Fire, Void and Earth creatures can be placed inside this [[terrain]] card.",
+  "notes": [
+   "A creature with two Classes needs only one of them.",
+   "A creature inside shares the [[space]]. [[strike|Strikes]] hit the [[terrain]] first."
+  ]
+ },
+ {
+  "id": "selective-lands",
+  "name": "Selective Lands",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "Only Nature, Air and Water creatures can enter the Lake.",
+  "effect": "Only Nature, Air and Water creatures can be placed inside this [[terrain]] card.",
+  "notes": [
+   "A creature with two Classes needs only one of them.",
+   "A creature inside shares the [[space]]. [[strike|Strikes]] hit the [[terrain]] first."
+  ]
+ },
+ {
+  "id": "saplings-inside",
+  "name": "Saplings Inside",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When hit, put a 0/1 Sapling in your Hand. Up to 2 per combat.",
+  "trigger": "This [[terrain]] card is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[item:sapling|Sapling]] (0 ATK / 1 DEF [[terrain]], free) in your [[hand]].",
+  "limit": "2 times per combat",
+  "notes": [
+   "This works even if the [[strike]] destroys it."
+  ]
+ },
+ {
+  "id": "sacrificial",
+  "name": "Sacrificial",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "You can Sacrifice this Terrain card.",
+  "effect": "You may [[sacrifice]] this [[terrain]] card as if it were a creature. It counts as 1 Sacrifice.",
+  "notes": [
+   "It gives no [[bone]]."
+  ]
+ },
+ {
+  "id": "shelter",
+  "name": "Shelter",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "Its other Sigils go to the creatures inside or beside it, not to this card.",
+  "effect": "This card's other Sigils do nothing for it. Your creatures in these places have them instead: {x}.",
+  "duration": "While they are in that place",
+  "notes": [
+   "The places can be inside, left and right.",
+   "If “inside” is listed, one creature can share this [[space]]. [[strike|Strikes]] hit the [[terrain]] first, and [[overflow]] hits the creature."
+  ],
+  "param": "places"
+ },
+ {
+  "id": "hidden-creature",
+  "name": "Hidden Creature",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When destroyed, a Common creature of the listed Power appears in its place.",
+  "trigger": "This [[terrain]] card is destroyed",
+  "effect": "Draw the next [[rare|Common]] creature card with Power {x}. Put a [[conjured]] copy of it in this [[space]].",
+  "limit": "Once per combat",
+  "notes": [
+   "Shuffle the Common creature cards first. It fights for the owner of this card.",
+   "It enters with full DEF. [[overflow]] works as normal."
+  ],
+  "param": "power"
+ },
+ {
+  "id": "hidden",
+  "name": "Hidden",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "Played face down. It is revealed when a creature tries to Strike it.",
+  "trigger": "When you play this card",
+  "effect": "Play this card face down. It is revealed when a creature would [[strike]] its [[space]], before damage.",
+  "notes": [
+   "Your opponent can see that a card is there.",
+   "Covert is for creatures. Hidden is for [[terrain]]."
+  ]
+ },
+ {
+  "id": "trees-inside",
+  "name": "Trees Inside",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When hit, put a 0/4 Mighty Oak in your Hand. Once per combat.",
+  "trigger": "This [[terrain]] card is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[item:mighty-oak|Mighty Oak]] (0 ATK / 4 DEF [[terrain]], free) in your [[hand]].",
+  "limit": "Once per combat",
+  "notes": [
+   "This works even if the [[strike]] destroys it."
+  ]
+ },
+ {
+  "id": "rocks-inside",
+  "name": "Rocks Inside",
+  "power": 0,
+  "color": "green",
+  "group": "terrain",
+  "short": "When hit, put a 0/1 Rock in your Hand. Up to 2 per combat.",
+  "trigger": "This [[terrain]] card is hit by a [[strike]]",
+  "effect": "Put a [[conjured]] [[item:rock|Rock]] (0 ATK / 1 DEF [[terrain]], free) in your [[hand]].",
+  "limit": "2 times per combat",
+  "notes": [
+   "This works even if the [[strike]] destroys it."
+  ]
+ }
+]

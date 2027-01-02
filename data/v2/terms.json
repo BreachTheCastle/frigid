@@ -1,0 +1,1612 @@
+[
+ {
+  "id": "skill-check",
+  "name": "Skill Check",
+  "kind": "keyword",
+  "short": "Compare your stat with the DC. Add 2 if Proficient. Equal or higher succeeds.",
+  "text": [
+   "Start with the stat named. Add 2 if you have a [[proficiency]] the check names, add 2 for [[advantage]], and take away 2 for [[disadvantage]]. If your total is equal to the [[dc]] or higher, you succeed. If it is lower, you fail.",
+   "Against an opponent, the DC is their stat. You check once for each card or use."
+  ],
+  "see": [
+   "dc",
+   "advantage",
+   "proficiency"
+  ]
+ },
+ {
+  "id": "dc",
+  "name": "DC",
+  "kind": "keyword",
+  "short": "Difficulty Class: the number your stat must meet or beat.",
+  "text": [
+   "The Difficulty Class is the number your total must meet or beat. 8 is easy, 10 is standard, 12 is hard, 14 is very hard and 16 is expert."
+  ],
+  "see": [
+   "skill-check"
+  ]
+ },
+ {
+  "id": "advantage",
+  "name": "Advantage",
+  "kind": "keyword",
+  "short": "Add 2 to your stat for one Skill Check. Does not stack.",
+  "text": [
+   "Add 2 to your stat for one [[skill-check]]. Two Advantages still add 2. If you also have [[disadvantage]], they cancel."
+  ],
+  "see": [
+   "disadvantage"
+  ]
+ },
+ {
+  "id": "disadvantage",
+  "name": "Disadvantage",
+  "kind": "keyword",
+  "short": "Take away 2 from your stat for one Skill Check. Does not stack.",
+  "text": [
+   "Take away 2 from your stat for one [[skill-check]]. Two Disadvantages still take away 2. If you also have [[advantage]], they cancel."
+  ],
+  "see": [
+   "advantage"
+  ]
+ },
+ {
+  "id": "initiative",
+  "name": "Initiative",
+  "kind": "keyword",
+  "short": "Who goes first. You go before an NPC. Against a player, the higher Agility chooses.",
+  "text": [
+   "**On the board:** the player with the highest [[agility]] goes first, then the next highest. This order lasts the whole game.",
+   "**In a battle between players:** the one with the higher Agility chooses who goes first. If they are equal, the player who did not start the battle chooses. A [[team]] uses its best Agility.",
+   "Against an [[npc]], you go first. If a rule gives your opponent Initiative, they go first, even an NPC."
+  ],
+  "see": [
+   "agility"
+  ]
+ },
+ {
+  "id": "proficiency",
+  "name": "Proficiency",
+  "kind": "keyword",
+  "short": "Training. +2 to fitting Skill Checks, and it lets you equip that weapon or armor type.",
+  "text": [
+   "**Skills and tools:** add 2 to your stat for a [[skill-check]] that names your skill or tool. Two Proficiencies that fit still add 2, not 4. A tool you are Proficient with takes no [[pack]] slot.",
+   "**Weapons and armor:** you can equip only types you are Proficient with.",
+   "You may use a tool without Proficiency. If it needs a Skill Check, you have [[disadvantage]]."
+  ],
+  "see": [
+   "skill-check",
+   "pack"
+  ]
+ },
+ {
+  "id": "skill-challenge",
+  "name": "Skill Challenge",
+  "kind": "keyword",
+  "short": "A Tile where you choose 1 of 2 Challenge cards and make its Skill Check.",
+  "text": [
+   "The [[dm]] draws 2 Challenge cards and you choose one. Make its [[skill-check]]. If you succeed, take the reward. If you fail, pay the cost. Either way, you get past."
+  ],
+  "see": [
+   "skill-check"
+  ]
+ },
+ {
+  "id": "rank",
+  "name": "Rank",
+  "kind": "keyword",
+  "short": "How trained a feature or piece of gear is, from 1 to 3.",
+  "text": [
+   "Ranked features and gear start at Rank 1 and stop at Rank 3. Each time you reach the end of a [[board]], raise one of them by 1.",
+   "If its entry does not list what a Rank gives, each Rank above 1 adds 1 use. If it has no uses, it adds 1 weapon DEF.",
+   "Instead of raising a Rank, you may add 2 to one stat, up to 16, once for each stat."
+  ],
+  "see": [
+   "board"
+  ]
+ },
+ {
+  "id": "scale",
+  "name": "Scale",
+  "kind": "stat",
+  "short": "How much Weight you can carry before you Faint or Die.",
+  "text": [
+   "Your Scale is your limit. Damage to you adds [[weight]]. When your Weight equals your Scale, you [[faint]]. When it goes past your Scale, you [[die]].",
+   "“Restore 1 Scale” means remove 1 Weight. Each side has its own Scale."
+  ],
+  "see": [
+   "weight",
+   "faint",
+   "die",
+   "brink"
+  ]
+ },
+ {
+  "id": "strength",
+  "name": "Strength",
+  "kind": "stat",
+  "short": "Brute force: swimming, climbing, forcing your way.",
+  "text": [
+   "Raw muscle. Lean on it to swim cold Water, climb, or force your way past a [[skill-challenge]]."
+  ],
+  "see": [
+   "skill-check"
+  ]
+ },
+ {
+  "id": "agility",
+  "name": "Agility",
+  "kind": "stat",
+  "short": "Speed and quiet movement. It decides who goes first and if you can Sneak.",
+  "text": [
+   "Quick feet and quicker reflexes. Agility decides [[initiative]] and helps you [[sneak]]. It is also the [[dc]] when someone tries to [[disengage]] from you."
+  ],
+  "see": [
+   "initiative",
+   "sneak"
+  ]
+ },
+ {
+  "id": "finesse",
+  "name": "Finesse",
+  "kind": "stat",
+  "short": "Precise hands: locks, traps and getting out of a battle.",
+  "text": [
+   "Steady hands and good timing. Use it to open locks, deal with traps and [[disengage]] from a battle."
+  ],
+  "see": [
+   "skill-check"
+  ]
+ },
+ {
+  "id": "instinct",
+  "name": "Instinct",
+  "kind": "stat",
+  "short": "Gut sense: creatures, food and camp. It is the DC to Sneak past you.",
+  "text": [
+   "What your gut tells you before your head catches up. Instinct helps you befriend creatures, [[forage]] and make camp. It is also the [[dc]] to [[sneak]] past you."
+  ],
+  "see": [
+   "sneak"
+  ]
+ },
+ {
+  "id": "presence",
+  "name": "Presence",
+  "kind": "stat",
+  "short": "Force of will: Influence and performing.",
+  "text": [
+   "The pull you have on a room. Presence powers [[influence]] and every performance."
+  ],
+  "see": [
+   "influence"
+  ]
+ },
+ {
+  "id": "knowledge",
+  "name": "Knowledge",
+  "kind": "stat",
+  "short": "What you have learned: magic, medicine, machines.",
+  "text": [
+   "Everything you have read, studied or learned the hard way. Cards about magic, medicine and machines call for it."
+  ],
+  "see": [
+   "skill-check"
+  ]
+ },
+ {
+  "id": "speed",
+  "name": "Speed",
+  "kind": "stat",
+  "short": "Your movement each Board Turn. Most Tiles cost 1. Rough land costs 2.",
+  "text": [
+   "On your [[board-turn]] you can move up to your Speed in [[tile|Tiles]], or stay where you are. Rough land uses up 2 movement for each Tile. Speed can never go below 2."
+  ],
+  "see": [
+   "tile",
+   "board-turn"
+  ]
+ },
+ {
+  "id": "pack",
+  "name": "Pack",
+  "kind": "stat",
+  "short": "How many items you can carry. Most items take 1 slot.",
+  "text": [
+   "Your Pack is your number of item slots. An item takes 1 slot unless its entry says otherwise. Equipped weapons, equipped armor, and tools you are [[proficiency|Proficient]] with take none."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-world",
+  "name": "World",
+  "kind": "skill",
+  "short": "Nature, maps, awareness and farming. Usually Instinct.",
+  "text": [
+   "Nature, cartography, awareness and farming. It goes with [[instinct]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-vehicle",
+  "name": "Vehicle",
+  "kind": "skill",
+  "short": "Boats, carts and driving. Usually Agility.",
+  "text": [
+   "Boating and driving. It goes with [[agility]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-hunting",
+  "name": "Hunting",
+  "kind": "skill",
+  "short": "Tracking, fishing and cooking. Usually Instinct.",
+  "text": [
+   "Tracking, fishing and cooking. It goes with [[instinct]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-theatre",
+  "name": "Theatre",
+  "kind": "skill",
+  "short": "Music, games, disguise, deception and persuasion. Usually Presence.",
+  "text": [
+   "Music, gaming, illustration, disguise, deception and persuasion. It goes with [[presence]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-alchemy",
+  "name": "Alchemy",
+  "kind": "skill",
+  "short": "Herbs, potions and medicine. Usually Knowledge.",
+  "text": [
+   "Herbalism, potions and medicine. It goes with [[knowledge]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-tinkering",
+  "name": "Tinkering",
+  "kind": "skill",
+  "short": "Handcraft and lockpicking. Usually Finesse.",
+  "text": [
+   "Leather, jewels, glass, sculpting, weaving, masonry and lockpicking. It goes with [[finesse]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "skill-arcane",
+  "name": "Arcane",
+  "kind": "skill",
+  "short": "Magic, spells and the strange. Usually Knowledge.",
+  "text": [
+   "Magic, spells, curses and the strange. It goes with [[knowledge]]."
+  ],
+  "see": [
+   "proficiency"
+  ]
+ },
+ {
+  "id": "action",
+  "name": "Action",
+  "kind": "action",
+  "short": "Your main deed on a combat turn. You get one.",
+  "text": [
+   "You get one Action on each of your [[combat-turn|Combat Turns]]. Use it to [[strike-action|Strike]] with a weapon, to take the [[use-action]], to [[disengage]] or to do anything whose cost is an Action. Playing cards is not an Action. An Action you do not use is lost."
+  ],
+  "see": [
+   "bonus-action",
+   "reaction",
+   "free"
+  ]
+ },
+ {
+  "id": "bonus-action",
+  "name": "Bonus Action",
+  "kind": "action",
+  "short": "A quick deed on your combat turn. You get one. Using an item costs this.",
+  "text": [
+   "You get one Bonus Action on each of your [[combat-turn|Combat Turns]]. Using an item costs your Bonus Action unless the item says otherwise, so you can use one item a turn. You cannot trade an Action for a second Bonus Action."
+  ],
+  "see": [
+   "action"
+  ]
+ },
+ {
+  "id": "reaction",
+  "name": "Reaction",
+  "kind": "action",
+  "short": "A deed in response to a trigger. You get one per Round.",
+  "text": [
+   "You get one Reaction each [[round]], and it comes back at the start of your [[combat-turn]]. A Reaction happens just after its trigger is announced and **before** the trigger takes effect. Spending an armor use is a Reaction."
+  ],
+  "see": [
+   "interrupt"
+  ]
+ },
+ {
+  "id": "free",
+  "name": "Free",
+  "kind": "action",
+  "short": "Costs nothing from your turn. Still follows its own limits.",
+  "text": [
+   "A Free deed costs no [[action]], [[bonus-action]] or [[reaction]]. You can do it only on your own [[combat-turn]], and only as often as its entry allows. If the entry gives no limit, the limit is once per turn."
+  ],
+  "see": [
+   "action"
+  ]
+ },
+ {
+  "id": "strike-action",
+  "name": "Strike action",
+  "kind": "action",
+  "short": "Attack one creature, Terrain card or Corpse with your weapon. Costs your Action.",
+  "text": [
+   "Spend your [[action]] to [[strike]] one enemy creature, [[terrain]] card or [[corpse]]. Deal the weapon's [[atk]], then the weapon loses 1 [[def]]. A weapon at 0 DEF is [[broken]].",
+   "Weapon Strikes do not cause [[overflow]] unless the weapon says so."
+  ],
+  "see": [
+   "strike",
+   "broken"
+  ]
+ },
+ {
+  "id": "use-action",
+  "name": "Use action",
+  "kind": "umbrella",
+  "short": "Use a Trait, Incantation, Mantra or other feature that costs an Action.",
+  "text": [
+   "The Use action covers every feature that costs an [[action]] and is not a weapon Strike: Traits, Incantations, Mantras, Traps and prophetic cards. A rule that affects the Use action affects all of them."
+  ],
+  "see": [
+   "action",
+   "feature"
+  ]
+ },
+ {
+  "id": "feature",
+  "name": "Feature",
+  "kind": "umbrella",
+  "short": "Anything on your archetype sheet: Traits, Quirks, Incantations, Mantras, weapon and armor effects.",
+  "text": [
+   "Everything your archetype gives you is a Feature: Traits, Quirks, Incantations, Mantras, and the effects of your weapon and armor. [[sigil|Sigils]] belong to cards and are not Features."
+  ],
+  "see": [
+   "use-action",
+   "sigil"
+  ]
+ },
+ {
+  "id": "disengage",
+  "name": "Disengage",
+  "kind": "action",
+  "short": "Spend your Action to leave combat. Finesse against the opponent's Agility.",
+  "text": [
+   "Spend your [[action]] and compare your [[finesse]] with the opponent's [[agility]]. If yours is equal or higher, combat ends, nobody wins, and you leave one creature from your [[deck]] behind, chosen by you. You cannot Disengage from a boss.",
+   "If your archetype has its own version, use that one."
+  ],
+  "see": [
+   "action"
+  ]
+ },
+ {
+  "id": "interrupt",
+  "name": "Interrupt",
+  "kind": "keyword",
+  "short": "Cancel or delay something as it happens. Its cost stays spent.",
+  "text": [
+   "An Interrupt is any effect that cancels or delays another effect. You must know the effect is happening. The cost and uses of the interrupted effect **stay spent**, and so do yours.",
+   "A delayed effect happens at the start of its owner's next [[combat-turn]], with the same target. If that target is gone, it does nothing. An Interrupt cannot be Interrupted."
+  ],
+  "see": [
+   "reaction"
+  ]
+ },
+ {
+  "id": "board-turn",
+  "name": "Board Turn",
+  "kind": "time",
+  "short": "One player's turn on the board: move, hunger, meet your Tile, up to 3 Board Actions.",
+  "text": [
+   "On your Board Turn you move up to your [[speed]]. You and your creatures each lose 1 [[hunger-point]]. Then you meet your [[tile]], and take up to three [[board-action|Board Actions]]."
+  ],
+  "see": [
+   "board-action",
+   "speed"
+  ]
+ },
+ {
+  "id": "board-action",
+  "name": "Board Action",
+  "kind": "action",
+  "short": "One of up to 3 things you do on a Board Turn, such as trade, Forage or use a Feature.",
+  "text": [
+   "You get up to three Board Actions on your [[board-turn]]. The list is in the chapter Crossing the board. You cannot use the same Feature twice on one Board Turn.",
+   "Something that costs a **full Board Turn** uses all three. Meeting your Tile costs none."
+  ],
+  "see": [
+   "board-turn"
+  ]
+ },
+ {
+  "id": "combat-turn",
+  "name": "Combat Turn",
+  "kind": "time",
+  "short": "One side's turn in combat: Start, Main, Attack, End.",
+  "text": [
+   "A Combat Turn has four steps: Start, Main, Attack and End. “This turn” lasts until the End step finishes. “Your next turn” is your next Combat Turn."
+  ],
+  "see": [
+   "round"
+  ]
+ },
+ {
+  "id": "round",
+  "name": "Round",
+  "kind": "time",
+  "short": "One Combat Turn for each side.",
+  "text": [
+   "A Round is one [[combat-turn]] for each side. Round 1 begins with the side that goes first."
+  ],
+  "see": [
+   "combat-turn"
+  ]
+ },
+ {
+  "id": "combat",
+  "name": "Combat",
+  "kind": "time",
+  "short": "A battle, from setup until one side Faints, Dies, yields or leaves.",
+  "text": [
+   "Combat starts when a battle is set up and ends when a side [[faint|Faints]], [[die|Dies]], yields or [[disengage|Disengages]]. “Once per combat” resets when the next one starts. “Battle” means the same thing."
+  ],
+  "see": [
+   "round"
+  ]
+ },
+ {
+  "id": "deep-freeze",
+  "name": "Deep Freeze",
+  "kind": "time",
+  "short": "From Round 10, both sides take Weight at the end of each Round.",
+  "text": [
+   "At the end of Round 10, each side takes 1 [[weight]]. At the end of each later Round, the amount grows by 1. Nothing reduces or prevents it, and no Sigil keeps you alive through it. If both sides reach their limit together, the side with less Weight past its [[scale]] wins. If that is equal too, the side whose turn it is loses."
+  ],
+  "see": [
+   "weight"
+  ]
+ },
+ {
+  "id": "day",
+  "name": "Day",
+  "kind": "time",
+  "short": "4 Board Turns. Diurnal creatures are Active.",
+  "text": [
+   "The clock runs in [[period|Periods]] of 4 [[board-turn|Board Turns]]: Day, [[twilight]], [[night]], then Day again."
+  ],
+  "see": [
+   "period"
+  ]
+ },
+ {
+  "id": "twilight",
+  "name": "Twilight",
+  "kind": "time",
+  "short": "4 Board Turns. Crepuscular creatures are Active.",
+  "text": [
+   "The 4 [[board-turn|Board Turns]] between [[day]] and [[night]]."
+  ],
+  "see": [
+   "period"
+  ]
+ },
+ {
+  "id": "night",
+  "name": "Night",
+  "kind": "time",
+  "short": "4 Board Turns. Nocturnal creatures are Active.",
+  "text": [
+   "The 4 [[board-turn|Board Turns]] after [[twilight]]."
+  ],
+  "see": [
+   "period"
+  ]
+ },
+ {
+  "id": "period",
+  "name": "Period",
+  "kind": "time",
+  "short": "Day, Twilight or Night. Each lasts 4 Board Turns.",
+  "text": [
+   "A Period is [[day]], [[twilight]] or [[night]]. Each lasts 4 [[board-turn|Board Turns]]. The game starts on the first turn of Day. Combat does not move the clock."
+  ],
+  "see": [
+   "active"
+  ]
+ },
+ {
+  "id": "active",
+  "name": "Active",
+  "kind": "condition",
+  "short": "It is this creature's time of day: +1 DEF in combat.",
+  "text": [
+   "A creature is Active when the current [[period]] matches its card: Diurnal by [[day]], Crepuscular at [[twilight]], Nocturnal by [[night]], Omnichronal always. An Active creature has +1 [[def]] for the whole combat. Omnichronal creatures do not get the bonus."
+  ],
+  "see": [
+   "period"
+  ]
+ },
+ {
+  "id": "rest",
+  "name": "Rest",
+  "kind": "umbrella",
+  "short": "Any Short Rest or Long Rest.",
+  "text": [
+   "Rest is the group name for a [[short-rest]] and a [[long-rest]]. Both cost a full [[board-turn]], after you move."
+  ],
+  "see": [
+   "short-rest",
+   "long-rest"
+  ]
+ },
+ {
+  "id": "short-rest",
+  "name": "Short Rest",
+  "kind": "time",
+  "short": "A full Board Turn of rest. Clears your Weight and restores Short Rest uses.",
+  "text": [
+   "Spend a full [[board-turn]]. Remove all your [[weight]] and restore every use marked “per Short Rest”. It does not need a bedroll and nothing interrupts it."
+  ],
+  "see": [
+   "long-rest"
+  ]
+ },
+ {
+  "id": "long-rest",
+  "name": "Long Rest",
+  "kind": "time",
+  "short": "Clears Weight and injuries and restores Long Rest uses. Once every 10 Board Turns.",
+  "text": [
+   "Spend a full [[board-turn]] on a [[safe-rest]] or an [[unsafe-rest]]. If it succeeds, remove all your [[weight]], heal [[injured]], and restore every use marked “per Long Rest” or “per Short Rest”. You may also restore 1 DEF to your equipped weapon or 1 use to your equipped armor.",
+   "After a successful Long Rest, you cannot take another for 10 Board Turns."
+  ],
+  "see": [
+   "safe-rest",
+   "unsafe-rest"
+  ]
+ },
+ {
+  "id": "safe-rest",
+  "name": "Safe Rest",
+  "kind": "time",
+  "short": "A Long Rest at a Tavern, Guild, or with a friendly NPC. Always succeeds.",
+  "text": [
+   "A [[long-rest]] taken at a Tavern, a Guild or with a [[friendly]] [[npc]]. It always works. That place becomes your [[save-point]]."
+  ],
+  "see": [
+   "save-point"
+  ]
+ },
+ {
+  "id": "unsafe-rest",
+  "name": "Unsafe Rest",
+  "kind": "time",
+  "short": "A Long Rest in the wild. Needs a bedroll and a camp of 14 or more, or a Quiet Camp card.",
+  "text": [
+   "A [[long-rest]] taken anywhere else. You need a bedroll. Start with your [[instinct]]. Add 2 each for Fire, Shelter and a Watch.",
+   "At 14 or more, it works. Below 14, the [[dm]] draws a Camp card. If it is Quiet, the Rest works. If it is trouble, you get a [[short-rest]] instead."
+  ],
+  "see": [
+   "long-rest"
+  ]
+ },
+ {
+  "id": "save-point",
+  "name": "Save Point",
+  "kind": "place",
+  "short": "Where you return if you Die: your last Safe Rest on this Board, or Tile 1.",
+  "text": [
+   "Your Save Point is the last place on this [[board]] where you took a [[safe-rest]]. If you have none, it is the start of the board."
+  ],
+  "see": [
+   "die"
+  ]
+ },
+ {
+  "id": "space",
+  "name": "Space",
+  "kind": "place",
+  "short": "One of the 4 places for a card on your side of the combat board.",
+  "text": [
+   "Each side has 4 Spaces in a row, numbered 1 to 4 from that player's left. A Space holds one card. Only a rule that names an exception lets two cards share one."
+  ],
+  "see": [
+   "lane",
+   "tile"
+  ]
+ },
+ {
+  "id": "lane",
+  "name": "Lane",
+  "kind": "place",
+  "short": "Two Spaces that face each other.",
+  "text": [
+   "A Lane is one of your [[space|Spaces]] and the enemy Space facing it."
+  ],
+  "see": [
+   "opposing"
+  ]
+ },
+ {
+  "id": "tile",
+  "name": "Tile",
+  "kind": "place",
+  "short": "One step on the world board. 1 mile = 1 Tile.",
+  "text": [
+   "The world [[board]] is measured in Tiles. 1 mile is 1 Tile. A Tile is never a [[space]]."
+  ],
+  "see": [
+   "board"
+  ]
+ },
+ {
+  "id": "board",
+  "name": "Board",
+  "kind": "place",
+  "short": "One of the 10 maps you cross to win.",
+  "text": [
+   "The game has 10 Boards. You cross them in order. In combat, “on the board” means in a [[space]]."
+  ],
+  "see": [
+   "tile"
+  ]
+ },
+ {
+  "id": "opposing",
+  "name": "Opposing",
+  "kind": "keyword",
+  "short": "In the Space facing this one.",
+  "text": [
+   "The Opposing [[space]] is the one facing you in the same [[lane]]. The Opposing creature is the creature in it."
+  ],
+  "see": [
+   "lane"
+  ]
+ },
+ {
+  "id": "adjacent",
+  "name": "Adjacent",
+  "kind": "keyword",
+  "short": "In the next Space to the left or right, on the same side.",
+  "text": [
+   "Adjacent means the next [[space]] to the left or right on the same side. Spaces 1 and 4 have one Adjacent Space. Facing and diagonal Spaces are not Adjacent."
+  ],
+  "see": [
+   "space"
+  ]
+ },
+ {
+  "id": "queue",
+  "name": "Queue",
+  "kind": "place",
+  "short": "The row behind an NPC's Spaces. It shows what arrives next turn.",
+  "text": [
+   "An [[npc]] plays its cards into the Queue, a second row of 4 behind its [[space|Spaces]]. At the NPC's next Start step, each Queued card moves forward if its Space is empty. You can see the Queue. Players do not have one.",
+   "A Queued card cannot be targeted, and its [[sigil|Sigils]] do nothing. [[overflow]] can still hit it."
+  ],
+  "see": [
+   "overflow"
+  ]
+ },
+ {
+  "id": "hand",
+  "name": "Hand",
+  "kind": "place",
+  "short": "Cards you have drawn and not played. The limit is 7.",
+  "text": [
+   "Your Hand is private, but the number of cards in it is not. You cannot hold more than 7. A card that would take you past 7 goes to the bottom of your [[deck]], or vanishes if it is [[conjured]]."
+  ],
+  "see": [
+   "deck"
+  ]
+ },
+ {
+  "id": "deck",
+  "name": "Deck",
+  "kind": "place",
+  "short": "Your creature, Terrain and Stadium cards. 4 to 12 cards, 3 copies at most.",
+  "text": [
+   "Your Deck has 4 to 12 cards, with at most 3 that share a name. [[fodder]] is not part of it. If your Deck is empty, you draw nothing. If you drop below 4, you play with what you have."
+  ],
+  "see": [
+   "hand",
+   "fodder"
+  ]
+ },
+ {
+  "id": "discard",
+  "name": "Discard Pile",
+  "kind": "place",
+  "short": "Where your cards go when they leave play. They return to your Deck after combat.",
+  "text": [
+   "Cards that [[die-creature|Die]] or are [[sacrifice|Sacrificed]] go face up to their owner's Discard Pile. After combat they return to the Deck, unless they are [[lost]]."
+  ],
+  "see": [
+   "lost"
+  ]
+ },
+ {
+  "id": "creature",
+  "name": "Creature",
+  "kind": "card",
+  "short": "A card with ATK and DEF that fights for you.",
+  "text": [
+   "A Creature has a class, a tribe, a [[period]], a size, a cost, [[atk]], [[def]], a [[hostility]] rating and [[sigil|Sigils]]."
+  ],
+  "see": [
+   "atk",
+   "def"
+  ]
+ },
+ {
+  "id": "terrain",
+  "name": "Terrain",
+  "kind": "card",
+  "short": "A card that fills a Space. It has DEF but does not attack.",
+  "text": [
+   "Terrain fills a [[space]] and can be [[strike|Struck]]. It does not attack, get hungry, leave a [[corpse]] or give [[bone|Bones]]. You cannot [[sacrifice]] it unless a rule says so. It is not a [[creature]]."
+  ],
+  "see": [
+   "space"
+  ]
+ },
+ {
+  "id": "stadium",
+  "name": "Stadium",
+  "kind": "card",
+  "short": "A card that changes the whole combat. Only one is in play.",
+  "text": [
+   "A Stadium sits beside the combat board and affects both sides unless it says otherwise. You may play one per turn, for its cost. A new Stadium replaces the old one."
+  ],
+  "see": [
+   "glyph"
+  ]
+ },
+ {
+  "id": "glyph",
+  "name": "Glyph",
+  "kind": "card",
+  "short": "A rare Stadium that follows all Stadium rules.",
+  "text": [
+   "A Glyph is a special [[stadium]]. Every rule about Stadiums applies to it."
+  ],
+  "see": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "fodder",
+  "name": "Fodder",
+  "kind": "card",
+  "short": "Free 0/1 creatures from your Fodder Pool, used mostly for Sacrifice.",
+  "text": [
+   "Fodder are 0 [[atk]] / 1 [[def]] [[creature|Creatures]] that cost nothing and have no [[sigil|Sigils]]. They wait in your Fodder Pool, not in your [[deck]]. Your Fodder Pool (also called Fodder Limit or Fodder Deck) holds 6 unless a [[feature]] changes it, and refills after each combat. You may play up to 2 a turn. If you go first, you may play only 1 on your first turn."
+  ],
+  "see": [
+   "sacrifice"
+  ]
+ },
+ {
+  "id": "conjured",
+  "name": "Conjured",
+  "kind": "keyword",
+  "short": "Made by an effect, not from your Deck. Gives no Bones and vanishes after combat.",
+  "text": [
+   "A card is Conjured when an effect creates it. It follows every rule for its type, with three exceptions: it gives no [[bone|Bones]], it leaves no [[corpse]], and it vanishes when combat ends unless the effect says you keep it."
+  ],
+  "see": [
+   "bone"
+  ]
+ },
+ {
+  "id": "sigil",
+  "name": "Sigil",
+  "kind": "card",
+  "short": "A power printed on a card.",
+  "text": [
+   "A Sigil is a power on a card. A card cannot have the same Sigil twice unless the Sigil has a number, and then only the higher number counts. A card's own text beats the general rules."
+  ],
+  "see": [
+   "power"
+  ]
+ },
+ {
+  "id": "power",
+  "name": "Power",
+  "kind": "keyword",
+  "short": "How strong a Sigil, card or item is, from 0 to 8.",
+  "text": [
+   "Power measures strength. It sets prices and how dangerous an opponent is.",
+   "A creature's Power is (2 × [[atk]] + [[def]] + half its Sigils' total Power) ÷ 2, rounded, at most 8."
+  ],
+  "see": [
+   "sigil-color"
+  ]
+ },
+ {
+  "id": "class",
+  "name": "Class",
+  "kind": "keyword",
+  "short": "A creature's element. Some Classes are Strong Against others.",
+  "text": [
+   "Fire, Water, Earth, Air, Nature, Void or Storm."
+  ],
+  "see": [
+   "strong-against"
+  ]
+ },
+ {
+  "id": "strong-against",
+  "name": "Strong Against",
+  "kind": "damage",
+  "short": "A Strike against a Class you beat deals double damage. Only once per Strike.",
+  "text": [
+   "When a [[creature]] [[strike|Strikes]] a creature of a [[class]] it is Strong Against, double the damage. Double it once, even if both creatures have two Classes. It never applies to [[weight]] or to weapons."
+  ],
+  "see": [
+   "class"
+  ]
+ },
+ {
+  "id": "tribe",
+  "name": "Tribe",
+  "kind": "keyword",
+  "short": "A creature's kin, such as Canine or Undead.",
+  "text": [
+   "A creature's kin. Some creatures have more than one Tribe, and each of them counts."
+  ],
+  "see": [
+   "creature"
+  ]
+ },
+ {
+  "id": "rare",
+  "name": "Rare",
+  "kind": "keyword",
+  "short": "A stronger creature card. Most cards are Common.",
+  "text": [
+   "Cards are Common or Rare. Rare cards are marked."
+  ],
+  "see": [
+   "creature"
+  ]
+ },
+ {
+  "id": "atk",
+  "name": "ATK",
+  "kind": "stat",
+  "short": "The damage this card or weapon deals when it Strikes.",
+  "text": [
+   "ATK is the damage dealt by one [[strike]]. It cannot go below 0. A creature with 0 ATK still [[strike|Strikes]]. It deals 0 damage, but its Sigils can go off."
+  ],
+  "see": [
+   "strike"
+  ]
+ },
+ {
+  "id": "def",
+  "name": "DEF",
+  "kind": "stat",
+  "short": "The damage a card can take. At 0, it Dies.",
+  "text": [
+   "DEF is how much damage a card can take. Damage lowers it. At 0 a [[creature]] [[die-creature|Dies]]. “Restore” DEF never takes a card above its full DEF. “Gain” DEF can."
+  ],
+  "see": [
+   "bloodied"
+  ]
+ },
+ {
+  "id": "strike",
+  "name": "Strike",
+  "kind": "action",
+  "short": "One attack by a creature or weapon against one Space.",
+  "text": [
+   "A Strike is one attack against one [[space]]. Each of your [[creature|Creatures]] Strikes the [[opposing]] Space in your Attack step. If a card is there, the Strike hits it. If the Space is empty, it is a [[direct-strike]].",
+   "A creature with several Strikes makes them one at a time, left to right."
+  ],
+  "see": [
+   "direct-strike",
+   "overflow"
+  ]
+ },
+ {
+  "id": "direct-strike",
+  "name": "Direct Strike",
+  "kind": "action",
+  "short": "A Strike that hits the opponent, not a card. Adds Weight equal to its ATK.",
+  "text": [
+   "A Strike into an empty [[space]], or one that flies over the card there, hits the opponent. It adds [[weight]] equal to the attacker's [[atk]]. Cards in the [[queue]] do not stop it."
+  ],
+  "see": [
+   "strike",
+   "weight"
+  ]
+ },
+ {
+  "id": "overflow",
+  "name": "Overflow",
+  "kind": "damage",
+  "short": "Damage left over when a creature's Strike kills a card. It hits the Queue, then the owner.",
+  "text": [
+   "When a creature's [[strike]] deals more damage than the target's [[def]], the extra is Overflow. It hits the [[queue|Queued]] card behind the target, if there is one. Whatever is left adds [[weight]] to the owner.",
+   "Only creature Strikes cause Overflow. Weapons, items and other damage do not, unless they say so."
+  ],
+  "see": [
+   "strike",
+   "queue"
+  ]
+ },
+ {
+  "id": "weight",
+  "name": "Weight",
+  "kind": "resource",
+  "short": "Damage you are carrying. At your Scale you Faint. Past it you Die.",
+  "text": [
+   "Weight is damage to you. Weight you take in combat is removed when that combat ends. Weight you take on the board stays until you [[rest]], and you start combat with it."
+  ],
+  "see": [
+   "scale"
+  ]
+ },
+ {
+  "id": "tipped",
+  "name": "Tipped in Your Favor",
+  "kind": "keyword",
+  "short": "Your opponent carries more Weight than you do.",
+  "text": [
+   "The Scale is Tipped in Your Favor while your opponent has more [[weight]] than you. It is Tipped Against You while you have more. If you are equal, it is neither."
+  ],
+  "see": [
+   "weight"
+  ]
+ },
+ {
+  "id": "brink",
+  "name": "On the Brink",
+  "kind": "condition",
+  "short": "2 or less Weight away from your Scale.",
+  "text": [
+   "You are On the Brink while 2 or less [[weight]] would bring you to your [[scale]]. Some Features need this. It has no effect of its own."
+  ],
+  "see": [
+   "scale"
+  ]
+ },
+ {
+  "id": "bloodied",
+  "name": "Bloodied",
+  "kind": "condition",
+  "short": "At half its full DEF or less.",
+  "text": [
+   "A [[creature]] is Bloodied at half its full [[def]] or less. Bloodied has no effect of its own. Some Sigils look for it."
+  ],
+  "see": [
+   "def"
+  ]
+ },
+ {
+  "id": "heal",
+  "name": "Restore",
+  "kind": "keyword",
+  "short": "Put back what was lost: DEF, Scale, Hunger Points or uses. Never past full.",
+  "text": [
+   "To Restore [[def]] is to put back what was lost, up to full. To Restore [[scale]] is to remove [[weight]], down to 0. Uses and [[hunger-point|Hunger Points]] also never go past their maximum."
+  ],
+  "see": [
+   "def",
+   "weight"
+  ]
+ },
+ {
+  "id": "corpse",
+  "name": "Corpse",
+  "kind": "card",
+  "short": "A 0/1 card left where a creature Died. Gives its owner 1 Bone when it leaves.",
+  "text": [
+   "When a [[creature]] Dies in a [[space]], it leaves a Corpse: 0 [[atk]] / 1 [[def]], no [[sigil|Sigils]]. The Corpse fills the Space and can be [[strike|Struck]]. It is not a creature.",
+   "At your Start step, remove your Corpses. Whenever a Corpse leaves play, for any reason, its owner gains 1 [[bone]], once."
+  ],
+  "see": [
+   "bone"
+  ]
+ },
+ {
+  "id": "die-creature",
+  "name": "Dies",
+  "kind": "keyword",
+  "short": "A creature at 0 DEF leaves play and leaves a Corpse. It returns to your Deck after combat.",
+  "text": [
+   "A [[creature]] Dies when its [[def]] reaches 0 or a rule kills it. It goes to the [[discard]] and leaves a [[corpse]]. “Perishes”, “is slain” and “is killed” mean the same. Dying is not permanent: see [[lost]]."
+  ],
+  "see": [
+   "corpse",
+   "lost"
+  ]
+ },
+ {
+  "id": "lost",
+  "name": "Lost",
+  "kind": "keyword",
+  "short": "Gone from your Deck for good.",
+  "text": [
+   "A Lost card leaves your [[deck]] permanently. Only a rule that says “Lost” or “permanently” does this."
+  ],
+  "see": [
+   "deck"
+  ]
+ },
+ {
+  "id": "sacrifice",
+  "name": "Sacrifice",
+  "kind": "action",
+  "short": "Remove your own creature from play to pay a cost. You gain 1 Bone.",
+  "text": [
+   "To Sacrifice, remove one of your [[creature|Creatures]] in a [[space]] to pay for a card. Each one counts as 1, whatever it cost. It [[die-creature|Dies]], leaves no [[corpse]], and you gain 1 [[bone]] at once.",
+   "You may pay more than the cost only if the last creature you Sacrifice was still needed."
+  ],
+  "see": [
+   "bone",
+   "fodder"
+  ]
+ },
+ {
+  "id": "hammer",
+  "name": "Hammer",
+  "kind": "action",
+  "short": "Free, once per turn: remove one of your own cards. No Corpse and no Bones.",
+  "text": [
+   "Once per turn, as a [[free]] deed in your Main step, destroy one of your own cards in play. It [[die-creature|Dies]], leaves no [[corpse]] and gives no [[bone|Bones]].",
+   "You can Hammer a Corpse. It still gives its 1 Bone."
+  ],
+  "see": [
+   "sacrifice"
+  ]
+ },
+ {
+  "id": "reposition",
+  "name": "Reposition",
+  "kind": "umbrella",
+  "short": "Any move, push, pull, swap or toss of a card already in play.",
+  "text": [
+   "Reposition covers every effect that moves a card already in play: move, push, pull, swap, toss and teleport. A card that cannot be Repositioned ignores them all. A card cannot be Repositioned into a full [[space]] or off the edge, unless the effect says what happens."
+  ],
+  "see": [
+   "space"
+  ]
+ },
+ {
+  "id": "submerged",
+  "name": "Submerged",
+  "kind": "condition",
+  "short": "Its Space counts as empty. It cannot be Struck or targeted.",
+  "text": [
+   "While a creature is Submerged, underwater or underground, its [[space]] counts as empty for [[strike|Strikes]], so enemy Strikes there are [[direct-strike|Direct Strikes]]. It cannot be targeted, and no card can be played there. It comes back at its owner's next Start step."
+  ],
+  "see": [
+   "direct-strike"
+  ]
+ },
+ {
+  "id": "trigger",
+  "name": "Trigger",
+  "kind": "keyword",
+  "short": "The event that sets off an effect.",
+  "text": [
+   "An effect's Trigger is the event it waits for. Each [[sigil]] or [[feature]] can go off only once in a [[chain]]."
+  ],
+  "see": [
+   "chain"
+  ]
+ },
+ {
+  "id": "chain",
+  "name": "Chain",
+  "kind": "keyword",
+  "short": "One event and everything it sets off. Each effect goes off once at most.",
+  "text": [
+   "A Chain is one event, such as a [[strike]], and every effect it sets off. **Each card's Sigil, and each Feature, can go off only once in a Chain.** Each [[strike]] starts a new Chain. Resolve effects from the side whose turn it is first, Spaces 1 to 4, then the other side."
+  ],
+  "see": [
+   "trigger"
+  ]
+ },
+ {
+  "id": "bone",
+  "name": "Bone",
+  "kind": "resource",
+  "short": "Gained when your Corpse leaves play or you Sacrifice a creature. Lost after combat.",
+  "text": [
+   "You gain 1 Bone when one of your [[corpse|Corpses]] leaves play or when you [[sacrifice]] a creature. You spend Bones to play some cards. Unspent Bones are gone when combat ends, unless a Feature lets you keep some."
+  ],
+  "see": [
+   "corpse"
+  ]
+ },
+ {
+  "id": "gold",
+  "name": "Gold",
+  "kind": "resource",
+  "short": "Money. Also pays for some creatures.",
+  "text": [
+   "Gold buys items, rooms and repairs, and some creatures cost Gold to play. You cannot go below 0."
+  ],
+  "see": [
+   "power"
+  ]
+ },
+ {
+  "id": "mana",
+  "name": "Mana",
+  "kind": "resource",
+  "short": "Fuels a Magician's Incantations. Refills on a Long Rest.",
+  "text": [
+   "Mana pays for Incantations. Only an archetype that lists Mana has it."
+  ],
+  "see": [
+   "long-rest"
+  ]
+ },
+ {
+  "id": "pumpkin",
+  "name": "Pumpkin",
+  "kind": "resource",
+  "short": "Conjured tokens that pay for some creatures.",
+  "text": [
+   "Pumpkins are made by certain cards and used up when you play a creature that costs them. Unspent Pumpkins are gone after combat."
+  ],
+  "see": [
+   "conjured"
+  ]
+ },
+ {
+  "id": "hunger-point",
+  "name": "Hunger Point",
+  "kind": "resource",
+  "short": "How well fed you or a creature is. Lose 1 each Board Turn. At 0, it is Starving.",
+  "text": [
+   "Hunger Points show how full you are, so higher is better. Size sets the maximum: Tiny and Small 15, Medium 10, Large 8, Huge 6, Gargantuan 5. You count as Small unless a rule says otherwise. Food Restores them, never past the maximum."
+  ],
+  "see": [
+   "starving"
+  ]
+ },
+ {
+  "id": "starving",
+  "name": "Starving",
+  "kind": "condition",
+  "short": "0 Hunger Points. A creature may turn on you. You have Disadvantage on Skill Checks.",
+  "text": [
+   "**Your creature:** at the end of each of your [[combat-turn|Combat Turns]], put 1 counter on it. When its counters plus its [[hostility]] reach 7, it turns [[hostile-creature|Hostile]].",
+   "**You:** you have [[disadvantage]] on every [[skill-check]] and start each combat with 1 [[weight]].",
+   "It ends as soon as you or the creature gains a [[hunger-point]]."
+  ],
+  "see": [
+   "hostility",
+   "hunger-point"
+  ]
+ },
+ {
+  "id": "hostility",
+  "name": "Hostility",
+  "kind": "keyword",
+  "short": "Printed 0 to 7. The higher it is, the sooner a Starving creature turns on you.",
+  "text": [
+   "A [[starving]] [[creature]] gets 1 counter at the end of each of your [[combat-turn|Combat Turns]]. When its counters plus its Hostility reach 7, it turns [[hostile-creature|Hostile]]. A creature with Hostility 0 never turns.",
+   "The printed rating is 0 to 7. Changes can take it from 0 up to 9."
+  ],
+  "see": [
+   "starving",
+   "hostile-creature"
+  ]
+ },
+ {
+  "id": "hostile-creature",
+  "name": "Hostile",
+  "kind": "condition",
+  "short": "This creature fights for your opponent until it is fed or combat ends.",
+  "text": [
+   "A Hostile creature moves to an empty enemy [[space]] of your opponent's choice and fights for them. You still own it. If there is no empty Space, it goes back to the bottom of your [[deck]]. Feed it as a [[bonus-action]] and it returns to your [[hand]]."
+  ],
+  "see": [
+   "hostility"
+  ]
+ },
+ {
+  "id": "hidden",
+  "name": "Hidden",
+  "kind": "condition",
+  "short": "You have Sneaked up unseen. Pass the battle, or start it and Surprise the NPC.",
+  "text": [
+   "You are Hidden after a [[sneak]] that succeeds. Choose one: finish the [[tile]] with no battle, or start the battle with the [[npc]] [[surprised]]. Then Hidden ends."
+  ],
+  "see": [
+   "sneak",
+   "surprised"
+  ]
+ },
+ {
+  "id": "surprised",
+  "name": "Surprised",
+  "kind": "condition",
+  "short": "You go second, skip your first draw, and have no Reaction in Round 1.",
+  "text": [
+   "If you are Surprised, the other side goes first. You do not draw on your first turn, and you have no [[reaction]] until Round 2. The side that Surprised you does not skip its own first draw. A Surprised [[npc]] Queues no card on its first turn."
+  ],
+  "see": [
+   "hidden"
+  ]
+ },
+ {
+  "id": "injured",
+  "name": "Injured",
+  "kind": "condition",
+  "short": "An Injured creature sits out your next 3 battles. An Injured player follows what the effect says. A Long Rest ends it.",
+  "text": [
+   "The effect that Injures you says what it does. It lasts until your next [[long-rest]]. An Injured creature sits out your next 3 battles. A 10 [[gold]] service ends either one."
+  ],
+  "see": [
+   "long-rest"
+  ]
+ },
+ {
+  "id": "stunned",
+  "name": "Stunned",
+  "kind": "condition",
+  "short": "Cannot Strike on its next turn.",
+  "text": [
+   "A Stunned creature does not [[strike]] in its owner's next Attack step. Then Stunned ends. A creature that has just lost Stunned cannot be Stunned again until its owner's following turn ends."
+  ],
+  "see": [
+   "strike"
+  ]
+ },
+ {
+  "id": "poisoned",
+  "name": "Poisoned",
+  "kind": "condition",
+  "short": "Poisoned X: loses 1 DEF at the end of each of its owner's next X turns.",
+  "text": [
+   "A Poisoned creature loses 1 [[def]] at the End step of each of its owner's turns, for the number of turns shown. A second Poison replaces the first if it would last longer. It does not add."
+  ],
+  "see": [
+   "def"
+  ]
+ },
+ {
+  "id": "burning",
+  "name": "Burning",
+  "kind": "condition",
+  "short": "Takes 1 damage at the end of every turn. Spreads to creatures that Strike it.",
+  "text": [
+   "A Burning creature takes 1 damage at the End step of both sides' turns. A creature that [[strike|Strikes]] it starts Burning too."
+  ],
+  "see": [
+   "def"
+  ]
+ },
+ {
+  "id": "broken",
+  "name": "Broken",
+  "kind": "condition",
+  "short": "0 weapon DEF or 0 armor uses. Useless until repaired.",
+  "text": [
+   "A Broken weapon or armor does nothing until it is repaired, by a blacksmith or after a [[long-rest]]. It stays equipped."
+  ],
+  "see": [
+   "strike-action"
+  ]
+ },
+ {
+  "id": "faint",
+  "name": "Faint",
+  "kind": "condition",
+  "short": "Your Weight equals your Scale. You lose the combat but stay where you are.",
+  "text": [
+   "When your [[weight]] is exactly your [[scale]], you Faint and lose the combat. Your opponent takes the winner's reward. You lose your next [[board-turn]], then wake in the same place with no Weight."
+  ],
+  "see": [
+   "die"
+  ]
+ },
+ {
+  "id": "die",
+  "name": "Die",
+  "kind": "condition",
+  "short": "Your Weight goes past your Scale. You return to your Save Point.",
+  "text": [
+   "When your [[weight]] goes past your [[scale]], you Die and lose the combat. Your opponent takes the winner's reward. You miss your next [[board-turn]] and return to your [[save-point]] with no Weight and with your remaining cards, items and Gold.",
+   "You can Die only in combat. Weight from the board stops at your Scale, and you Faint."
+  ],
+  "see": [
+   "faint",
+   "save-point"
+  ]
+ },
+ {
+  "id": "warranted",
+  "name": "Warranted",
+  "kind": "condition",
+  "short": "You owe a debt. All your prices rise by 25%, and you cannot use Influence.",
+  "text": [
+   "All your prices rise by 25%, and you cannot use [[influence]]. It ends when you pay what you owe."
+  ],
+  "see": [
+   "influence"
+  ]
+ },
+ {
+  "id": "dm",
+  "name": "DM",
+  "kind": "keyword",
+  "short": "The person who lays out the board, draws the cards and plays every NPC.",
+  "text": [
+   "The DM lays out the board, draws the cards, keeps the clock and plays every [[npc]] by a fixed order. If a rule can be read two ways, the DM picks one for the whole game."
+  ],
+  "see": [
+   "npc"
+  ]
+ },
+ {
+  "id": "npc",
+  "name": "NPC",
+  "kind": "keyword",
+  "short": "Any opponent or person the DM plays.",
+  "text": [
+   "A non-player character. An NPC has one number for every stat: 8 Easy, 10 Standard, 12 Hard, 14 Deadly or boss. NPCs use the [[queue]] and do not pay card costs."
+  ],
+  "see": [
+   "queue"
+  ]
+ },
+ {
+  "id": "team",
+  "name": "Team",
+  "kind": "keyword",
+  "short": "Players who travel and fight together.",
+  "text": [
+   "A Team is 2 to 4 players who move and fight as one side."
+  ],
+  "see": [
+   "bond"
+  ]
+ },
+ {
+  "id": "bond",
+  "name": "Bond",
+  "kind": "keyword",
+  "short": "A tie between two players. Positive helps your Team. Negative blocks trade and Teams.",
+  "text": [
+   "**Positive Bond:** win 2 battles together as a [[team]]. Once per [[board]], while you are in a Team together, one of you has [[advantage]] on a [[skill-check]].",
+   "**Negative Bond:** you cannot form a Team or trade with each other. The one who caused it can end it by paying 10 [[gold]].",
+   "You can have one Bond with each player."
+  ],
+  "see": [
+   "team"
+  ]
+ },
+ {
+  "id": "friendly",
+  "name": "Friendly",
+  "kind": "keyword",
+  "short": "An NPC who lets you take a Safe Rest with them.",
+  "text": [
+   "You can take a [[safe-rest]] with a Friendly [[npc]], even in the wild. An NPC is Friendly only when a rule says so, such as a result of [[influence]]."
+  ],
+  "see": [
+   "influence"
+  ]
+ },
+ {
+  "id": "influence",
+  "name": "Influence",
+  "kind": "action",
+  "short": "A Board Action at a Settlement, Trader or Person. Your Presence decides what you can get.",
+  "text": [
+   "Spend a [[board-action]] at a [[settlement]], Trader or Person. Start with your [[presence]], and add 2 if you are Proficient in [[skill-theatre]]. Choose one result you reach: 10 a tip, 12 a better price, 14 a [[friendly]] NPC, 16 a gift. Once at each place."
+  ],
+  "see": [
+   "presence",
+   "friendly"
+  ]
+ },
+ {
+  "id": "sneak",
+  "name": "Sneak",
+  "kind": "action",
+  "short": "Spend a Board Action before a battle. Agility against the NPC's Instinct.",
+  "text": [
+   "Spend a [[board-action]] before a battle on your Tile starts. Compare your [[agility]] with the [[npc]]'s [[instinct]]. If yours is equal or higher, you are [[hidden]]. If not, the battle starts.",
+   "Each success on a [[board]] raises the [[dc]] of your next Sneak there by 2."
+  ],
+  "see": [
+   "hidden",
+   "surprised"
+  ]
+ },
+ {
+  "id": "curio",
+  "name": "Curio",
+  "kind": "keyword",
+  "short": "A small magic on an item. Items won from Deadly battles and bosses have one.",
+  "text": [
+   "When you win an item from a Deadly battle or a boss, draw 1 of the 12 Curio cards. The item has that Curio. Other items have one only if their entry lists it."
+  ],
+  "see": [
+   "power"
+  ]
+ },
+ {
+  "id": "trap",
+  "name": "Trap",
+  "kind": "keyword",
+  "short": "A Trapper's snare. It blocks a Space in combat, or costs the next player who enters its Tile.",
+  "text": [
+   "A Trap is placed by a Trapper, in a combat [[space]] or on a board [[tile]]. See the Trapper's page."
+  ],
+  "see": [
+   "tile"
+  ]
+ },
+ {
+  "id": "trait",
+  "name": "Trait",
+  "kind": "keyword",
+  "short": "One of your archetype's main powers.",
+  "text": [
+   "A Trait is a [[feature]] every member of your archetype has. Some have a limited number of uses."
+  ],
+  "see": [
+   "feature"
+  ]
+ },
+ {
+  "id": "quirk",
+  "name": "Quirk",
+  "kind": "keyword",
+  "short": "An optional strength that comes with a weakness.",
+  "text": [
+   "You may take one Positive Quirk. If you do, you must take one Negative Quirk. Some archetypes change this. A Quirk is a [[feature]]."
+  ],
+  "see": [
+   "feature"
+  ]
+ },
+ {
+  "id": "incantation",
+  "name": "Incantation",
+  "kind": "keyword",
+  "short": "A spell a Magician can prepare and cast with Mana.",
+  "text": [
+   "An Incantation is a [[feature]] you pay for with [[mana]]. You have one prepared at a time in combat."
+  ],
+  "see": [
+   "mana",
+   "use-action"
+  ]
+ },
+ {
+  "id": "mantra",
+  "name": "Mantra",
+  "kind": "keyword",
+  "short": "A Hermit's lasting effect. Only one is active at a time.",
+  "text": [
+   "A Mantra is a [[feature]] that lasts until combat ends or you start another."
+  ],
+  "see": [
+   "use-action"
+  ]
+ },
+ {
+  "id": "common",
+  "name": "Common",
+  "kind": "keyword",
+  "short": "An ordinary creature card. Any card not marked Rare.",
+  "text": [
+   "Every creature card that is not [[rare]] is Common."
+  ],
+  "see": [
+   "rare"
+  ]
+ },
+ {
+  "id": "played",
+  "name": "Played",
+  "kind": "keyword",
+  "short": "Paid for and put into play from your Hand.",
+  "text": [
+   "A card is Played when you pay its cost and put it into a [[space]] from your [[hand]]. [[conjured]], copied, moved and transformed cards are not Played. “When placed” means the same as “when Played”."
+  ],
+  "see": [
+   "hand",
+   "conjured"
+  ]
+ },
+ {
+  "id": "settlement",
+  "name": "Settlement",
+  "kind": "place",
+  "short": "A town Tile with a Tavern and at least one shop.",
+  "text": [
+   "A Settlement is a [[tile]] with a Tavern and at least one shop. You can take a [[safe-rest]] there. An Establishment is any shop, Tavern or special place."
+  ],
+  "see": [
+   "safe-rest"
+  ]
+ },
+ {
+  "id": "gate",
+  "name": "Gate",
+  "kind": "place",
+  "short": "The end of a Board. A boss holds it.",
+  "text": [
+   "The Gate is the last [[tile]] of a [[board]]. You must beat its boss to pass."
+  ],
+  "see": [
+   "board"
+  ]
+ },
+ {
+  "id": "forage",
+  "name": "Forage",
+  "kind": "action",
+  "short": "A Board Action: look for food with Instinct. Not on two Board Turns in a row.",
+  "text": [
+   "Spend a [[board-action]]. Start with your [[instinct]], and add 2 if you are Proficient in [[skill-hunting]] or [[skill-world]]. 10 finds 1 Fruit or Vegetable. 14 finds 1 Meat or Seafood. 18 finds 2. Once per [[board-turn]], and not on two in a row."
+  ],
+  "see": [
+   "hunger-point"
+  ]
+ },
+ {
+  "id": "sigil-color",
+  "name": "Sigil color",
+  "kind": "keyword",
+  "short": "Green: Power 0. Yellow: Power 1 to 7. Purple: Power 8. Red: a drawback.",
+  "text": [
+   "**Green** Sigils have Power 0. **Yellow** have Power 1 to 7. **Purple** have Power 8 and can never be copied or sold, unless a Feature says so. **Red** Sigils are drawbacks."
+  ],
+  "see": [
+   "sigil",
+   "power"
+  ]
+ },
+ {
+  "id": "sigil-points",
+  "name": "Sigil Points",
+  "kind": "keyword",
+  "short": "The total Power of a group of Sigils, such as a Merchant's stock.",
+  "text": [
+   "Sigil Points are the total [[power]] of a group of [[sigil|Sigils]]. Some Features give you a number of Sigil Points to spend."
+  ],
+  "see": [
+   "sigil-color"
+  ]
+ }
+]

@@ -1,0 +1,2878 @@
+[
+ {
+  "id": "cutlass",
+  "name": "Cutlass",
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] with the Cutlass for 2 damage. Then make the check for a flourish.",
+  "roll": {
+   "stat": "agility",
+   "against": "your opponent’s Agility",
+   "success": "The target has −1 ATK.",
+   "failure": "Nothing else happens."
+  },
+  "duration": "The flourish lasts until the end of your opponent’s next Combat Turn",
+  "limit": "Flourishes do not stack",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "3 weapon DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "4 weapon DEF."
+   }
+  ],
+  "notes": [
+   "It does not cause [[overflow]].",
+   "Each Strike costs 1 weapon DEF. At 0 DEF the Cutlass is [[broken]]."
+  ],
+  "tags": [
+   "offense"
+  ],
+  "kind": "weapon",
+  "type": "Sword",
+  "atk": 2,
+  "def": 2,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 5,
+  "owner": "buccaneer"
+ },
+ {
+  "id": "flintlock",
+  "name": "Flintlock",
+  "cost": "action",
+  "target": "One enemy creature",
+  "effect": "One enemy creature is [[stunned]]. Spend 1 bullet.",
+  "limit": "Once per [[combat]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It also deals 1 damage to that creature."
+   },
+   {
+    "rank": 3,
+    "effect": "You can fire it twice per combat, at two different creatures."
+   }
+  ],
+  "notes": [
+   "It comes with 5 [[item:bullets|bullets]].",
+   "It loses no weapon DEF and never needs repair."
+  ],
+  "tags": [
+   "control"
+  ],
+  "kind": "weapon",
+  "type": "Firearm",
+  "atk": 0,
+  "power": 3,
+  "gold": 30,
+  "ammo": "bullets",
+  "owner": "buccaneer"
+ },
+ {
+  "id": "pirate-garbs",
+  "name": "Pirate Garbs",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 1. While you wear it, you have +1 [[speed]] if your [[deck]] holds an Amphibian or Crustacean creature.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "3 armor uses."
+   }
+  ],
+  "notes": [
+   "[[fodder]] does not count.",
+   "The Speed bonus stops while the armor is [[broken]]."
+  ],
+  "tags": [
+   "defense",
+   "movement"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 1,
+  "armor_uses": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 4,
+  "owner": "buccaneer"
+ },
+ {
+  "id": "gambeson",
+  "name": "Gambeson",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 2. While you wear it, the first [[strike]] each Round from a creature of [[power]] 3 or less adds 1 less [[weight]]. It still adds at least 1.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "3 armor uses."
+   }
+  ],
+  "notes": [
+   "The passive part costs no use and no Reaction. It stops while the armor is [[broken]]."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 2,
+  "armor_uses": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 4,
+  "owner": "baron"
+ },
+ {
+  "id": "chainmail",
+  "name": "Chainmail",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 2. While you wear it, the first [[strike]] each Round from a creature of [[power]] 4 or more adds 1 less [[weight]]. It still adds at least 1.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "3 armor uses."
+   }
+  ],
+  "notes": [
+   "Chainmail is noisy. You have [[disadvantage]] on [[sneak]].",
+   "The passive part costs no use and no Reaction. It stops while the armor is [[broken]]."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "kind": "armor",
+  "type": "Medium",
+  "def": 2,
+  "armor_uses": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 8,
+  "owner": "baron"
+ },
+ {
+  "id": "alchemists-coat",
+  "name": "Alchemist’s Coat",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 1. While you wear it, you can use Slow Brew as a [[board-action]] instead of during a [[long-rest]].",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "3 armor uses."
+   }
+  ],
+  "notes": [
+   "Slow Brew is still limited to once per Long Rest."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 1,
+  "armor_uses": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 4,
+  "owner": "botanist"
+ },
+ {
+  "id": "brigandine",
+  "name": "Brigandine",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 1. Every other [[strike]] against you this turn then adds 1 less [[weight]], to a minimum of 1.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "3 armor uses."
+   }
+  ],
+  "notes": [
+   "The second part lasts until the end of the current Combat Turn.",
+   "It only counts Strikes after you spend the use."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "kind": "armor",
+  "type": "Medium",
+  "def": 1,
+  "armor_uses": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 10,
+  "owner": "botanist"
+ },
+ {
+  "id": "sacrificial-dagger",
+  "name": "Sacrificial Dagger",
+  "cost": "action",
+  "target": "One of your creatures in play, [[fodder]] included",
+  "effect": "[[sacrifice]] one of your creatures in play. It counts as up to 3 Sacrifices for one card you play this turn.",
+  "limit": "Once per [[combat]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "2 weapon DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Sacrifice counts as up to 4."
+   }
+  ],
+  "notes": [
+   "Each use costs 1 weapon DEF. At 0 DEF it is [[broken]] until you repair it.",
+   "You gain the usual 1 [[bone]].",
+   "Extra value is wasted. It does not add to Red Veil or to Sacrifice Sigils. Use the higher number.",
+   "You cannot [[strike]] an enemy with it."
+  ],
+  "tags": [
+   "creatures"
+  ],
+  "kind": "weapon",
+  "type": "Sword",
+  "atk": 0,
+  "def": 1,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 8,
+  "owner": "cultist"
+ },
+ {
+  "id": "penitent-wraps",
+  "name": "Penitent Wraps",
+  "lore": "Linen, salt, and every confession you never finished.",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 2.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "3 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "4 armor uses."
+   }
+  ],
+  "notes": [
+   "It cannot reduce [[weight]] you take to pay for something, such as Red Veil."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 2,
+  "armor_uses": 2,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 8,
+  "owner": "cultist"
+ },
+ {
+  "id": "lizard-jacket",
+  "name": "Lizard Jacket",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 2. While you wear it, your Common cards cost 1 less.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "4 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "5 armor uses."
+   }
+  ],
+  "notes": [
+   "A cost cannot go below 1 this way, unless the card was already free.",
+   "The lower cost stops while the jacket is [[broken]]."
+  ],
+  "tags": [
+   "defense",
+   "creatures"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 2,
+  "armor_uses": 3,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 10,
+  "owner": "curator"
+ },
+ {
+  "id": "tiger-jacket",
+  "name": "Tiger Jacket",
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add [[weight]] to you",
+  "effect": "Spend 1 armor use. Reduce the [[weight]] of one [[strike]] against you by 2. While you wear it, your [[rare]] cards cost 1 less.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "4 armor uses."
+   },
+   {
+    "rank": 3,
+    "effect": "5 armor uses."
+   }
+  ],
+  "notes": [
+   "A cost cannot go below 1 this way.",
+   "The lower cost stops while the jacket is [[broken]]."
+  ],
+  "tags": [
+   "defense",
+   "creatures"
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "def": 2,
+  "armor_uses": 3,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 10,
+  "owner": "curator"
+ },
+ {
+  "id": "battleaxe",
+  "name": "Battleaxe",
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] with the Battleaxe for 2 damage. This Strike causes [[overflow]].",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "3 weapon DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "4 weapon DEF."
+   }
+  ],
+  "notes": [
+   "Each Strike costs 1 weapon DEF. At 0 DEF it is [[broken]].",
+   "It cannot make a [[direct-strike]]. There must be a card to hit.",
+   "It is never doubled by [[class]]."
+  ],
+  "tags": [
+   "offense"
+  ],
+  "kind": "weapon",
+  "type": "Axe",
+  "atk": 2,
+  "def": 2,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 6,
+  "owner": "forge"
+ },
+ {
+  "id": "warhammer",
+  "name": "Warhammer",
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] with the Warhammer for 1 damage. The target has −1 [[atk]] until combat ends.",
+  "limit": "A creature can lose 1 ATK this way, once per [[combat]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "4 weapon DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "5 weapon DEF."
+   }
+  ],
+  "notes": [
+   "It does not cause [[overflow]].",
+   "Each Strike costs 1 weapon DEF. At 0 DEF it is [[broken]]."
+  ],
+  "tags": [
+   "offense",
+   "control"
+  ],
+  "kind": "weapon",
+  "type": "Hammer",
+  "atk": 1,
+  "def": 3,
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 8,
+  "owner": "forge"
+ },
+ {
+  "id": "cleaver",
+  "name": "Cleaver",
+  "kind": "weapon",
+  "type": "Sword",
+  "lore": "One clean cut for the pot.",
+  "atk": 2,
+  "def": 1,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Cleaver. If the target [[die-creature|Dies]], gain 1 Meat.",
+  "limit": "Gain Meat once per combat. Fodder, Terrain and Conjured cards give no Meat.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Cleaver has 2 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Cleaver has 3 DEF."
+   }
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 6,
+  "slots": 1
+ },
+ {
+  "id": "mallet",
+  "name": "Mallet",
+  "kind": "weapon",
+  "type": "Hammer",
+  "lore": "It makes tough cuts soft.",
+  "atk": 0,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Mallet. Then choose 1 [[sigil]] on it. The target loses that Sigil.",
+  "duration": "Until the end of combat",
+  "limit": "One Sigil each Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Mallet has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Mallet has 4 DEF."
+   }
+  ],
+  "notes": [
+   "You choose the Sigil after you Strike.",
+   "The Sigil returns when combat ends, even if the card left play."
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 6,
+  "slots": 1
+ },
+ {
+  "id": "cane",
+  "name": "Cane",
+  "kind": "weapon",
+  "type": "Staff",
+  "lore": "It taps twice before it strikes.",
+  "atk": 1,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Cane. While the Cane is equipped, you have +1 [[speed]] on the board.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Cane has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Cane has 4 DEF."
+   }
+  ],
+  "notes": [
+   "You keep the Speed bonus while the Cane is Broken. Two Canes do not stack."
+  ],
+  "power": 1,
+  "gold": 15,
+  "repair_gold": 5,
+  "slots": 1
+ },
+ {
+  "id": "revolver",
+  "name": "Revolver",
+  "kind": "weapon",
+  "type": "Firearm",
+  "lore": "It kicks harder than it aims.",
+  "atk": 1,
+  "cost": "action",
+  "uses": {
+   "max": 2,
+   "per": "combat"
+  },
+  "price": "1 Bullet",
+  "requires": "The opponent has a creature in play",
+  "target": "2 enemy creatures, if they have that many",
+  "effect": "Your opponent chooses 1 of the 2 targets. [[strike|Strike]] it with the Revolver.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "You can fire 3 times per combat."
+   },
+   {
+    "rank": 3,
+    "effect": "You choose the target."
+   }
+  ],
+  "notes": [
+   "Terrain, Corpses and Submerged creatures cannot be chosen.",
+   "You start with 5 Bullets if you choose this weapon."
+  ],
+  "power": 1,
+  "gold": 15,
+  "slots": 1,
+  "ammo": "bullets"
+ },
+ {
+  "id": "trenchcoat",
+  "name": "Trenchcoat",
+  "kind": "armor",
+  "type": "Light",
+  "lore": "Collar up. Eyes open.",
+  "def": 2,
+  "armor_uses": 1,
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add Weight to you",
+  "effect": "Reduce that [[weight]] by 2. While the Trenchcoat is equipped and not [[broken]], you cannot be [[surprised]].",
+  "limit": "Once per Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Trenchcoat has 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The Trenchcoat has 3 uses."
+   }
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 4,
+  "slots": 1
+ },
+ {
+  "id": "longsword",
+  "name": "Longsword",
+  "kind": "weapon",
+  "type": "Sword",
+  "lore": "A wide arc leaves no room for doubt.",
+  "atk": 1,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Longsword. Then deal 1 damage to the card [[adjacent|Adjacent]] to it on your right.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Longsword has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Longsword has 4 DEF."
+   }
+  ],
+  "notes": [
+   "The sweep is part of the same Strike, so the Longsword loses only 1 DEF.",
+   "If there is no card in the Space on the right, only the target is hit."
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 5,
+  "slots": 1
+ },
+ {
+  "id": "longbow",
+  "name": "Longbow",
+  "kind": "weapon",
+  "type": "Bow",
+  "lore": "One arrow, right through the boot.",
+  "atk": 0,
+  "cost": "action",
+  "uses": {
+   "max": 1,
+   "per": "combat"
+  },
+  "price": "1 Arrow",
+  "target": "One enemy creature",
+  "effect": "The target cannot be [[reposition|Repositioned]], and it [[strike|Strikes]] only once in each of its turns. The Longbow deals no damage.",
+  "duration": "2 Rounds",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "You can fire twice per combat, at different creatures."
+   },
+   {
+    "rank": 3,
+    "effect": "The effect lasts 3 Rounds."
+   }
+  ],
+  "notes": [
+   "A creature that hits several Spaces with one Strike still hits all of them.",
+   "You start with 5 Arrows if you choose this weapon."
+  ],
+  "power": 2,
+  "gold": 15,
+  "slots": 1,
+  "ammo": "arrows"
+ },
+ {
+  "id": "plate-armor",
+  "name": "Plate Armor",
+  "kind": "armor",
+  "type": "Heavy",
+  "lore": "It takes two people to put on and ten to put down.",
+  "def": 2,
+  "armor_uses": 1,
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add Weight to you",
+  "effect": "Reduce that [[weight]] by 2. While it is equipped, your [[speed]] is 1 lower and you have [[disadvantage]] when you [[sneak]].",
+  "limit": "Once per Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "Plate Armor has 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "Plate Armor has 3 uses."
+   }
+  ],
+  "power": 3,
+  "gold": 30,
+  "repair_gold": 10,
+  "slots": 1
+ },
+ {
+  "id": "half-plate",
+  "name": "Half Plate",
+  "kind": "armor",
+  "type": "Heavy",
+  "lore": "Half the weight, twice the noise.",
+  "def": 1,
+  "armor_uses": 1,
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add Weight to you",
+  "effect": "Reduce that [[weight]] by 1. While Half Plate is equipped, you have [[disadvantage]] when you [[sneak]].",
+  "limit": "Once per Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "Half Plate has 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "Half Plate has 3 uses."
+   }
+  ],
+  "power": 1,
+  "gold": 15,
+  "repair_gold": 6,
+  "slots": 1
+ },
+ {
+  "id": "merchant-robes",
+  "name": "Merchant Robes",
+  "kind": "armor",
+  "type": "Light",
+  "lore": "Silk outside, steel thread inside.",
+  "def": 1,
+  "armor_uses": 1,
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add Weight to you",
+  "effect": "Reduce that [[weight]] by 1.",
+  "limit": "Once per Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Merchant Robes have 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The Merchant Robes have 3 uses."
+   }
+  ],
+  "power": 1,
+  "gold": 15,
+  "repair_gold": 4,
+  "slots": 1
+ },
+ {
+  "id": "throwing-knife",
+  "name": "Throwing Knife",
+  "kind": "weapon",
+  "type": "Sword",
+  "lore": "Returns policy: none.",
+  "atk": 1,
+  "cost": "action",
+  "uses": {
+   "max": 1,
+   "per": "combat"
+  },
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Throwing Knife.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "You can throw it twice per combat."
+   },
+   {
+    "rank": 3,
+    "effect": "You can throw it 3 times per combat."
+   }
+  ],
+  "notes": [
+   "It spends no ammunition and never breaks. You pick it up after combat."
+  ],
+  "power": 1,
+  "gold": 10,
+  "slots": 1
+ },
+ {
+  "id": "rapier",
+  "name": "Rapier",
+  "kind": "weapon",
+  "type": "Sword",
+  "lore": "The point of the song.",
+  "atk": 1,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Rapier. Ignore the Defensive [[sigil|Sigils]] of the target.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Rapier has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Rapier has 4 DEF."
+   }
+  ],
+  "notes": [
+   "Sigils on other cards still work."
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 5,
+  "slots": 1
+ },
+ {
+  "id": "sword-pistol",
+  "name": "Sword Pistol",
+  "kind": "weapon",
+  "type": "Firearm",
+  "lore": "Every encore needs a bang.",
+  "atk": 1,
+  "cost": "action",
+  "uses": {
+   "max": 1,
+   "per": "combat"
+  },
+  "price": "1 Bullet",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target with the Sword Pistol. Then make the check to add a cut with the blade.",
+  "roll": {
+   "stat": "finesse",
+   "against": "your opponent's Finesse score",
+   "success": "The same Strike deals 1 more damage.",
+   "failure": "Nothing more happens."
+  },
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "You can use it twice per combat."
+   },
+   {
+    "rank": 3,
+    "effect": "You have Advantage on this check."
+   }
+  ],
+  "notes": [
+   "You start with 5 Bullets if you choose this weapon."
+  ],
+  "power": 2,
+  "gold": 15,
+  "slots": 1,
+  "ammo": "bullets"
+ },
+ {
+  "id": "performer-garbs",
+  "name": "Performer Garbs",
+  "kind": "armor",
+  "type": "Light",
+  "lore": "Sequins turn more blades than you would think.",
+  "def": 1,
+  "armor_uses": 2,
+  "cost": "reaction",
+  "trigger": "A [[strike]] would add Weight to you",
+  "effect": "Reduce that [[weight]] by 1. While the Performer Garbs are equipped, gain 2 more Gold whenever you earn Gold with Perform or from a [[skill-challenge]].",
+  "limit": "Once per Strike",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Performer Garbs have 3 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The Performer Garbs have 4 uses."
+   }
+  ],
+  "power": 2,
+  "gold": 15,
+  "repair_gold": 6,
+  "slots": 1
+ },
+ {
+  "id": "scythe",
+  "name": "Scythe",
+  "power": 2,
+  "type": "Staff",
+  "atk": 1,
+  "def": 3,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 1 damage. Then each enemy card [[adjacent]] to the target takes 1 damage.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Scythe has 4 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Scythe has 5 DEF."
+   }
+  ],
+  "notes": [
+   "The swing uses 1 DEF in total, however many cards it hits.",
+   "Damage to the cards beside the target is not a Strike and causes no Overflow.",
+   "You still need a target. You cannot swing at an empty Space."
+  ],
+  "tags": [
+   "offense",
+   "area"
+  ],
+  "gold": 15,
+  "repair_gold": 5,
+  "kind": "weapon"
+ },
+ {
+  "id": "fists",
+  "name": "Fists",
+  "power": 0,
+  "type": "Fists",
+  "atk": 1,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 1 damage. Fists have no DEF and never become [[broken|Broken]]. After every second use in a combat, take 1 [[weight]], unless your [[strength]] is 14 or more.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "Take the Weight after every third use instead of every second."
+   },
+   {
+    "rank": 3,
+    "effect": "Also, once per combat, your Fists deal 2 damage instead of 1."
+   }
+  ],
+  "notes": [
+   "This Weight can make you [[faint|Faint]].",
+   "Fists take no Pack slot. They cannot be sold, stolen or given away.",
+   "If an effect would hurt the attacker, you take 1 Weight, because Fists have no DEF to lose."
+  ],
+  "tags": [
+   "offense"
+  ],
+  "kind": "weapon"
+ },
+ {
+  "id": "shortsword",
+  "name": "Shortsword",
+  "power": 2,
+  "type": "Sword",
+  "atk": 2,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 2 damage.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Shortsword has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Shortsword has 4 DEF."
+   }
+  ],
+  "tags": [
+   "offense"
+  ],
+  "gold": 15,
+  "repair_gold": 5,
+  "kind": "weapon"
+ },
+ {
+  "id": "wolf-coat",
+  "name": "Wolf Coat",
+  "power": 2,
+  "type": "Light",
+  "def": 1,
+  "armor_uses": 2,
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Reduce that [[weight]] by 1. While you wear this coat, your creatures with [[sigil:pack-tactics|Pack Tactics]] count you as 1 more ally with it.",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The coat has 3 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The coat has 4 uses."
+   }
+  ],
+  "notes": [
+   "You count as an ally only while the coat is not Broken.",
+   "Pack Tactics still gives at most +2 ATK and +2 DEF in total."
+  ],
+  "tags": [
+   "defense"
+  ],
+  "gold": 15,
+  "repair_gold": 6,
+  "kind": "armor"
+ },
+ {
+  "id": "bear-coat",
+  "name": "Bear Coat",
+  "power": 3,
+  "type": "Medium",
+  "def": 2,
+  "armor_uses": 2,
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Reduce that [[weight]] by 2. While you wear this coat, you have [[disadvantage]] when you [[sneak]].",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The coat has 3 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The coat has 4 uses."
+   }
+  ],
+  "tags": [
+   "defense"
+  ],
+  "gold": 30,
+  "repair_gold": 8,
+  "kind": "armor"
+ },
+ {
+  "id": "tooth-and-nail",
+  "name": "Tooth and Nail",
+  "power": 0,
+  "type": "Fists",
+  "atk": 2,
+  "cost": "action",
+  "uses": {
+   "max": 1,
+   "per": "combat"
+  },
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 2 damage.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "You can use it 2 times per combat."
+   },
+   {
+    "rank": 3,
+    "effect": "It also deals 3 damage instead of 2."
+   }
+  ],
+  "notes": [
+   "It has no DEF and never becomes Broken.",
+   "It is part of your body. It cannot be sold, stolen or given away, and you have it even with another weapon equipped.",
+   "If an effect would hurt the attacker, you take 1 Weight."
+  ],
+  "tags": [
+   "offense"
+  ],
+  "kind": "weapon"
+ },
+ {
+  "id": "sickle",
+  "name": "Sickle",
+  "power": 2,
+  "type": "Sword",
+  "atk": 4,
+  "def": 1,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 4 damage.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Sickle has 2 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "Also, once per combat, a Strike against a [[bloodied|Bloodied]] target does not use up DEF."
+   }
+  ],
+  "notes": [
+   "It starts with 1 DEF, so it is Broken after one use until you repair it.",
+   "A Curio can add more DEF."
+  ],
+  "tags": [
+   "offense"
+  ],
+  "gold": 15,
+  "repair_gold": 5,
+  "kind": "weapon"
+ },
+ {
+  "id": "dagger",
+  "name": "Dagger",
+  "power": 1,
+  "type": "Sword",
+  "atk": 1,
+  "def": 2,
+  "cost": "action",
+  "target": "One enemy creature or Terrain card",
+  "effect": "[[strike|Strike]] the target for 1 damage. Or, as a [[bonus-action]], give the Dagger to one of your creatures: it has +1 [[atk]] while it holds it.",
+  "limit": "Give it away once per combat",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The Dagger has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "The Dagger has 4 DEF."
+   }
+  ],
+  "notes": [
+   "You cannot give away a Broken Dagger.",
+   "You cannot Strike with the Dagger after you give it away.",
+   "The creature’s Strikes do not use up its DEF.",
+   "If the creature leaves play, the Dagger is out of the battle. You get it back after combat."
+  ],
+  "tags": [
+   "offense",
+   "support"
+  ],
+  "gold": 15,
+  "repair_gold": 2,
+  "kind": "weapon"
+ },
+ {
+  "id": "ragged-clothes",
+  "name": "Ragged Clothes",
+  "power": 0,
+  "type": "Cloth",
+  "def": 1,
+  "armor_uses": 2,
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Reduce that [[weight]] by 1. While you wear these clothes, you have +1 [[speed]].",
+  "limit": "Once per [[round]]",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "The clothes have 3 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "The clothes have 4 uses."
+   }
+  ],
+  "notes": [
+   "Anyone can wear these. They need no Proficiency.",
+   "The +1 Speed stops while they are Broken."
+  ],
+  "tags": [
+   "defense",
+   "movement"
+  ],
+  "gold": 5,
+  "repair_gold": 1,
+  "kind": "armor"
+ },
+ {
+  "id": "burial-shroud",
+  "name": "Burial Shroud",
+  "lore": "It was folded for someone else. They will not miss it.",
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Spend 1 use to reduce the [[weight|Weight]] of that [[strike|Strike]] by 2.",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 3 uses."
+   }
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "armor_uses": 1,
+  "def": 2,
+  "repair_gold": 5,
+  "slots": 1
+ },
+ {
+  "id": "grave-shovel",
+  "name": "Grave Shovel",
+  "lore": "Six feet down, everyone is the same size.",
+  "cost": "action",
+  "target": "One Corpse on either side, or one enemy creature",
+  "effect": "[[strike|Strike]] the target for 0 damage. If the target is a [[corpse|Corpse]], bury it. It becomes a Grave, a 0/3 [[terrain|Terrain]] card.",
+  "duration": "The Grave stays until it has 0 DEF or combat ends",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 3 DEF, and a Grave has 4 DEF."
+   }
+  ],
+  "kind": "weapon",
+  "type": "Shovel",
+  "atk": 0,
+  "def": 2,
+  "repair_gold": 5,
+  "slots": 1,
+  "notes": [
+   "A Grave is no longer a Corpse. It gives no Bone, and no Feature or Sigil that uses Corpses can use it.",
+   "The buried creature still returns to its owner’s Deck after combat.",
+   "Each use costs the shovel 1 DEF, like any weapon. At 0 DEF it is Broken.",
+   "You are trained with it. Digging with your other shovel does not wear this one out.",
+   "You can have at most 2 Graves in play."
+  ]
+ },
+ {
+  "id": "thick-vest",
+  "name": "Thick Vest",
+  "lore": "More pockets than leather. More bite marks than both.",
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Spend 1 use to reduce the [[weight|Weight]] of that [[strike|Strike]] by 1. While you wear it, you have +2 [[pack|Pack]].",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 4 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 5 uses."
+   }
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "armor_uses": 3,
+  "def": 1,
+  "repair_gold": 6,
+  "slots": 1,
+  "notes": [
+   "The pockets still work while the vest is Broken."
+  ]
+ },
+ {
+  "id": "quarterstaff",
+  "name": "Quarterstaff",
+  "lore": "Every blow was borrowed from somewhere.",
+  "cost": "action",
+  "target": "One enemy creature",
+  "effect": "[[strike|Strike]] the target for 1 damage. If it lives, it has -1 ATK, and your next Quarterstaff Strike this combat has +1 ATK.",
+  "duration": "The target loses ATK until the end of your opponent’s next Combat Turn",
+  "limit": "The bonus is never more than +1",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 4 DEF."
+   }
+  ],
+  "kind": "weapon",
+  "type": "Staff",
+  "atk": 1,
+  "def": 2,
+  "repair_gold": 5,
+  "slots": 1,
+  "notes": [
+   "If the target already has 0 ATK, you gain no bonus.",
+   "Each Strike costs the staff 1 DEF. At 0 DEF it is Broken."
+  ]
+ },
+ {
+  "id": "patchwork-coat",
+  "name": "Patchwork Coat",
+  "lore": "Nine coats, if you count the owners.",
+  "cost": "reaction",
+  "trigger": "A Strike would add Weight to you",
+  "effect": "Spend 1 use to reduce the [[weight|Weight]] of that [[strike|Strike]] by 1. While you wear it, you have +1 [[speed|Speed]].",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 2 uses."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 3 uses."
+   }
+  ],
+  "kind": "armor",
+  "type": "Light",
+  "armor_uses": 1,
+  "def": 1,
+  "repair_gold": 1,
+  "slots": 1,
+  "notes": [
+   "The Speed bonus still works while the coat is Broken."
+  ]
+ },
+ {
+  "id": "switchblade",
+  "name": "Switchblade",
+  "lore": "Strong arms, weak knees. Funny how fast that turns around.",
+  "cost": "action",
+  "target": "One enemy creature",
+  "effect": "[[strike|Strike]] the target for 1 damage. If it lives, you may swap its current ATK and DEF.",
+  "duration": "Until the end of combat",
+  "limit": "Once per creature each combat",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "It has 3 DEF."
+   },
+   {
+    "rank": 3,
+    "effect": "It has 4 DEF."
+   }
+  ],
+  "kind": "weapon",
+  "type": "Sword",
+  "atk": 1,
+  "def": 2,
+  "repair_gold": 3,
+  "slots": 1,
+  "notes": [
+   "The creature always has at least 1 DEF after the swap.",
+   "Swap the numbers after the damage.",
+   "Each Strike costs the blade 1 DEF. At 0 DEF it is Broken."
+  ]
+ },
+ {
+  "id": "derringer",
+  "name": "Derringer",
+  "lore": "It fits in a sleeve, a boot or an apology.",
+  "cost": "action",
+  "target": "One enemy creature",
+  "effect": "Fire at the target. This spends 1 bullet instead of weapon DEF.",
+  "roll": {
+   "stat": "finesse",
+   "against": "the opponent’s Instinct score",
+   "success": "The target takes 2 damage.",
+   "failure": "You miss. Your opponent chooses one of your creatures, and it takes 1 damage."
+  },
+  "limit": "Twice per combat",
+  "ranks": [
+   {
+    "rank": 2,
+    "effect": "A miss does not hurt your creatures."
+   },
+   {
+    "rank": 3,
+    "effect": "A miss does not hurt your creatures, and you may fire 3 times per combat."
+   }
+  ],
+  "kind": "weapon",
+  "type": "Firearm",
+  "atk": 2,
+  "ammo": "bullets",
+  "slots": 1,
+  "notes": [
+   "If you choose it as your starting weapon, it comes with 5 bullets.",
+   "If you have no creatures in play, a miss does nothing.",
+   "The shot causes no Overflow."
+  ]
+ },
+ {
+  "id": "bedroll",
+  "name": "Bedroll",
+  "kind": "gear",
+  "power": 0,
+  "cost": "rest",
+  "effect": "You can take an [[unsafe-rest|Unsafe Rest]]. Without a bedroll you can only take a Short Rest in the wild.",
+  "gold": 5,
+  "slots": 1,
+  "tags": [
+   "rest"
+  ]
+ },
+ {
+  "id": "fishing-supplies",
+  "name": "Fishing Supplies",
+  "kind": "gear",
+  "power": 1,
+  "lore": "Cold line, cold hook, colder hands.",
+  "cost": "bonus",
+  "effect": "**In combat:** hook one enemy creature that is Tiny or Small. Move it to an [[adjacent]] empty [[space]] on its own side. **On the board:** when you Forage next to water, a total of 10 or more finds 1 Seafood instead of the normal result.",
+  "limit": "The combat use works once per combat.",
+  "notes": [
+   "A total of 20 or more still finds 2 Seafood.",
+   "You cannot hook a Submerged creature."
+  ],
+  "gold": 15,
+  "tags": [
+   "food",
+   "reposition"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "boating-supplies",
+  "name": "Boating Supplies",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** drop the anchor on one enemy creature. Until the end of your opponent's next turn it cannot be [[reposition|Repositioned]] and cannot become [[submerged]]. **On the board:** cross a Water [[tile]] for 1 movement.",
+  "limit": "The combat use works once per combat. You can cross 6 Water Tiles per Board.",
+  "gold": 15,
+  "tags": [
+   "movement",
+   "control"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "machete",
+  "name": "Machete",
+  "kind": "tool",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** deal 1 damage to one enemy creature. **On the board:** the first Forest Tile you enter each Board Turn costs 1 movement instead of 2.",
+  "limit": "The combat use works once per combat.",
+  "notes": [
+   "Damage from a tool causes no Overflow."
+  ],
+  "gold": 15,
+  "tags": [
+   "damage",
+   "movement"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "dynamite",
+  "name": "Dynamite",
+  "kind": "tool",
+  "power": 3,
+  "lore": "Light it. Throw it. In that order.",
+  "cost": "bonus",
+  "uses": {
+   "max": 2,
+   "per": "game"
+  },
+  "effect": "**In combat:** deal 3 damage to one enemy creature or Terrain card. Each card Adjacent to it takes 1 damage. **On the board:** destroy one Barricade or blocked way on your Tile, or open a side path there.",
+  "limit": "Once per combat",
+  "notes": [
+   "After 2 uses the box is empty. Throw it away.",
+   "Shops do not buy a box with a stick missing.",
+   "Dynamite causes no Overflow."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "damage",
+   "path"
+  ]
+ },
+ {
+  "id": "shovel",
+  "name": "Shovel",
+  "kind": "tool",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** remove one [[corpse]] from your row. You gain its [[bone]] as normal and the [[space]] is free. **On the board:** make one Forage check with [[advantage]].",
+  "limit": "Each use works once: the combat use per combat, the board use per Long Rest.",
+  "notes": [
+   "The Vagabond's shovel is a weapon with its own entry.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "tags": [
+   "bones",
+   "food",
+   "random-find"
+  ],
+  "slots": 1,
+  "find": true
+ },
+ {
+  "id": "axe",
+  "name": "Axe",
+  "kind": "tool",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** deal 2 damage to one [[terrain]] card or one Plant creature. **On the board:** open a side path blocked by trees. In a Forest, your camp also counts as having a fire.",
+  "limit": "The combat use works once per combat.",
+  "gold": 15,
+  "tags": [
+   "terrain",
+   "rest"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "pickaxe",
+  "name": "Pickaxe",
+  "kind": "tool",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** deal 3 damage to one Terrain card, or 1 damage to one Earth creature. **On the board:** the first Hills Tile you enter each Board Turn costs 1 movement instead of 2. You also pass a rockfall Hazard without a check.",
+  "limit": "The combat use works once per combat.",
+  "gold": 15,
+  "tags": [
+   "terrain",
+   "movement"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "hammer",
+  "name": "Work Hammer",
+  "kind": "tool",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** [[heal|Restore]] 2 DEF to one of your Terrain cards. **On the board:** nail together some cover. Your camp counts as having shelter tonight.",
+  "limit": "The combat use works once per combat.",
+  "notes": [
+   "This is a tool. It is not the free [[hammer]] that every player has in combat.",
+   "Shelter is one of the two things a good camp needs."
+  ],
+  "gold": 15,
+  "tags": [
+   "terrain",
+   "rest"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "brewers-supplies",
+  "name": "Brewer's Supplies",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** end [[poisoned]] or [[burning]] on one of your creatures. **On the board:** use up 1 Fruit or 1 Vegetable to remove 1 [[weight]] from yourself.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "notes": [
+   "A Botanist also uses these supplies for the Brewer Trait."
+  ],
+  "gold": 15,
+  "tags": [
+   "support",
+   "rest"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "potion-of-harming",
+  "name": "Potion of Harming",
+  "kind": "consumable",
+  "power": 3,
+  "lore": "The label only says: not for you.",
+  "cost": "bonus",
+  "effect": "Deal 3 damage to one enemy creature. It causes no Overflow.",
+  "notes": [
+   "On the board it does nothing by itself. Some Features ask for it.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "damage",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "whetstone",
+  "name": "Whetstone",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** your next weapon [[strike|Strike]] this turn deals 1 more damage. **On the board:** [[heal|Restore]] 1 DEF to your equipped weapon.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "notes": [
+   "It does not work on bows or firearms.",
+   "It cannot repair a Broken weapon.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "tags": [
+   "weapon",
+   "repair",
+   "random-find"
+  ],
+  "slots": 1,
+  "find": true
+ },
+ {
+  "id": "salt-block",
+  "name": "Salt Block",
+  "kind": "gear",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** one enemy creature with the Mammal or Hooved Tribe has −1 ATK until the end of your opponent's next turn. **On the board:** one of your creatures has 2 less [[hostility]] until your next Long Rest, to a minimum of 0.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "gold": 15,
+  "tags": [
+   "control",
+   "hostility"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "hourglass",
+  "name": "Hourglass",
+  "kind": "gear",
+  "power": 3,
+  "lore": "The sand is frozen. It still falls.",
+  "cost": "bonus",
+  "effect": "**In combat:** one of your creatures counts as [[active]] until combat ends. It gains +1 DEF, unless it was Active already. **On the board:** the wait before your next Long Rest is 2 Board Turns shorter.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "gold": 30,
+  "tags": [
+   "time",
+   "defense"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "scrying-orb",
+  "name": "Scrying Orb",
+  "kind": "gear",
+  "power": 3,
+  "cost": "bonus",
+  "effect": "**In combat:** look at the top card of your [[deck]]. Leave it there or put it on the bottom. **On the board:** choose a Tile up to 5 Tiles ahead. The DM tells you which encounter type is on it, or that there is none.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "gold": 30,
+  "tags": [
+   "information"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "travel-permit",
+  "name": "Travel Permit",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** make your [[disengage]] check with Advantage this turn. **On the board:** ignore one toll, or pass one Barricade for free.",
+  "limit": "The combat use works once per combat. The board use works once per Board.",
+  "notes": [
+   "It does not open the Gate at the end of a Board.",
+   "Disengage still costs your Action, and still does not work against a boss."
+  ],
+  "gold": 15,
+  "tags": [
+   "movement",
+   "escape"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "instrument",
+  "name": "Instrument",
+  "kind": "gear",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** one of your creatures has +1 ATK until the end of this turn. **On the board:** perform in a Settlement. Check Presence, with Theatre if you are [[proficiency|Proficient]], DC 10. On a success you earn 1 Gold.",
+  "limit": "The combat use works once per combat. The board use works once per Settlement.",
+  "notes": [
+   "If a Feature also pays you to perform there, use only one of the two."
+  ],
+  "gold": 15,
+  "tags": [
+   "support",
+   "gold"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "woodcarvers-supplies",
+  "name": "Woodcarver's Supplies",
+  "kind": "gear",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** give one of your Terrain cards +1 DEF until combat ends. **On the board:** carve a gift. You have Advantage on your next [[influence]] check this Board.",
+  "limit": "The combat use works once per combat. The board use works once per Board.",
+  "notes": [
+   "You cannot sell the gift."
+  ],
+  "gold": 15,
+  "tags": [
+   "terrain",
+   "social"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "whistle",
+  "name": "Whistle",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** move one of your creatures to an Adjacent empty Space. **On the board:** your camp counts as having someone who keeps watch.",
+  "limit": "The combat use works once per combat.",
+  "notes": [
+   "A watch is one of the two things a good camp needs.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "tags": [
+   "reposition",
+   "rest",
+   "random-find"
+  ],
+  "slots": 1,
+  "find": true
+ },
+ {
+  "id": "noose",
+  "name": "Rope",
+  "kind": "gear",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** haul one of your Terrain cards or Corpses to an Adjacent empty Space. **On the board:** make one [[strength]] check with Advantage.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "notes": [
+   "A plain length of rope. The older books call it a Noose."
+  ],
+  "gold": 15,
+  "tags": [
+   "movement",
+   "terrain"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "bone-pile",
+  "name": "Bone Pile",
+  "kind": "gear",
+  "power": 1,
+  "lore": "Nobody asks whose.",
+  "cost": "bonus",
+  "effect": "**In combat:** gain 1 [[bone]]. **On the board:** give it to one Carnivore to chew. That creature Restores 2 Hunger Points.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "gold": 15,
+  "tags": [
+   "bones",
+   "food",
+   "random-find"
+  ],
+  "slots": 1,
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "lockpick-set",
+  "name": "Lockpick Set",
+  "kind": "gear",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** jam one enemy Terrain card. Its effect does not work until your next Combat Turn. **On the board:** you have [[advantage]] on one check that uses Tinkering.",
+  "limit": "The combat use works once per combat. The board use works once per Board.",
+  "notes": [
+   "A jammed Trap is not used up. It works again on your next Combat Turn."
+  ],
+  "gold": 15,
+  "tags": [
+   "control",
+   "locks"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "froglegs",
+  "name": "Froglegs",
+  "kind": "consumable",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** feed them to one of your creatures. It has [[sigil:mighty-leap]] until combat ends. **On the board:** Restore 6 [[hunger-point|Hunger Points]] to yourself or to one creature that eats Meat.",
+  "notes": [
+   "Shops do not buy Food or Froglegs.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "food",
+   "defense",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "dusty-dice",
+  "name": "Dusty Cards",
+  "kind": "gear",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** put 1 card from your Hand on the bottom of your Deck, then draw 1 card. **On the board:** when you fail a [[skill-check]], add 2 and compare again.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "tags": [
+   "luck",
+   "random-find"
+  ],
+  "slots": 1,
+  "find": true
+ },
+ {
+  "id": "stray-fodder",
+  "name": "Stray Fodder",
+  "kind": "gear",
+  "power": 1,
+  "lore": "It follows you. You never fed it.",
+  "cost": "bonus",
+  "effect": "**In combat:** you can play 1 more [[fodder]] from your Pool this turn. **On the board:** send it ahead. You have Advantage on your next [[sneak]] check this Board Turn.",
+  "limit": "The combat use works once per combat. The board use works once per Long Rest.",
+  "notes": [
+   "You still need a Fodder left in your Pool and an empty Space.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "tags": [
+   "fodder",
+   "stealth",
+   "random-find"
+  ],
+  "slots": 1,
+  "find": true
+ },
+ {
+  "id": "bullets",
+  "name": "Bullets",
+  "kind": "consumable",
+  "power": 0,
+  "effect": "Spend 1 when you Strike with a firearm. The firearm loses no DEF.",
+  "limit": "1 for each Strike",
+  "notes": [
+   "10 pieces fill 1 slot. The price is for 1 piece.",
+   "Shops do not buy ammunition."
+  ],
+  "gold": 1,
+  "slots": 1,
+  "tags": [
+   "ammunition"
+  ]
+ },
+ {
+  "id": "arrows",
+  "name": "Arrows",
+  "kind": "consumable",
+  "power": 0,
+  "effect": "Spend 1 when you Strike with a bow. The bow loses no DEF.",
+  "limit": "1 for each Strike",
+  "notes": [
+   "10 pieces fill 1 slot. The price is for 1 piece.",
+   "Shops do not buy ammunition."
+  ],
+  "gold": 1,
+  "slots": 1,
+  "tags": [
+   "ammunition"
+  ]
+ },
+ {
+  "id": "grain",
+  "name": "Grain",
+  "kind": "food",
+  "power": 0,
+  "effect": "{bonus} **In combat:** feed a [[hostile-creature|Hostile]] creature you own. It returns to your [[hand]]. **On the board:** Restore 3 [[hunger-point|Hunger Points]] to yourself or to your creatures.",
+  "notes": [
+   "Carnivores cannot eat it.",
+   "You may split one piece between creatures. Points above the maximum are wasted.",
+   "Shops do not buy Food."
+  ],
+  "gold": 1,
+  "slots": 1,
+  "tags": [
+   "food"
+  ],
+  "hunger": 3
+ },
+ {
+  "id": "fruit",
+  "name": "Fruit",
+  "kind": "food",
+  "power": 0,
+  "effect": "{bonus} **In combat:** feed a [[hostile-creature|Hostile]] creature you own. It returns to your [[hand]]. **On the board:** Restore 4 [[hunger-point|Hunger Points]] to yourself or to your creatures.",
+  "notes": [
+   "Carnivores cannot eat it.",
+   "You may split one piece between creatures. Points above the maximum are wasted.",
+   "Shops do not buy Food."
+  ],
+  "gold": 2,
+  "slots": 1,
+  "tags": [
+   "food"
+  ],
+  "hunger": 4
+ },
+ {
+  "id": "vegetable",
+  "name": "Vegetable",
+  "kind": "food",
+  "power": 0,
+  "effect": "{bonus} **In combat:** feed a [[hostile-creature|Hostile]] creature you own. It returns to your [[hand]]. **On the board:** Restore 5 [[hunger-point|Hunger Points]] to yourself or to your creatures.",
+  "notes": [
+   "Carnivores cannot eat it.",
+   "You may split one piece between creatures. Points above the maximum are wasted.",
+   "Shops do not buy Food."
+  ],
+  "gold": 2,
+  "slots": 1,
+  "tags": [
+   "food"
+  ],
+  "hunger": 5
+ },
+ {
+  "id": "seafood",
+  "name": "Seafood",
+  "kind": "food",
+  "power": 0,
+  "effect": "{bonus} **In combat:** feed a [[hostile-creature|Hostile]] creature you own. It returns to your [[hand]]. **On the board:** Restore 8 [[hunger-point|Hunger Points]] to yourself or to your creatures.",
+  "notes": [
+   "Herbivores cannot eat it.",
+   "You may split one piece between creatures. Points above the maximum are wasted.",
+   "Shops do not buy Food."
+  ],
+  "gold": 4,
+  "slots": 1,
+  "tags": [
+   "food"
+  ],
+  "hunger": 8
+ },
+ {
+  "id": "meat",
+  "name": "Meat",
+  "kind": "food",
+  "power": 0,
+  "effect": "{bonus} **In combat:** feed a [[hostile-creature|Hostile]] creature you own. It returns to your [[hand]]. **On the board:** Restore 10 [[hunger-point|Hunger Points]] to yourself or to your creatures.",
+  "notes": [
+   "Herbivores cannot eat it.",
+   "You may split one piece between creatures. Points above the maximum are wasted.",
+   "Shops do not buy Food."
+  ],
+  "gold": 5,
+  "slots": 1,
+  "tags": [
+   "food"
+  ],
+  "hunger": 10
+ },
+ {
+  "id": "bandage-roll",
+  "name": "Bandage Roll",
+  "kind": "consumable",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** [[heal|Restore]] 2 DEF to one of your creatures. **On the board:** remove 1 Weight from yourself.",
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "support",
+   "random-find"
+  ],
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "smoke-pot",
+  "name": "Smoke Pot",
+  "kind": "consumable",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** choose one [[lane]]. Creatures in that Lane cannot Strike until your next Combat Turn. **On the board:** you have Advantage on your next Sneak check this Board Turn.",
+  "notes": [
+   "It stops creatures on both sides. Creatures in other Lanes can still Strike into the smoke.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "control",
+   "stealth",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "bait-tin",
+  "name": "Tin of Bait",
+  "kind": "consumable",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** one of your creatures has [[sigil:tempting-target]] until your next Combat Turn. **On the board:** use it in a Creature encounter before you choose. The DM shows you 1 more creature.",
+  "notes": [
+   "You still take only one creature.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "defense",
+   "creatures",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "torn-map",
+  "name": "Torn Map",
+  "kind": "consumable",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** look at the top 2 cards of your Deck. Put them back in any order. **On the board:** move up to 3 more Tiles this Board Turn.",
+  "limit": "One Torn Map per Board for movement",
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "information",
+   "movement",
+   "random-find"
+  ],
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "caltrops",
+  "name": "Caltrops",
+  "kind": "consumable",
+  "power": 1,
+  "cost": "bonus",
+  "effect": "**In combat:** choose one Lane. The next enemy creature that Strikes from it takes 2 damage. **On the board:** scatter them on your Tile. The next player who enters it moves 1 Tile less on their next Board Turn.",
+  "duration": "Until used or until combat ends",
+  "notes": [
+   "The damage comes after the Strike.",
+   "A player always moves at least 1 Tile.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "damage",
+   "trap",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "lamp-oil",
+  "name": "Lamp Oil",
+  "kind": "consumable",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** one enemy creature is [[burning]]. **On the board:** your camp counts as having a fire.",
+  "notes": [
+   "Burning: takes 1 damage at the end of every turn. It spreads to creatures that Strike it.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "damage",
+   "rest",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "signal-horn",
+  "name": "Signal Horn",
+  "kind": "consumable",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** draw 1 card. **On the board:** when you draw an encounter card, draw another and choose 1.",
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "cards",
+   "random-find"
+  ],
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "grave-salt",
+  "name": "Grave Salt",
+  "kind": "consumable",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "Remove up to 2 [[corpse|Corpses]] from play, on either side. Nobody gains [[bone|Bones]] for them.",
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "bones",
+   "control",
+   "random-find"
+  ],
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "smelling-salts",
+  "name": "Smelling Salts",
+  "kind": "consumable",
+  "power": 2,
+  "cost": "bonus",
+  "effect": "**In combat:** end Stunned, Poisoned or Burning on one of your creatures. **On the board:** use them when you [[faint]]. You do not miss your next Board Turn.",
+  "gold": 15,
+  "slots": 1,
+  "tags": [
+   "support",
+   "random-find"
+  ],
+  "notes": [
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "find": true
+ },
+ {
+  "id": "bitter-tonic",
+  "name": "Bitter Tonic",
+  "kind": "consumable",
+  "power": 3,
+  "lore": "It tastes of pine, iron and regret.",
+  "cost": "bonus",
+  "effect": "Remove 2 [[weight]] from yourself.",
+  "limit": "One item that removes Weight per combat",
+  "notes": [
+   "The limit counts every item that removes Weight, not only this one.",
+   "You can drink it on the board too.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "healing",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "frost-flask",
+  "name": "Frost Flask",
+  "kind": "consumable",
+  "power": 3,
+  "cost": "bonus",
+  "effect": "One enemy creature is [[stunned]].",
+  "notes": [
+   "Stunned: cannot Strike on its next turn.",
+   "A creature that has just lost Stunned cannot be Stunned again yet.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "control",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "adder-oil",
+  "name": "Adder Oil",
+  "kind": "consumable",
+  "power": 3,
+  "cost": "bonus",
+  "effect": "Choose one of your creatures. The next creature it Strikes this combat is [[poisoned]] for 2 turns.",
+  "notes": [
+   "Poisoned: loses 1 DEF at the end of each of its owner's turns.",
+   "**Find** card. If a Sigil gives it to you, it is gone when combat ends, and you cannot sell it."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "damage",
+   "random-find"
+  ],
+  "find": true
+ },
+ {
+  "id": "hush-candle",
+  "name": "Hush Candle",
+  "kind": "consumable",
+  "power": 4,
+  "cost": "bonus",
+  "effect": "Choose one enemy creature. Its [[sigil|Sigils]] do not work until your next Combat Turn.",
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "control"
+  ]
+ },
+ {
+  "id": "blood-vial",
+  "name": "Blood Vial",
+  "kind": "consumable",
+  "power": 4,
+  "lore": "Still warm. It should not be.",
+  "cost": "bonus",
+  "effect": "It counts as 1 [[sacrifice]] toward one creature you play this turn.",
+  "limit": "One Blood Vial per creature",
+  "notes": [
+   "It gives no Bones and sets off no Sigils."
+  ],
+  "gold": 30,
+  "slots": 1,
+  "tags": [
+   "sacrifice"
+  ]
+ },
+ {
+  "id": "black-ice-heart",
+  "name": "Heart of Black Ice",
+  "kind": "consumable",
+  "power": 5,
+  "lore": "It beats once an hour.",
+  "cost": "bonus",
+  "effect": "Return one creature from your [[discard]] to your Hand. You still pay its cost to play it.",
+  "limit": "One per combat",
+  "notes": [
+   "It cannot return a Conjured card."
+  ],
+  "gold": 45,
+  "slots": 1,
+  "tags": [
+   "cards"
+  ]
+ },
+ {
+  "id": "grey-lantern",
+  "name": "Grey Lantern",
+  "kind": "gear",
+  "power": 5,
+  "lore": "It lights only what wants to stay hidden.",
+  "cost": "bonus",
+  "effect": "**In combat:** look at your opponent's Hand. Against an NPC, look at the next 3 cards of its Deck instead. **On the board:** choose a Tile up to 3 Tiles ahead. The DM tells you which encounter type is on it.",
+  "limit": "One of the two uses, once per Long Rest.",
+  "gold": 45,
+  "tags": [
+   "information"
+  ],
+  "slots": 1
+ },
+ {
+  "id": "wood-wall",
+  "name": "Wood Wall",
+  "kind": "terrain",
+  "power": 1,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "effect": "This card fills its [[space]] and takes the [[strike|Strikes]] aimed there.",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "atk": 0,
+  "def": 3,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "spiked-barricade",
+  "name": "Spiked Barricade",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker takes 2 damage.",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "atk": 0,
+  "def": 2,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "snare-trap",
+  "name": "Snare Trap",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker is [[stunned]].",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "notes": [
+   "Stunned: cannot Strike on its next turn.",
+   "It works even if the Strike destroys it."
+  ],
+  "atk": 0,
+  "def": 1,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "watchtower",
+  "name": "Watchtower",
+  "kind": "terrain",
+  "power": 1,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "effect": "Your creatures [[adjacent]] to this card have [[sigil:mighty-leap]].",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "atk": 0,
+  "def": 2,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "barracks",
+  "name": "Barracks",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "effect": "Your creatures Adjacent to this card have +1 DEF.",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "notes": [
+   "When they lose the bonus, their DEF cannot fall below 1."
+  ],
+  "atk": 0,
+  "def": 2,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "campsite",
+  "name": "Campsite",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "action",
+  "price": "1 Fodder from your Pool",
+  "trigger": "At the end of your turn",
+  "effect": "[[heal|Restore]] 1 DEF to one of your creatures Adjacent to this card.",
+  "limit": "The Forge can place 1 Terrain card a turn",
+  "atk": 0,
+  "def": 2,
+  "tags": [
+   "forge"
+  ]
+ },
+ {
+  "id": "the-banner",
+  "name": "The Banner",
+  "kind": "terrain",
+  "power": 4,
+  "trigger": "At the start of combat, choose its Space",
+  "effect": "Choose Fire or Protection when you place it. **Fire:** the first creature you play each combat has [[sigil:firebomb]], and the creature on the Banner has [[sigil:martyr]]. **Protection:** the first creature you play each combat has [[sigil:safeguard]], and the creature on the Banner has [[sigil:leader]].",
+  "notes": [
+   "One of your creatures can share this Space. Strikes hit the creature, not the Banner.",
+   "Only a Strike from a creature with Burning or Ignition hits the Banner. The Banner is then destroyed, and the creature on it takes no damage.",
+   "With no creature on it, its Space counts as empty.",
+   "If it is destroyed, it comes back after combat.",
+   "This Firebomb never hurts your own side.",
+   "Burning: takes 1 damage at the end of every turn."
+  ],
+  "atk": 0,
+  "def": 1,
+  "tags": [
+   "rebel"
+  ]
+ },
+ {
+  "id": "trap",
+  "name": "Trap",
+  "kind": "terrain",
+  "power": 5,
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker [[die-creature|Dies]]. If it is [[rare]] or has Power 6 or more, it takes 4 damage instead. Then this card leaves play.",
+  "limit": "The Trapper can place 2 per combat",
+  "notes": [
+   "That Strike causes no Overflow.",
+   "On the board a Trap follows the Trapper's own rules."
+  ],
+  "atk": 0,
+  "def": 1,
+  "tags": [
+   "trapper"
+  ]
+ },
+ {
+  "id": "totem",
+  "name": "Totem",
+  "kind": "terrain",
+  "power": 5,
+  "cost": "action",
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker takes 2 damage.",
+  "notes": [
+   "A Totem made from 3 heads of one Class also has that Class's effect. The Shaman's page lists all 7.",
+   "Placing it costs the Action. The damage is free."
+  ],
+  "atk": 0,
+  "def": 6,
+  "tags": [
+   "shaman"
+  ]
+ },
+ {
+  "id": "crater",
+  "name": "Crater",
+  "kind": "terrain",
+  "power": 2,
+  "effect": "One of your Fire, Void or Earth creatures can share this Space. Strikes hit the Crater first.",
+  "atk": 0,
+  "def": 3,
+  "sigils": [
+   {
+    "id": "selective-ashes"
+   }
+  ],
+  "tags": [
+   "cover"
+  ]
+ },
+ {
+  "id": "lake",
+  "name": "Lake",
+  "kind": "terrain",
+  "power": 3,
+  "effect": "One of your Nature, Air or Water creatures can share this Space. Strikes hit the Lake first.",
+  "notes": [
+   "The first time the Lake is Struck each combat, you get a [[conjured]] copy of one random Water card from your Deck."
+  ],
+  "atk": 0,
+  "def": 3,
+  "sigils": [
+   {
+    "id": "selective-lands"
+   },
+   {
+    "id": "aquatic-ecosystem"
+   }
+  ],
+  "tags": [
+   "cover"
+  ]
+ },
+ {
+  "id": "thorny-vines",
+  "name": "Thorny Vines",
+  "kind": "terrain",
+  "power": 1,
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker takes 1 damage.",
+  "atk": 0,
+  "def": 1
+ },
+ {
+  "id": "obelisk",
+  "name": "Obelisk",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "free",
+  "effect": "You can [[sacrifice]] this card. It counts as 1 Sacrifice.",
+  "notes": [
+   "It gives no Bones."
+  ],
+  "atk": 0,
+  "def": 3,
+  "sigils": [
+   {
+    "id": "sacrificial"
+   }
+  ]
+ },
+ {
+  "id": "boulder",
+  "name": "Boulder",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "free",
+  "effect": "This card cannot be [[reposition|Repositioned]].",
+  "notes": [
+   "Nobody can gain more than 2 Boulders per combat."
+  ],
+  "atk": 0,
+  "def": 4
+ },
+ {
+  "id": "rock",
+  "name": "Rock",
+  "kind": "terrain",
+  "power": 0,
+  "cost": "free",
+  "effect": "Your opponent's creatures deal no Overflow through this card.",
+  "notes": [
+   "Nobody can gain more than 2 Rocks per combat."
+  ],
+  "atk": 0,
+  "def": 1
+ },
+ {
+  "id": "mighty-oak",
+  "name": "Mighty Oak",
+  "kind": "terrain",
+  "power": 3,
+  "cost": "free",
+  "effect": "This card has [[sigil:mighty-leap]]. It blocks Strikes from Airborne creatures in its Lane.",
+  "atk": 0,
+  "def": 4,
+  "sigils": [
+   {
+    "id": "mighty-leap"
+   }
+  ]
+ },
+ {
+  "id": "sapling",
+  "name": "Sapling",
+  "kind": "terrain",
+  "power": 1,
+  "cost": "free",
+  "trigger": "At the start of your turn",
+  "effect": "If it has been in play for 2 of your turns, replace it with a [[item:mighty-oak]].",
+  "atk": 0,
+  "def": 1
+ },
+ {
+  "id": "dam",
+  "name": "Dam",
+  "kind": "terrain",
+  "power": 1,
+  "effect": "This card fills its Space and takes the Strikes aimed there.",
+  "atk": 0,
+  "def": 3
+ },
+ {
+  "id": "rubble",
+  "name": "Rubble",
+  "kind": "terrain",
+  "power": 1,
+  "cost": "free",
+  "effect": "You may pay 1 Gold to give this card +1 DEF.",
+  "limit": "Once for each Rubble",
+  "atk": 0,
+  "def": 2
+ },
+ {
+  "id": "chest",
+  "name": "Chest",
+  "kind": "terrain",
+  "power": 1,
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker's owner gains 1 Gold.",
+  "limit": "You can gain 3 Gold from Chests per Board",
+  "notes": [
+   "A Strike on a Chest causes no Overflow.",
+   "One of the Chests may hide a Mimic.",
+   "Gold is paid only for a Chest on your opponent's side."
+  ],
+  "atk": 0,
+  "def": 1
+ },
+ {
+  "id": "guts",
+  "name": "Guts",
+  "kind": "terrain",
+  "power": 1,
+  "cost": "free",
+  "effect": "This card has the [[sigil|Sigil]] or Sigils of the creature it came from, as its maker says.",
+  "notes": [
+   "Guts never copy the Sigil that made them, and never a purple Sigil.",
+   "Guts are [[conjured]]. They cannot Strike."
+  ],
+  "atk": 0,
+  "def": 2
+ },
+ {
+  "id": "festering-guts",
+  "name": "Festering Guts",
+  "kind": "terrain",
+  "power": 2,
+  "cost": "free",
+  "trigger": "A Guts card made by Tenderize has been in play for 3 of your turns",
+  "effect": "This is a Guts card that has grown. It follows every rule for [[item:guts]], but has 4 DEF.",
+  "notes": [
+   "It replaces that Guts card in the same Space."
+  ],
+  "atk": 0,
+  "def": 4,
+  "tags": [
+   "gourmet"
+  ]
+ },
+ {
+  "id": "mess",
+  "name": "Mess",
+  "kind": "terrain",
+  "power": 1,
+  "trigger": "This card is hit by a creature's Strike",
+  "effect": "The attacker has −1 ATK until the end of its owner's next turn.",
+  "atk": 0,
+  "def": 1
+ },
+ {
+  "id": "ice-block",
+  "name": "Ice Block",
+  "kind": "terrain",
+  "power": 1,
+  "trigger": "This card is destroyed",
+  "effect": "The creature frozen inside takes this Space when the Ice Block is destroyed.",
+  "notes": [
+   "The creature inside takes no Overflow.",
+   "If combat ends first, the creature returns to its owner."
+  ],
+  "atk": 0,
+  "def": 2,
+  "sigils": [
+   {
+    "id": "frozen-away"
+   }
+  ]
+ },
+ {
+  "id": "burial-mound",
+  "name": "Burial Mound",
+  "kind": "terrain",
+  "power": 1,
+  "effect": "This card fills its Space and takes the Strikes aimed there.",
+  "notes": [
+   "A Corpse that is buried becomes this card."
+  ],
+  "atk": 0,
+  "def": 3,
+  "tags": [
+   "vagabond"
+  ]
+ },
+ {
+  "id": "the-moon",
+  "name": "The Moon",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "It watches. It has not blinked.",
+  "cost": "free",
+  "effect": "Nocturnal creatures have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "the-sun",
+  "name": "The Sun",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "Bright, and no warmer for it.",
+  "cost": "free",
+  "effect": "Diurnal creatures have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "farmland",
+  "name": "Farmland",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "Something still grows here.",
+  "cost": "free",
+  "effect": "Creatures with [[sigil:herbivore]] have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "raging-storm",
+  "name": "Raging Storm",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "The sky has come down to fight.",
+  "cost": "free",
+  "effect": "Air, Storm and Void creatures have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "turbulent-waters",
+  "name": "Turbulent Waters",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "The ice broke, and the sea stood up.",
+  "cost": "free",
+  "effect": "Water creatures have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "whispering-forest",
+  "name": "Whispering Forest",
+  "kind": "stadium",
+  "power": 3,
+  "lore": "The trees say your name wrong on purpose.",
+  "cost": "free",
+  "effect": "Nature creatures have +1 ATK. This counts for both sides.",
+  "duration": "Until another Stadium replaces it",
+  "notes": [
+   "It is a card in your [[deck]] and takes no Pack slot.",
+   "The Miller's Day of Harvest makes it count for one side only."
+  ],
+  "gold": 30,
+  "slots": 0,
+  "tags": [
+   "stadium"
+  ]
+ },
+ {
+  "id": "the-long-night",
+  "name": "The Long Night",
+  "kind": "stadium",
+  "power": 6,
+  "lore": "Nobody remembers the last morning.",
+  "cost": "free",
+  "price": "2 Bones",
+  "effect": "Nocturnal creatures have +1 ATK and +1 DEF. **In return:** Diurnal creatures have −1 ATK, and you take 1 Weight when you play this.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise.",
+   "When a creature loses the bonus, its DEF cannot fall below 1."
+  ],
+  "gold": 45,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ },
+ {
+  "id": "the-red-harvest",
+  "name": "The Red Harvest",
+  "kind": "stadium",
+  "power": 5,
+  "lore": "The field was sown with the fallen.",
+  "cost": "free",
+  "price": "1 Sacrifice",
+  "effect": "The first time each turn that a creature Dies, its owner gains 1 more [[bone]]. **In return:** No creature can Restore DEF.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise.",
+   "A Conjured creature still gives no Bones."
+  ],
+  "gold": 45,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ },
+ {
+  "id": "the-drowned-chapel",
+  "name": "The Drowned Chapel",
+  "kind": "stadium",
+  "power": 6,
+  "lore": "The bell still rings under the ice.",
+  "cost": "free",
+  "price": "2 Bones",
+  "effect": "Water and Storm creatures take 1 less damage from each Strike, to a minimum of 1. **In return:** Fire and Earth creatures have −1 ATK.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise."
+  ],
+  "gold": 45,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ },
+ {
+  "id": "the-hollow-throne",
+  "name": "The Hollow Throne",
+  "kind": "stadium",
+  "power": 5,
+  "lore": "Someone must sit in it. Someone always does.",
+  "cost": "free",
+  "price": "1 Sacrifice",
+  "effect": "The creature in Space 1 on each side has +2 ATK. **In return:** Creatures in Space 4 cannot Strike.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise."
+  ],
+  "gold": 45,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ },
+ {
+  "id": "the-black-thaw",
+  "name": "The Black Thaw",
+  "kind": "stadium",
+  "power": 7,
+  "lore": "The ice gives back what it took.",
+  "cost": "free",
+  "price": "3 Bones",
+  "effect": "The first card you play each turn that costs Sacrifices costs 1 less, to a minimum of 1. **In return:** Each time you use this, you take 1 Weight.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise.",
+   "You may choose not to use the lower cost. Then you take no Weight."
+  ],
+  "gold": 75,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ },
+ {
+  "id": "the-silent-field",
+  "name": "The Silent Field",
+  "kind": "stadium",
+  "power": 6,
+  "lore": "Even the wind has stopped asking.",
+  "cost": "free",
+  "price": "3 Bones",
+  "effect": "Creatures with no Sigils have +1 ATK and +1 DEF. **In return:** Sigils of Power 6 or more do not work.",
+  "duration": "Until another Stadium replaces it",
+  "limit": "One [[glyph]] in your Deck",
+  "notes": [
+   "It counts for both sides, unless a Feature says otherwise.",
+   "When a creature loses the bonus, its DEF cannot fall below 1."
+  ],
+  "gold": 45,
+  "slots": 0,
+  "glyph": true,
+  "rare": true,
+  "tags": [
+   "stadium",
+   "glyph"
+  ]
+ }
+]

@@ -1,0 +1,4174 @@
+{
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Start here",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "The road north, how to win, and everything you need on the table.",
+   "sections": [
+    {
+     "id": "goal",
+     "title": "What you are trying to do",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ten frozen [[board|Boards]] lie between you and the end of the road. You cross them with a [[deck]] of creatures at your side and rivals close behind. **The first player or [[team]] to beat the boss at the [[gate]] of Board 10 wins, and the game ends at once.**"
+      },
+      {
+       "type": "p",
+       "text": "Each turn you travel, face whatever waits on your [[tile]], and take up to 3 [[board-action|Board Actions]]. When a fight breaks out, you lay creature cards in a row of 4 [[space|Spaces]] and let them [[strike]]."
+      },
+      {
+       "type": "p",
+       "text": "**Your [[scale]] is how much you can carry.** Damage adds [[weight]] to it. At your limit you [[faint]]. Past it you Die. Either way you get back up and carry on."
+      },
+      {
+       "type": "p",
+       "text": "To win a battle, pile [[weight]] on your opponent until their [[scale]] gives out."
+      },
+      {
+       "type": "p",
+       "text": "Frigid uses no dice. Your stats decide what you can do, and shuffled cards decide what you meet."
+      }
+     ]
+    },
+    {
+     "id": "what-you-need",
+     "title": "What you need",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "1 to 6 players, and a DM who plays the [[npc|NPCs]] and draws the cards.",
+        "One archetype sheet for each player.",
+        "A track of 100 numbered [[tile|Tiles]], and one marker for each player. If players are on different [[board|Boards]], use one track for each.",
+        "A row of 4 [[space|Spaces]] for each side, with 4 more behind the [[npc]]’s row for the [[queue]].",
+        "**[[creature]] cards and item cards,** sorted into piles by [[power]].",
+        "**Encounter cards:** Event, Challenge, Hazard, Person, Mystery, Camp, [[curio]], Boss and Land, and the 4 special places. This book lists them all.",
+        "Counters for [[weight]], [[bone|Bones]], [[hunger-point|Hunger Points]] and uses."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Where the cards are:** the [[creature|Creatures]], Items and [[sigil|Sigils]] pages of the website list every card and its numbers. [[stadium]] and [[terrain]] cards are on the Items page. Your archetype’s page shows your starter creatures and [[fodder]]."
+      },
+      {
+       "type": "p",
+       "text": "**What a word means:** every word with a capital letter that is not a name is in the Glossary."
+      },
+      {
+       "type": "p",
+       "text": "No printed cards? Write the numbers from a table on slips of paper and shuffle those."
+      }
+     ]
+    },
+    {
+     "id": "set-up-the-table",
+     "title": "Set up the game",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Choose your game from the table in the next section.",
+        "Each player makes a character and builds a starting [[deck]]. See Make a character.",
+        "The DM lays out [[board]] 1. The chapter Setting up a board gives every [[tile]].",
+        "The DM shuffles each pile of Encounter cards, and sorts creature and item cards by [[power]].",
+        "Put every marker on [[tile]] 1. Start with no [[weight]] and full [[hunger-point|Hunger Points]].",
+        "The player with the highest [[agility]] goes first, then the next highest. If two are equal, they draw an Event card each, and the higher number goes first. Keep this order for the whole game.",
+        "Set the clock to the first turn of [[day]]."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "session-zero",
+     "title": "Choose your game",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Ways to play",
+       "head": [
+        "Choice",
+        "Normal game",
+        "Other ways"
+       ],
+       "rows": [
+        [
+         "Players",
+         "2 to 4 race each other",
+         "With 5 or 6, race as two [[team|Teams]]. With 1, play an Expedition"
+        ],
+        [
+         "Length",
+         "10 [[board|Boards]] of 100 [[tile|Tiles]], over many evenings",
+         "For one evening, play 1 [[board]] of 60 [[tile|Tiles]]. For a short campaign, play 3 Boards"
+        ],
+        [
+         "Winning",
+         "First past the last [[gate]]",
+         "Expedition: everyone wins or loses together"
+        ],
+        [
+         "Player battles",
+         "Allowed",
+         "Only when both players agree"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "In a shorter game, you win by beating the boss of the last [[board]] you agreed on. Each Board keeps its real number for difficulty and Boss cards. If everyone wants to be on one [[team]], play an Expedition. A race needs at least two sides."
+      },
+      {
+       "type": "p",
+       "text": "**Stopping for the night?** Write down your [[tile]], [[weight]], [[hunger-point|Hunger Points]], [[gold]], uses left and the clock. Start from there next time."
+      },
+      {
+       "type": "p",
+       "text": "**How long is a [[board]]?** 100 [[tile|Tiles]] take each player about 30 to 45 [[board-turn|Board Turns]], and 60 Tiles take about 16 to 25. [[rest|Rests]] add a few more."
+      }
+     ]
+    },
+    {
+     "id": "first-session",
+     "title": "Your first game",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Pick an archetype with a complexity of 1 or 2.",
+        "Read only its sheet and the [[combat-turn]] section.",
+        "Play one practice battle on Easy, with no [[quirk|Quirks]] and no [[stadium|Stadiums]].",
+        "Play 1 [[board]] of 60 [[tile|Tiles]]. Look up rest and hunger when they first come up.",
+        "Add [[quirk|Quirks]] and optional rules from your second game."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "golden-rules",
+     "title": "Five rules that settle arguments",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "**The card beats the book.** If a card or [[feature]] disagrees with a general rule, follow the card, for that case only. Five limits always hold: [[chain|Chains]], the growth cap, prices, rewards and [[deep-freeze]].",
+        "**Can’t beats can.** If one effect allows something and another forbids it, it is forbidden.",
+        "**Same name, no stacking.** Two effects with the same name do not add together. Use the stronger one.",
+        "**[[round]] down.** If you divide, drop the fraction.",
+        "**Only what is written.** If no card or rule says you can do something, you cannot. If two readings are possible, the DM picks one, and it holds for the rest of the game."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combat",
+   "title": "Combat",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Lay out your cards, take your turn, and tip the Scale.",
+   "sections": [
+    {
+     "id": "combat-setup",
+     "title": "Setting up a battle",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Each side has a row of 4 [[space|Spaces]]. Shuffle your [[deck]] and fill your [[fodder]] Pool.",
+        "Count any [[weight]] you already carry from the board.",
+        "Draw an opening [[hand]] of 3 cards. If you dislike it, you may shuffle it back once and draw 2.",
+        "**Against an [[npc]]:** the DM puts its starting creatures in play, usually 1 or 2, and 1 more card in the [[queue]]. You go first.",
+        "**Against a player:** the one with the higher [[agility]] chooses who goes first. If you are equal, the player who did not start the battle chooses.",
+        "On their first turn, whoever goes first does not draw and can play only 1 [[fodder]].",
+        "**If one side is [[surprised]],** the other side goes first, draws and plays as normal. The Surprised side skips its first draw and has no [[reaction]] until [[round]] 2. A Surprised [[npc]] [[queue|Queues]] no card on its first turn."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "combat-turn-steps",
+     "title": "Your Combat Turn",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "**Start.** Remove your [[corpse|Corpses]] and gain 1 [[bone]] for each. [[submerged]] creatures come back. Resolve “start of your turn” effects. Draw 1 card.",
+        "**Main.** In any order: play cards, play up to 2 [[fodder]], use your [[hammer]] once, take your [[action]] and take your [[bonus-action]].",
+        "**Attack.** Your creatures [[strike]] one at a time, from [[space]] 1 to Space 4.",
+        "**End.** Resolve “end of your turn” effects from [[space]] 1 to Space 4."
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "A creature can [[strike]] on the turn you play it.",
+        "You may skip any part of your Main step. [[creature|Creatures]] always [[strike]] unless a rule says otherwise."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**An [[npc]]’s turn** is the same with two differences. In its Start step, [[queue|Queued]] cards move forward into empty [[space|Spaces]]. In its Main step, it plays nothing else, and the DM puts 1 new card in the Queue for free."
+      }
+     ]
+    },
+    {
+     "id": "what-you-can-do",
+     "title": "What you can do on your turn",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Your three resources",
+       "head": [
+        "Type",
+        "How many",
+        "Use it for"
+       ],
+       "rows": [
+        [
+         "[[action]]",
+         "1 each turn",
+         "[[strike]] with your weapon, take the [[use-action]], [[disengage]]"
+        ],
+        [
+         "[[bonus-action]]",
+         "1 each turn",
+         "Use an item, feed a creature"
+        ],
+        [
+         "[[reaction]]",
+         "1 each [[round]]",
+         "Spend an armor use, or a [[feature]] that says [[reaction]]"
+        ]
+       ]
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "action-strike",
+        "name": "Strike with your weapon",
+        "cost": "action",
+        "requires": "You have an equipped weapon that is not [[broken]].",
+        "target": "One enemy creature, [[terrain]] card or [[corpse]]",
+        "effect": "Deal the weapon’s [[atk]] to the target. Then the weapon loses 1 [[def]].",
+        "notes": [
+         "Weapon [[strike|Strikes]] do not cause [[overflow]] unless the weapon says so.",
+         "A firearm or bow spends 1 ammunition instead of [[def]].",
+         "You cannot target a [[submerged]] or [[queue|Queued]] card. A weapon cannot make a [[direct-strike]].",
+         "A weapon [[strike]] counts as a Strike, so [[sigil|Sigils]] that react to being Struck go off. If the effect would hurt “the attacker”, you take no [[weight]] and your weapon loses 1 more [[def]]."
+        ]
+       }
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "action-armor",
+        "name": "Use your armor",
+        "cost": "reaction",
+        "trigger": "A [[strike]] would add [[weight]] to you",
+        "effect": "Spend 1 armor use. Reduce that [[weight]] by the armor’s [[def]].",
+        "limit": "Once per [[round]]",
+        "notes": [
+         "It cannot reduce [[deep-freeze]] or [[weight]] you take to pay for something."
+        ]
+       }
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "action-disengage",
+        "name": "Disengage",
+        "cost": "action",
+        "requires": "The combat is not against a boss.",
+        "effect": "Leave the battle. Use your [[finesse]] against the opponent’s [[agility]].",
+        "roll": {
+         "stat": "finesse",
+         "against": "the opponent’s Agility",
+         "success": "[[combat]] ends and nobody wins. Leave one creature from your [[deck]] behind, chosen by you.",
+         "failure": "You cannot leave this battle."
+        },
+        "notes": [
+         "The creature goes to your opponent for good. [[fodder]] does not count.",
+         "Against an [[npc]], the [[tile]] is finished. You get no reward.",
+         "Archetypes with their own [[disengage]] use that version instead."
+        ]
+       }
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "action-hammer",
+        "name": "Hammer",
+        "cost": "free",
+        "target": "One of your own cards in play",
+        "effect": "The card [[die-creature]]. It leaves no [[corpse]] and gives no [[bone|Bones]].",
+        "limit": "Once per turn, in your Main step",
+        "notes": [
+         "“When this [[die-creature]]” [[sigil|Sigils]] still go off.",
+         "You can [[hammer]] a [[corpse]]. It still gives its 1 [[bone]]."
+        ]
+       }
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "action-yield",
+        "name": "Yield",
+        "cost": "free",
+        "effect": "You give up. Your opponent wins and takes the normal reward, but you do not lose your next [[board-turn]]. Against a boss, a Yield counts as Dying.",
+        "limit": "On your own turn"
+       }
+      }
+     ]
+    },
+    {
+     "id": "striking",
+     "title": "Strikes and Overflow",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When a creature [[strike|Strikes]], work through these steps."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Look at the [[opposing]] [[space]].",
+        "If a card is there, deal damage equal to [[atk]]. An Airborne creature flies over it and makes a [[direct-strike]] instead.",
+        "Double the damage if you are [[strong-against]] its [[class]].",
+        "If the card [[die-creature]], any extra damage is [[overflow]]. It hits the [[queue|Queued]] card behind it, if there is one.",
+        "Damage left after that adds [[weight]] to the owner.",
+        "If the [[space]] was empty, it is a [[direct-strike]]. Add [[weight]] equal to [[atk]]."
+       ]
+      },
+      {
+       "type": "tree",
+       "title": "Where does my damage go?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Is there a card in the [[space]] you [[strike]], and are you not Airborne?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "direct"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Is that card [[submerged]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "direct"
+          },
+          {
+           "label": "No",
+           "to": "c"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Is your damage more than its [[def]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "card"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Is a creature Striking, not a weapon or item?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "e"
+          },
+          {
+           "label": "No",
+           "to": "stop"
+          }
+         ]
+        },
+        {
+         "id": "e",
+         "question": "Is there a card in the [[queue]] behind it?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "queue"
+          },
+          {
+           "label": "No",
+           "to": "owner"
+          }
+         ]
+        },
+        {
+         "id": "direct",
+         "result": "[[direct-strike]]. Add [[weight]] equal to your [[atk]]. The [[queue]] does not stop it."
+        },
+        {
+         "id": "card",
+         "result": "The card loses that much [[def]]. At 0, a creature [[die-creature]] and leaves a [[corpse]]. [[terrain]] is destroyed."
+        },
+        {
+         "id": "stop",
+         "result": "The card [[die-creature]]. The extra damage is lost."
+        },
+        {
+         "id": "queue",
+         "result": "The [[queue|Queued]] card takes the extra. Anything still left adds [[weight]] to the owner."
+        },
+        {
+         "id": "owner",
+         "result": "The extra adds [[weight]] to the owner."
+        }
+       ]
+      },
+      {
+       "type": "example",
+       "title": "Overflow",
+       "text": "Your Bear has 4 [[atk]]. It [[strike|Strikes]] a creature with 1 [[def]]. The creature [[die-creature]] and 3 damage is left over. Nothing is in the [[queue]], so your opponent takes 3 [[weight]]."
+      },
+      {
+       "type": "p",
+       "text": "The double from [[strong-against]] counts when you work out [[overflow]]."
+      }
+     ]
+    },
+    {
+     "id": "corpses-and-bones",
+     "title": "Corpses and Bones",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nothing is wasted in Frigid, not even the dead."
+      },
+      {
+       "type": "list",
+       "items": [
+        "A creature that [[die-creature]] in a [[space]] leaves a [[corpse]]: 0 [[atk]] and 1 [[def]].",
+        "A [[corpse]] fills its [[space]], so you cannot play a card there, and it can soak a [[strike]].",
+        "When a [[corpse]] leaves play for any reason, its owner gains 1 [[bone]].",
+        "A [[sacrifice|Sacrificed]] creature leaves no [[corpse]]. You gain its [[bone]] at once.",
+        "[[conjured]] and Hammered cards leave no [[corpse]] and give no [[bone|Bones]].",
+        "Unspent [[bone|Bones]] are gone when combat ends."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "winning-and-losing",
+     "title": "Winning and losing",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "tree",
+       "title": "Do I Faint or Die?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Is your [[weight]] equal to your [[scale]] or higher?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "ok"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Is it exactly equal?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "faint"
+          },
+          {
+           "label": "No",
+           "to": "die"
+          }
+         ]
+        },
+        {
+         "id": "ok",
+         "result": "You are still fighting."
+        },
+        {
+         "id": "faint",
+         "result": "You [[faint]]. You lose and miss your next [[board-turn]]. You stay where you are, with no [[weight]]."
+        },
+        {
+         "id": "die",
+         "result": "You Die. You lose, miss your next [[board-turn]] and return to your [[save-point]], with no [[weight]]."
+        }
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**The winner’s reward:**"
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Take half the loser’s [[gold]].",
+        "The loser sets 1 card aside to protect it.",
+        "Draw 3 of their other cards at random.",
+        "Keep 1 and return the rest."
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "If your last hit went past your opponent’s [[scale]], gain 1 [[gold]] for each extra point. All your cards, [[feature|Features]] and last hit together can earn at most 5 extra Gold per battle.",
+        "A loser with 4 or fewer cards gives an item instead, chosen by them. With no items, they give 5 more [[gold]], or all they have.",
+        "**Between players:** you can battle the same player only once per [[board]]. From one battle you can take at most half their [[gold]], one card and one item, whatever your [[feature|Features]] say.",
+        "If both sides reach their limit at the same moment, the side with less [[weight]] past its [[scale]] wins. If equal, the side whose turn it is loses."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**If you lose to an [[npc]],** you lose half your [[gold]] and 1 card: protect one, and then 1 of the others is [[lost]] at random. With 4 or fewer cards, give up an item instead. Battle [[tile|Tiles]] are finished even if you lose. The [[gate]] is not."
+      },
+      {
+       "type": "p",
+       "text": "After combat, remove the [[weight]] you took in it. Your creatures come back, except any that are [[lost]] or [[injured]]."
+      }
+     ]
+    },
+    {
+     "id": "deep-freeze-rule",
+     "title": "Deep Freeze",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "At the end of [[round]] 10, both sides take 1 [[weight]]. At the end of Round 11 they take 2, then 3, and so on. Nothing reduces or prevents it, and no [[sigil]] keeps you alive through it."
+      }
+     ]
+    },
+    {
+     "id": "conditions",
+     "title": "Conditions in combat",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Cold, fire and venom all leave their mark. Keep these within reach during a battle."
+      },
+      {
+       "type": "table",
+       "caption": "What each condition does",
+       "head": [
+        "Condition",
+        "In one line"
+       ],
+       "rows": [
+        [
+         "[[bloodied]]",
+         "Half its [[def]] or less. Some [[sigil|Sigils]] look for this"
+        ],
+        [
+         "[[burning]]",
+         "Takes 1 damage at the end of every turn, and spreads to creatures that [[strike]] it"
+        ],
+        [
+         "[[poisoned]]",
+         "Loses 1 [[def]] at the end of each of its owner’s turns, for the number of turns shown"
+        ],
+        [
+         "[[stunned]]",
+         "Does not [[strike]] in its next Attack step"
+        ],
+        [
+         "[[submerged]]",
+         "Its [[space]] counts as empty, and it cannot be [[strike|Struck]]"
+        ],
+        [
+         "[[starving]]",
+         "Gets a counter each turn. At 7, counting its [[hostility]], it turns [[hostile-creature]]"
+        ],
+        [
+         "[[hostile-creature]]",
+         "Fights for your opponent until you feed it"
+        ],
+        [
+         "[[brink]]",
+         "You are 2 [[weight]] or less from your [[scale]]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ranged-and-cover",
+     "title": "Cover and hidden cards",
+     "badge": "tactical",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "A creature in cover shares a [[space]] with a [[terrain]] card. [[strike|Strikes]] hit the Terrain first. [[overflow]] from the Terrain then hits the creature.",
+        "A face-down card has no [[sigil|Sigils]] until it is revealed. It is revealed when it [[strike|Strikes]], is Struck or leaves play.",
+        "When you reveal a card, show that it was played legally."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cards",
+   "title": "Cards and decks",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Read your cards, build your Deck, and pay what each creature asks.",
+   "sections": [
+    {
+     "id": "read-a-card",
+     "title": "Reading a card",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "What is on a creature card",
+       "head": [
+        "Line",
+        "What it tells you"
+       ],
+       "rows": [
+        [
+         "Name",
+         "What the creature is"
+        ],
+        [
+         "[[class]]",
+         "Its element, used for [[strong-against]]"
+        ],
+        [
+         "[[tribe]]",
+         "Its kin, used by some [[sigil|Sigils]]"
+        ],
+        [
+         "[[period]]",
+         "When it is [[active]]"
+        ],
+        [
+         "Size",
+         "Its maximum [[hunger-point|Hunger Points]]"
+        ],
+        [
+         "Cost",
+         "What you pay to play it"
+        ],
+        [
+         "[[atk]]",
+         "Damage it deals with each [[strike]]"
+        ],
+        [
+         "[[def]]",
+         "Damage it can take before it [[die-creature]]"
+        ],
+        [
+         "[[hostility]]",
+         "How likely it is to turn on you when [[starving]]"
+        ],
+        [
+         "[[sigil|Sigils]]",
+         "Its special powers"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "There are three types of card: [[creature]], [[terrain]] and [[stadium]]. Anything that affects “a card” affects all three. Anything that affects “a creature” does not affect Terrain, Stadiums or [[corpse|Corpses]]."
+      }
+     ]
+    },
+    {
+     "id": "deck-building",
+     "title": "Your Deck",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "A [[deck]] has 4 to 12 cards, with at most 3 copies of the same card.",
+        "[[fodder]] is separate. Your Fodder Pool holds 6 and refills after each combat. Fodder is free. Play it straight from the Pool into an empty [[space]].",
+        "Your [[hand]] holds 7 cards at most. A card you draw past 7 goes to the bottom of your [[deck]].",
+        "If your [[deck]] is empty, you draw nothing and play on.",
+        "You can change your [[deck]] outside combat by letting cards go. A released creature is [[lost]].",
+        "If a new card would take you past 12, choose one to release."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "costs",
+     "title": "Paying for a card",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Every creature wants something before it will fight for you. The cost is printed on its card."
+      },
+      {
+       "type": "table",
+       "caption": "The seven costs",
+       "head": [
+        "Cost",
+        "How you pay"
+       ],
+       "rows": [
+        [
+         "Free",
+         "Nothing"
+        ],
+        [
+         "[[sacrifice]]",
+         "[[sacrifice]] that many of your creatures in play"
+        ],
+        [
+         "[[bone|Bones]]",
+         "Spend that many [[bone|Bones]]"
+        ],
+        [
+         "[[gold]]",
+         "Spend that much [[gold]]. It is gone for good"
+        ],
+        [
+         "Nature",
+         "Have that many of your other cards in play. You keep them"
+        ],
+        [
+         "[[stadium]]",
+         "Have the named [[stadium]] in play. It stays"
+        ],
+        [
+         "[[pumpkin|Pumpkins]]",
+         "Spend that many [[pumpkin|Pumpkins]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Each [[sacrifice]] counts as 1, whatever that creature cost, unless a [[sigil]] says otherwise.",
+        "Extra value from a [[sacrifice]] is wasted. It does not carry over.",
+        "An effect that lowers a cost cannot take it below 1, unless the card was already free.",
+        "[[corpse|Corpses]] count as neither creatures nor [[sacrifice|Sacrifices]]."
+       ]
+      },
+      {
+       "type": "tree",
+       "title": "Can I play this card now?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Is it your Main step?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Did this card leave play, or get made in your [[hand]], this turn?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "no"
+          },
+          {
+           "label": "No",
+           "to": "c"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Can you pay its cost?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Is it a [[stadium]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "stad"
+          },
+          {
+           "label": "No",
+           "to": "e"
+          }
+         ]
+        },
+        {
+         "id": "e",
+         "question": "Will you have an empty [[space]] after you pay?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "yes"
+          },
+          {
+           "label": "No",
+           "to": "full"
+          }
+         ]
+        },
+        {
+         "id": "yes",
+         "result": "Pay the cost, put it in an empty [[space]], then resolve its “when played” [[sigil|Sigils]]."
+        },
+        {
+         "id": "stad",
+         "result": "Pay the cost. It replaces the [[stadium]] in play. One per turn."
+        },
+        {
+         "id": "full",
+         "result": "Use your [[hammer]] to clear one of your own cards, or wait."
+        },
+        {
+         "id": "no",
+         "result": "Not now. Keep it in your [[hand]]."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "class-chart",
+     "title": "Classes",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When a creature [[strike|Strikes]] a [[class]] it is [[strong-against]], it deals **double damage**."
+      },
+      {
+       "type": "table",
+       "caption": "Strong Against",
+       "head": [
+        "Class",
+        "Deals double to",
+        "Takes double from"
+       ],
+       "rows": [
+        [
+         "Fire",
+         "Nature, Air",
+         "Water, Void"
+        ],
+        [
+         "Water",
+         "Fire, Void",
+         "Earth, Storm"
+        ],
+        [
+         "Earth",
+         "Water, Void",
+         "Air, Storm"
+        ],
+        [
+         "Air",
+         "Earth, Storm",
+         "Nature, Fire"
+        ],
+        [
+         "Nature",
+         "Air, Storm",
+         "Fire, Void"
+        ],
+        [
+         "Void",
+         "Fire, Nature",
+         "Water, Earth"
+        ],
+        [
+         "Storm",
+         "Water, Earth",
+         "Air, Nature"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Double once at most, even when both creatures have two [[class|Classes]].",
+        "It counts only when a creature [[strike|Strikes]] a creature. [[weight]], weapons and items are never doubled."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sigil-rules",
+     "title": "Sigils",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "A [[sigil]] works only while its card is face up in a [[space]], unless it says otherwise.",
+        "A card cannot have the same [[sigil]] twice. If the Sigil has a number, use the higher number.",
+        "If a [[sigil]] lets you choose, choose when it goes off, not before.",
+        "If a [[sigil]] has no legal target, nothing happens.",
+        "A temporary change ends when combat ends, unless it says “permanent”."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Growth cap.** Permanent bonuses can never take a card more than 3 [[atk]] or 3 [[def]] above its original printed numbers, or give it more than 2 extra [[sigil|Sigils]]. If you merge cards, count from the higher printed number of each."
+      },
+      {
+       "type": "p",
+       "text": "**[[played]]** means you paid for a card and put it into play from your [[hand]]. Created, copied, moved and transformed cards are not played."
+      },
+      {
+       "type": "p",
+       "text": "**Owner.** [[bone|Bones]] and the [[discard]] go to a card’s owner. You cannot [[sacrifice]] or [[hammer]] a card you do not own."
+      }
+     ]
+    },
+    {
+     "id": "gaining-creatures",
+     "title": "Gaining new creatures",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In a creature encounter, the DM draws three creature cards and shows them to you. Choose one card, then choose how to get it:"
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Befriend it.** Make an [[instinct]] [[skill-check]], with [[skill-world]] or [[skill-hunting]] if you are [[proficiency|Proficient]]. The [[dc]] is 10 + its [[power]]. If you succeed, it joins you. If you fail, it leaves.",
+        "**Feed it first.** Use up 1 food it can eat. You have [[advantage]] on that [[skill-check]].",
+        "**Fight for it.** Play a Standard battle. The creature starts in play on the other side. If you win, it joins you, and that is your whole reward."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You may also walk away with nothing."
+      },
+      {
+       "type": "table",
+       "caption": "Which cards the DM draws from",
+       "head": [
+        "Board",
+        "Power"
+       ],
+       "rows": [
+        [
+         "1 to 3",
+         "2 to 4"
+        ],
+        [
+         "4 to 6",
+         "3 to 5"
+        ],
+        [
+         "7 to 10",
+         "4 to 8"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "title": "Your character",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Stats, training, Ranks, Quirks and what you can carry.",
+   "sections": [
+    {
+     "id": "make-a-character",
+     "title": "Make a character",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Choose an archetype. It sets your stats, [[proficiency|Proficiencies]] and [[trait|Traits]].",
+        "Make each choice printed on the sheet, such as your starting weapon.",
+        "Build your starting [[deck]]: your 3 starter creatures, and a second copy of one of them.",
+        "Choose one starter creature as your favorite. It gains the favorite [[sigil]] on your sheet. A second copy does not.",
+        "Decide on [[quirk|Quirks]]. You may take one Positive Quirk, and if you do, you **must** take one Negative Quirk. Some archetypes change this on their sheet."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "read-your-sheet",
+     "title": "Reading your sheet",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "The parts of a character sheet",
+       "head": [
+        "Part",
+        "What it holds"
+       ],
+       "rows": [
+        [
+         "Stats",
+         "Your six stats, [[scale]], [[speed]] and [[pack]]"
+        ],
+        [
+         "[[trait|Traits]] and abilities",
+         "Your main powers, with the uses you have left"
+        ],
+        [
+         "[[quirk|Quirks]]",
+         "Your strengths and weaknesses, if you took any"
+        ],
+        [
+         "Weapon",
+         "The one weapon you have equipped, with its [[atk]] and [[def]]"
+        ],
+        [
+         "Armor",
+         "The one set of armor you have equipped, with its [[def]] and uses"
+        ],
+        [
+         "Items",
+         "Everything in your [[pack]]: tools, gear, food and consumables"
+        ],
+        [
+         "[[creature]] cards",
+         "Your [[deck]], with each card’s [[hunger-point|Hunger Points]]"
+        ],
+        [
+         "[[fodder]]",
+         "Your [[fodder]] Pool"
+        ],
+        [
+         "[[terrain]] and [[stadium]] cards",
+         "The ones in your [[deck]]"
+        ],
+        [
+         "Status",
+         "Your [[weight]], [[hunger-point|Hunger Points]], [[gold]], [[tile]] and [[save-point]]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stats",
+     "title": "The six stats",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Every stat is a number from 4 to 18. You compare it with a [[dc]]. Higher is better."
+      },
+      {
+       "type": "table",
+       "caption": "What each stat does",
+       "head": [
+        "Stat",
+        "When you need it"
+       ],
+       "rows": [
+        [
+         "[[strength]]",
+         "Swimming, climbing, and forcing your way past a [[skill-challenge]]"
+        ],
+        [
+         "[[agility]]",
+         "Who goes first, [[sneak]], and staying ahead of someone who [[disengage|Disengages]]"
+        ],
+        [
+         "[[finesse]]",
+         "[[disengage]], locks and traps"
+        ],
+        [
+         "[[instinct]]",
+         "Befriending creatures, [[forage]], camping, and noticing someone who [[sneak|Sneaks]]"
+        ],
+        [
+         "[[presence]]",
+         "[[influence]], and performing"
+        ],
+        [
+         "[[knowledge]]",
+         "Challenges about magic, medicine and machines"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "No stat can go below 4 or above 18."
+      }
+     ]
+    },
+    {
+     "id": "proficiencies",
+     "title": "Proficiencies",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If you are [[proficiency|Proficient]], add 2 to your stat for a [[skill-check]] that names your skill or tool. A weapon or armor Proficiency lets you equip that type."
+      },
+      {
+       "type": "table",
+       "caption": "Skills",
+       "head": [
+        "Skill",
+        "Covers",
+        "Usual stat"
+       ],
+       "rows": [
+        [
+         "[[skill-world]]",
+         "Nature, maps, farming",
+         "[[instinct]]"
+        ],
+        [
+         "[[skill-vehicle]]",
+         "Boats and carts",
+         "[[agility]]"
+        ],
+        [
+         "[[skill-hunting]]",
+         "Tracking, fishing, cooking",
+         "[[instinct]]"
+        ],
+        [
+         "[[skill-theatre]]",
+         "Music, art, disguise, persuasion",
+         "[[presence]]"
+        ],
+        [
+         "[[skill-alchemy]]",
+         "Herbs, potions, medicine",
+         "[[knowledge]]"
+        ],
+        [
+         "[[skill-tinkering]]",
+         "Handcraft, lockpicking",
+         "[[finesse]]"
+        ],
+        [
+         "[[skill-arcane]]",
+         "Magic, spells, curses",
+         "[[knowledge]]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ranks",
+     "title": "Ranks",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "[[feature|Features]] and gear marked with a [[rank]] start at 1 and stop at 3."
+      },
+      {
+       "type": "p",
+       "text": "When you pass the [[gate]] of a [[board]], **raise one [[rank]] by 1**. You finish with up to 9 raises."
+      },
+      {
+       "type": "p",
+       "text": "**Or raise a stat.** Instead of raising a [[rank]], you may add 2 to one stat, up to 16. You can do this once for each stat. Raising [[agility]] also raises your [[speed]] by 1."
+      },
+      {
+       "type": "p",
+       "text": "Each new [[rank]] gives what the entry says. If it says nothing, add 1 use. If it has no uses, add 1 weapon [[def]]."
+      }
+     ]
+    },
+    {
+     "id": "carrying",
+     "title": "Carrying and equipping",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Your [[pack]] is your number of item slots. Most items take 1."
+      },
+      {
+       "type": "list",
+       "items": [
+        "You can equip one weapon and one set of armor. Equipped gear takes no slots.",
+        "A tool you are [[proficiency|Proficient]] with takes no slot.",
+        "Ammunition takes 1 slot for every 10 pieces.",
+        "[[gold]], [[bone|Bones]] and cards take no slots.",
+        "You can swap equipped gear as a [[board-action]], but not in combat."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gaining-quirks",
+     "title": "Gaining and losing Quirks",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You choose [[quirk|Quirks]] when you make your character. After that they change only at a Sanitarium, or when a card says so."
+      },
+      {
+       "type": "list",
+       "items": [
+        "A Sanitarium removes one Negative [[quirk]] for 50 [[gold]], or swaps it for another from your list for 25 Gold.",
+        "You lose the Positive [[quirk]] that came with a Negative Quirk you remove, unless you pay another 25 [[gold]].",
+        "You can have at most 2 Positive and 3 Negative [[quirk|Quirks]]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rolling",
+   "title": "Skill Checks",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Your stat, a number to reach, and a clear answer.",
+   "sections": [
+    {
+     "id": "d20-tests",
+     "title": "How a Skill Check works",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Read the stat and the [[dc]] from the card or rule.",
+        "Start with your stat. Add 2 if you are [[proficiency|Proficient]]. Add 2 for [[advantage]], or take away 2 for [[disadvantage]].",
+        "If your total is equal to the [[dc]] or higher, you succeed. If it is lower, you fail."
+       ]
+      },
+      {
+       "type": "tree",
+       "title": "Do I succeed?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Is your stat equal to the [[dc]] or higher?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "c"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Do you have [[disadvantage]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "yes"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Are you [[proficiency|Proficient]], or do you have [[advantage]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Count it all: your stat, +2 if [[proficiency|Proficient]], +2 for [[advantage]], −2 for [[disadvantage]]. Is the total equal to the [[dc]] or higher?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "yes"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "yes",
+         "result": "You succeed."
+        },
+        {
+         "id": "no",
+         "result": "You fail. Follow what the card says for a failure."
+        }
+       ]
+      },
+      {
+       "type": "example",
+       "title": "A locked door",
+       "text": "A card says [[finesse]], [[dc]] 12. Rosa has Finesse 13, so she succeeds. Sam has Finesse 10. Sam is [[proficiency|Proficient]] in [[skill-tinkering]], and the card names that skill. 10 + 2 = 12, so Sam succeeds too."
+      },
+      {
+       "type": "p",
+       "text": "**Against an opponent,** the [[dc]] is their stat. Meet it or beat it."
+      }
+     ]
+    },
+    {
+     "id": "advantage-rules",
+     "title": "Advantage and Disadvantage",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "[[advantage]] adds 2 to your stat for one [[skill-check]]. [[disadvantage]] takes away 2."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Two [[advantage|Advantages]] still add 2. Two Disadvantages still take away 2.",
+        "If you have both, they cancel.",
+        "**Help:** a teammate on your [[tile]] can spend 1 [[board-action]] to give you [[advantage]]."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "trying-again",
+     "title": "After a Skill Check",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You get one attempt at each card. In a [[team]], decide together who makes it."
+      }
+     ]
+    },
+    {
+     "id": "dc-ladder",
+     "title": "What the numbers mean",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "The DC ladder",
+       "head": [
+        "DC",
+        "Difficulty",
+        "Who succeeds"
+       ],
+       "rows": [
+        [
+         "8",
+         "Easy",
+         "Nearly everyone"
+        ],
+        [
+         "10",
+         "Standard",
+         "Anyone average"
+        ],
+        [
+         "12",
+         "Hard",
+         "Someone good at it, or average and trained"
+        ],
+        [
+         "14",
+         "Very hard",
+         "Someone very good, or good and trained"
+        ],
+        [
+         "16",
+         "Expert",
+         "The best, or very good and trained"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "NPC stats",
+       "head": [
+        "NPC",
+        "All six stats"
+       ],
+       "rows": [
+        [
+         "Easy",
+         "8"
+        ],
+        [
+         "Standard",
+         "10"
+        ],
+        [
+         "Hard",
+         "12"
+        ],
+        [
+         "Deadly or boss",
+         "14"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "An [[npc]] has one number for every stat. Use it when you [[sneak]] past it, [[disengage]] from it or use a [[feature]] against it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "board-travel",
+   "title": "Crossing the board",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "How to travel, what the land does to you, and how to slip past trouble.",
+   "sections": [
+    {
+     "id": "board-order",
+     "title": "Turn order on the board",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The quickest player leads. Take turns from the highest [[agility]] to the lowest, and keep that order for the whole game, even if someone’s Agility changes."
+      },
+      {
+       "type": "p",
+       "text": "You start each [[board]] on [[tile]] 1. When you pass a [[gate]], you start the next Board on your next [[board-turn]]."
+      },
+      {
+       "type": "p",
+       "text": "When every player has had a turn, move the clock forward by 1 [[board-turn]]."
+      },
+      {
+       "type": "p",
+       "text": "If two players are more than 10 [[tile|Tiles]] apart, they can take their turns at the same time."
+      }
+     ]
+    },
+    {
+     "id": "board-turn-steps",
+     "title": "Your Board Turn",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "**Move** up to your [[speed]], or stay where you are. Stop on the first marked [[tile]] you have not finished.",
+        "**Lose 1 [[hunger-point]].** So does each creature in your [[deck]].",
+        "**Meet your [[tile]].** Resolve the mark on it. If it has no mark, draw an Event card, but only if you have never been this far on this [[board]]. This costs no [[board-action]].",
+        "**Act.** Take up to 3 [[board-action|Board Actions]]."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You may also spend a [[board-action]] earlier in your turn, when a rule or card calls for it. [[sneak]], Help and [[influence]] work this way."
+      },
+      {
+       "type": "list",
+       "items": [
+        "You meet each marked [[tile]] once. After that, treat it as an empty Tile and do not draw an Event card there.",
+        "[[settlement|Settlements]], special places and side paths do not stop you. You choose to stop there. You do not draw an Event card on them.",
+        "If a card moves you, stop on the first marked [[tile]], as in a normal move. Draw no Event card for that movement.",
+        "At the [[gate]], stay on the [[tile]] to [[rest]] or to fight the boss again on a later turn.",
+        "Other players still meet the [[tile]] when they arrive. It is not used up by you.",
+        "You move toward the [[gate]], and never past it until you beat the boss. Going back costs 1 [[board-action]] for each [[tile]].",
+        "1 mile is 1 [[tile]]."
+       ]
+      },
+      {
+       "type": "example",
+       "title": "One whole turn",
+       "text": "Rosa is on [[tile]] 10 with [[speed]] 5. She wants to reach Tile 15, but Tile 12 is marked Battle, so she stops there. Her Hunger drops by 1. She wins the battle. Then she acts: she feeds her creatures and [[forage|Forages]]. Her third [[board-action]] is not needed, so her turn ends. Next turn she leaves from Tile 12."
+      }
+     ]
+    },
+    {
+     "id": "board-actions",
+     "title": "Board Actions",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You have up to 3 [[board-action|Board Actions]] each turn. Mix them however you like."
+      },
+      {
+       "type": "table",
+       "caption": "What you can do",
+       "head": [
+        "Board Action",
+        "What happens"
+       ],
+       "rows": [
+        [
+         "Battle a player",
+         "Start a battle with a player on your [[tile]]"
+        ],
+        [
+         "Use a place",
+         "Buy, sell, repair or use the services at one shop, Tavern or other place"
+        ],
+        [
+         "[[rest]]",
+         "Costs all 3. See Resting"
+        ],
+        [
+         "[[influence]]",
+         "Get a deal from an [[npc]]. See the menu in [[team|Teams]] and people"
+        ],
+        [
+         "Use a [[feature]] or items",
+         "Use one [[trait]] that works on the board, or any number of items"
+        ],
+        [
+         "Feed",
+         "Give food to yourself and any number of your creatures"
+        ],
+        [
+         "[[forage]]",
+         "Look for food. See Finding food"
+        ],
+        [
+         "Swap gear",
+         "Change your equipped weapon or armor"
+        ],
+        [
+         "Help",
+         "Give a teammate on your [[tile]] [[advantage]] on one [[skill-check]]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Something that costs a **full [[board-turn]]**, such as a [[rest]], uses all three. You may still move first and meet your [[tile]]."
+      },
+      {
+       "type": "p",
+       "text": "**[[feature|Features]] that affect other players** can cost them at most 3 [[gold]] or 2 [[weight]] on a [[tile]]. They can never stop a player from moving on, or make them Die outside combat."
+      }
+     ]
+    },
+    {
+     "id": "time-of-day",
+     "title": "Time of day",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The clock runs in [[period|Periods]] of 4 [[board-turn|Board Turns]]: [[day]], [[twilight]], [[night]], then Day again."
+      },
+      {
+       "type": "table",
+       "caption": "Who is Active",
+       "head": [
+        "Period",
+        "Board Turns",
+        "Active creatures"
+       ],
+       "rows": [
+        [
+         "[[day]]",
+         "1 to 4",
+         "Diurnal"
+        ],
+        [
+         "[[twilight]]",
+         "5 to 8",
+         "Crepuscular"
+        ],
+        [
+         "[[night]]",
+         "9 to 12",
+         "Nocturnal"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "An [[active]] creature has **+1 [[def]]** in combat. Omnichronal creatures count as Active for other effects but do not get this bonus."
+      }
+     ]
+    },
+    {
+     "id": "terrain-travel",
+     "title": "Kinds of land",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The road is easy. Everything else slows you down."
+      },
+      {
+       "type": "table",
+       "caption": "Movement and risk",
+       "head": [
+        "Land",
+        "Movement to enter a Tile",
+        "What it does"
+       ],
+       "rows": [
+        [
+         "Road",
+         "1",
+         "Nothing else"
+        ],
+        [
+         "Forest",
+         "2",
+         "[[advantage]] on [[sneak]]. Your camp has Shelter"
+        ],
+        [
+         "Hills",
+         "2",
+         "Your camp has Shelter"
+        ],
+        [
+         "Marsh or snow",
+         "2",
+         "Nothing else"
+        ],
+        [
+         "Water",
+         "1",
+         "[[strength]], [[dc]] 12, once for each stretch of Water. If you fail, take 1 [[weight]]. You cross either way"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "A boat or Boating Supplies lets you cross Water without the [[skill-check]]."
+      },
+      {
+       "type": "p",
+       "text": "You can always move 1 [[tile]], whatever it costs."
+      }
+     ]
+    },
+    {
+     "id": "sneaking",
+     "title": "Sneaking past a battle",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Not every fight is worth having. If you are quick and quiet, you can slip by."
+      },
+      {
+       "type": "feature",
+       "feature": {
+        "id": "sneak-past",
+        "name": "Sneak",
+        "requires": "You stop on a Battle [[tile]] or draw a battle, and you have a [[board-action]] for this turn.",
+        "target": "The [[npc]] in that battle",
+        "effect": "Spend 1 of this turn’s [[board-action|Board Actions]] before the battle starts. Use your [[agility]] against the [[npc]]’s [[instinct]].",
+        "roll": {
+         "stat": "agility",
+         "against": "the NPC’s Instinct",
+         "success": "You are [[hidden]]. Choose one: finish the [[tile]] with no battle and no reward, or start the battle with the [[npc]] [[surprised]].",
+         "failure": "The battle starts as normal."
+        },
+        "notes": [
+         "**Each success makes the next one harder.** Raise the [[dc]] of your [[sneak]] by 2 for each time you have succeeded on this [[board]].",
+         "In a [[team]], use the lowest [[agility]] in the group.",
+         "You have [[advantage]] in Forest and at [[night]]. In armor whose entry says it is noisy, you have [[disadvantage]].",
+         "You can [[surprised|Surprise]] an [[npc]] this way only once per [[board]].",
+         "You cannot [[sneak]] past a boss, a player or a [[trap]]."
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "skill-challenges",
+     "title": "Skill Challenges",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Some trouble cannot be beaten with claws and teeth."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "The DM draws 2 Challenge cards and shows them to you. Choose one.",
+        "Make the [[skill-check]] on the card.",
+        "If you succeed, take the reward. If you fail, pay the cost. Either way, you get past."
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "Rewards and costs",
+       "head": [
+        "DC on the card",
+        "If you succeed",
+        "If you fail"
+       ],
+       "rows": [
+        [
+         "10",
+         "Gain 4 [[gold]]",
+         "Take 1 [[weight]]"
+        ],
+        [
+         "12",
+         "Gain 8 [[gold]]",
+         "Take 1 [[weight]]"
+        ],
+        [
+         "14",
+         "Draw 2 items of [[power]] 1 or 2 and keep 1",
+         "Take 2 [[weight]]"
+        ],
+        [
+         "16",
+         "Draw 2 items of [[power]] 3 or 4 and keep 1",
+         "Take 2 [[weight]]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Or force your way.** Use [[strength]] instead, with the [[dc]] raised by 2. If you succeed, you pay no cost but get no reward."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rest-and-food",
+   "title": "Rest and food",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Make camp, mend your wounds, and keep your creatures fed.",
+   "sections": [
+    {
+     "id": "resting",
+     "title": "Resting",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Travel wears you down. Stop, patch yourself up, and get your uses back."
+      },
+      {
+       "type": "table",
+       "caption": "Short and Long Rests",
+       "head": [
+        "Rest",
+        "Where",
+        "What you need",
+        "You get"
+       ],
+       "rows": [
+        [
+         "[[short-rest]]",
+         "Anywhere",
+         "Nothing",
+         "Remove all [[weight]]. [[heal]] [[short-rest]] uses"
+        ],
+        [
+         "[[long-rest]]: Safe",
+         "Tavern, Guild or a [[friendly]] [[npc]]",
+         "Nothing",
+         "All of that, plus [[long-rest]] uses and your Injuries. It becomes your [[save-point]]"
+        ],
+        [
+         "[[long-rest]]: Unsafe",
+         "Anywhere else",
+         "A bedroll and a good camp",
+         "The same as a [[safe-rest]], but no [[save-point]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Every [[rest]] costs a full [[board-turn]], taken after you move and meet your [[tile]].",
+        "After a successful [[long-rest]], wait 10 [[board-turn|Board Turns]] before the next one.",
+        "Until you take a [[safe-rest]] on a [[board]], your [[save-point]] is its [[tile]] 1."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**How good is your camp?** Start with your [[instinct]]. Add 2 for each of these that you have:"
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Fire,** from an item such as Lamp Oil.",
+        "**Shelter,** from an item, or because you are in Forest or Hills.",
+        "**Watch,** from an item, or a teammate on your [[tile]] who does not [[rest]] this turn."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**14 or more:** the [[unsafe-rest]] works. **Less than 14:** the DM draws a Camp card. If it is Quiet, the [[rest]] works. If it is trouble, you get a [[short-rest]] instead."
+      },
+      {
+       "type": "tree",
+       "title": "Which Rest can I take?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Have 10 [[board-turn|Board Turns]] passed since your last [[long-rest]], or have you not had one yet?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "short"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Are you at a Tavern, a Guild or with a [[friendly]] [[npc]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "safe"
+          },
+          {
+           "label": "No",
+           "to": "c"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Do you have a bedroll?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "short"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Is your camp 14 or more?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "unsafe"
+          },
+          {
+           "label": "No",
+           "to": "card"
+          }
+         ]
+        },
+        {
+         "id": "safe",
+         "result": "[[safe-rest]]. It always works and sets your [[save-point]]."
+        },
+        {
+         "id": "unsafe",
+         "result": "[[unsafe-rest]]. It works."
+        },
+        {
+         "id": "card",
+         "result": "You may try an [[unsafe-rest]]. The DM draws a Camp card."
+        },
+        {
+         "id": "short",
+         "result": "[[short-rest]]. It always works."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hunger",
+     "title": "Hunger",
+     "badge": "survival",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You and your creatures have [[hunger-point|Hunger Points]]. **Higher is better.** You start full and lose 1 each [[board-turn]]."
+      },
+      {
+       "type": "table",
+       "caption": "Maximum Hunger Points",
+       "head": [
+        "Size",
+        "Maximum"
+       ],
+       "rows": [
+        [
+         "Tiny or Small",
+         "15"
+        ],
+        [
+         "Medium",
+         "10"
+        ],
+        [
+         "Large",
+         "8"
+        ],
+        [
+         "Huge",
+         "6"
+        ],
+        [
+         "Gargantuan",
+         "5"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "Food",
+       "head": [
+        "Food",
+        "Restores",
+        "Price"
+       ],
+       "rows": [
+        [
+         "Grain",
+         "3",
+         "1 [[gold]]"
+        ],
+        [
+         "Fruit",
+         "4",
+         "2 [[gold]]"
+        ],
+        [
+         "Vegetable",
+         "5",
+         "2 [[gold]]"
+        ],
+        [
+         "Seafood",
+         "8",
+         "4 [[gold]]"
+        ],
+        [
+         "Meat",
+         "10",
+         "5 [[gold]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "You count as Small unless a rule says otherwise.",
+        "You may split one piece of food between creatures.",
+        "Carnivores eat only Meat and Seafood. Herbivores eat only Grain, Fruit and Vegetables.",
+        "Points above the maximum are wasted.",
+        "A new creature joins your [[deck]] with full [[hunger-point|Hunger Points]]."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "finding-food",
+     "title": "Finding food",
+     "badge": "survival",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Buy food in a [[settlement]], win it from cards, or [[forage]]. You can Forage once per [[board-turn]], and not on two Board Turns in a row."
+      },
+      {
+       "type": "p",
+       "text": "**[[forage]]:** use your [[instinct]]. Add 2 if you are [[proficiency|Proficient]] in [[skill-hunting]] or [[skill-world]]."
+      },
+      {
+       "type": "table",
+       "caption": "What you find",
+       "head": [
+        "Your total",
+        "Food"
+       ],
+       "rows": [
+        [
+         "9 or less",
+         "Nothing"
+        ],
+        [
+         "10 to 13",
+         "1 Fruit or 1 Vegetable"
+        ],
+        [
+         "14 to 17",
+         "1 Meat, or 1 Seafood if your row has Water"
+        ],
+        [
+         "18 or more",
+         "2 Meat, or 2 Seafood if your row has Water"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "starving-rules",
+     "title": "Starving",
+     "badge": "survival",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "At 0 [[hunger-point|Hunger Points]], you or the creature is [[starving]]."
+      },
+      {
+       "type": "p",
+       "text": "**If you are [[starving]],** you have [[disadvantage]] on every [[skill-check]] and start each combat with 1 [[weight]]."
+      },
+      {
+       "type": "p",
+       "text": "**If a creature is [[starving]],** its patience runs out. At the end of each of your [[combat-turn|Combat Turns]], put 1 counter on it. Add the counters to its [[hostility]]. **At 7 or more, it turns [[hostile-creature]].**"
+      },
+      {
+       "type": "table",
+       "caption": "How long a Starving creature obeys",
+       "head": [
+        "Hostility",
+        "It turns Hostile at the end of"
+       ],
+       "rows": [
+        [
+         "0",
+         "Never"
+        ],
+        [
+         "1",
+         "Your 6th turn with it in play"
+        ],
+        [
+         "2",
+         "Your 5th turn"
+        ],
+        [
+         "3",
+         "Your 4th turn"
+        ],
+        [
+         "4",
+         "Your 3rd turn"
+        ],
+        [
+         "5",
+         "Your 2nd turn"
+        ],
+        [
+         "6 or more",
+         "The turn you play it"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "A [[hostile-creature]] creature moves to an empty [[space]] on your opponent’s side and fights for them. They choose the Space. If there is none, it goes to the bottom of your [[deck]].",
+        "Feed a [[starving]] or [[hostile-creature]] creature as a [[bonus-action]]. Remove its counters. A Hostile creature also returns to your [[hand]].",
+        "When combat ends, all your creatures come back and lose their counters. A creature you did not feed is still [[starving]]."
+       ]
+      },
+      {
+       "type": "example",
+       "title": "A hungry wolf",
+       "text": "Your Wolf has [[hostility]] 5 and 0 [[hunger-point|Hunger Points]]. At the end of the turn you play it, it gets 1 counter: 5 + 1 = 6. It obeys. At the end of your next turn it reaches 7 and turns on you, unless you feed it first."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "title": "Timing and edge cases",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "What happens first when everything happens at once.",
+   "sections": [
+    {
+     "id": "order",
+     "title": "Who goes first",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When several effects happen at once, resolve them in this order:"
+      },
+      {
+       "type": "steps",
+       "items": [
+        "The side whose turn it is, [[space|Spaces]] 1 to 4.",
+        "The other side, [[space|Spaces]] 1 to 4.",
+        "Effects from players, weapons and [[stadium|Stadiums]]."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Finish one effect before you start the next. Cards that reach 0 [[def]] Die when the current [[strike]] or effect finishes."
+      },
+      {
+       "type": "p",
+       "text": "If a single [[strike]] hits several [[space|Spaces]], it hits them one at a time, left to right."
+      }
+     ]
+    },
+    {
+     "id": "chains",
+     "title": "Chains and loops",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "One [[strike]], or one other event, and everything it sets off is a [[chain]]. **Each card’s [[sigil]], and each [[feature]], can go off only once in a Chain.** Your next creature’s Strike starts a new Chain."
+      },
+      {
+       "type": "example",
+       "title": "Two creatures that Strike back",
+       "text": "Your Wolf [[strike|Strikes]] a Crab. The Crab Strikes back. Your Wolf Strikes back. The Crab has already used its [[sigil]], so the [[chain]] ends."
+      },
+      {
+       "type": "list",
+       "items": [
+        "A card that leaves play cannot be played again until your next [[combat-turn]], wherever it went.",
+        "A card made in your [[hand]] cannot be played until your next [[combat-turn]].",
+        "A copy never has the [[sigil]] that made it.",
+        "[[conjured]] cards give no [[bone|Bones]]."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "changing-numbers",
+     "title": "Changing numbers",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "**Set** a number, such as “[[def]] becomes 1”.",
+        "**Add or subtract.**",
+        "**Double or halve.** A [[strike]] can be doubled only once, whatever the sources.",
+        "**Reduce** the damage, such as with Durable or armor."
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "[[atk]] and damage cannot go below 0.",
+        "If two effects set the same number, the newest one counts.",
+        "When you swap [[atk]] and [[def]], swap the current numbers. A creature with 0 DEF after a swap [[die-creature]]."
+       ]
+      },
+      {
+       "type": "example",
+       "title": "Double or nothing",
+       "text": "A creature with 2 [[atk]] has +1 from Leader, deals double on its first [[strike]] and is [[strong-against]] its target. 2 + 1 = 3. Two effects want to double it, but only one counts. It deals 6."
+      }
+     ]
+    },
+    {
+     "id": "interrupts",
+     "title": "Stopping an effect as it happens",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Some [[feature|Features]] cancel or delay an effect. Together these are [[interrupt|Interrupts]]. "
+      },
+      {
+       "type": "tree",
+       "title": "Can I Interrupt this?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Do you know the effect is happening?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "b"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Is it an [[interrupt]] itself?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "no"
+          },
+          {
+           "label": "No",
+           "to": "c"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Do you still have your [[reaction]] and a use of the [[feature]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Does your [[feature]] cancel or delay?",
+         "answers": [
+          {
+           "label": "Cancel",
+           "to": "cancel"
+          },
+          {
+           "label": "Delay",
+           "to": "delay"
+          }
+         ]
+        },
+        {
+         "id": "no",
+         "result": "You cannot [[interrupt]] it."
+        },
+        {
+         "id": "cancel",
+         "result": "It does nothing. Both sides have still spent their costs and uses."
+        },
+        {
+         "id": "delay",
+         "result": "It happens at the start of its owner’s next turn, at no extra cost, against the same target."
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "You must say so before the effect is resolved.",
+        "Your opponent must announce what they use and its target, so you have a fair chance to react.",
+        "You cannot [[interrupt]] [[deep-freeze]], drawing cards, or paying a cost."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "casting",
+     "title": "Using magic",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Casting is a [[use-action]]. Pay the [[mana]] or spend the use, and the magic happens."
+      },
+      {
+       "type": "tree",
+       "title": "Can I cast this Incantation?",
+       "start": "a",
+       "nodes": [
+        {
+         "id": "a",
+         "question": "Is it the [[incantation]] you have prepared?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "c"
+          },
+          {
+           "label": "No",
+           "to": "b"
+          }
+         ]
+        },
+        {
+         "id": "b",
+         "question": "Will you spend your [[action]] or 1 [[mana]] to swap to it?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "c"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "c",
+         "question": "Do you have enough [[mana]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "d"
+          },
+          {
+           "label": "No",
+           "to": "no"
+          }
+         ]
+        },
+        {
+         "id": "d",
+         "question": "Are you exhausted from the Study [[trait]]?",
+         "answers": [
+          {
+           "label": "Yes",
+           "to": "tired"
+          },
+          {
+           "label": "No",
+           "to": "yes"
+          }
+         ]
+        },
+        {
+         "id": "yes",
+         "result": "Pay the [[mana]] and cast it."
+        },
+        {
+         "id": "tired",
+         "result": "Pay the [[mana]] and cast it, with its Exhaustion Penalty."
+        },
+        {
+         "id": "no",
+         "result": "You cannot cast it now."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "secret-information",
+     "title": "What is secret",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Open and secret information",
+       "head": [
+        "Open to everyone",
+        "Secret"
+       ],
+       "rows": [
+        [
+         "[[weight]] and [[scale]]",
+         "Cards in your [[hand]]"
+        ],
+        [
+         "[[bone|Bones]], [[mana]] and number of cards in [[hand]]",
+         "The order of your [[deck]]"
+        ],
+        [
+         "Cards in play, [[corpse|Corpses]] and the [[queue]]",
+         "Face-down cards"
+        ],
+        [
+         "[[discard|Discard Piles]]",
+         "Your items, until you use them"
+        ],
+        [
+         "Uses left on a [[feature]] you have shown",
+         "[[feature|Features]] you have not used yet"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If an effect makes you answer a question, you must answer truthfully about the facts of the game. You never have to reveal your plans."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "items",
+   "title": "Items and gear",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Carry it, use it, break it, mend it.",
+   "sections": [
+    {
+     "id": "using-items",
+     "title": "Using items",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "In combat, using an item costs your [[bonus-action]].",
+        "On the board, using any number of items costs one [[board-action]]. An item that changes a card or [[tile]] you are meeting right now costs nothing.",
+        "A consumable is gone once you use it.",
+        "You can give an item to a player on your [[tile]] for free."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "breaking-and-repair",
+     "title": "Breaking and repair",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A weapon at 0 [[def]] or armor at 0 uses is [[broken]]. A blacksmith repairs it for the price on its entry, for each point or use restored."
+      },
+      {
+       "type": "p",
+       "text": "When you finish a [[long-rest]], you may also [[heal]] 1 [[def]] to your equipped weapon or 1 use to your equipped armor, for free. This works on [[broken]] gear too."
+      }
+     ]
+    },
+    {
+     "id": "curios",
+     "title": "Curios",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A [[curio]] is a small magic on an item. **An item you win from a Deadly battle or a boss has one.** Shuffle the 12 Curio cards and draw 1. Other items have no Curio unless their entry lists one."
+      },
+      {
+       "type": "table",
+       "caption": "Curios",
+       "head": [
+        "Card",
+        "Curio",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "1",
+         "Ready",
+         "Add 2 to your [[agility]] when you compare who goes first in a battle"
+        ],
+        [
+         "2",
+         "Lucky",
+         "Once per [[board]], add 2 to one [[skill-check]]"
+        ],
+        [
+         "3",
+         "Light",
+         "The item takes no [[pack]] slot"
+        ],
+        [
+         "4",
+         "Sturdy",
+         "+1 weapon [[def]] or +1 armor use. On any other item, it survives its first use"
+        ],
+        [
+         "5",
+         "Hungry",
+         "Once per [[long-rest]], feed it 1 [[gold]] to [[heal]] 2 [[hunger-point|Hunger Points]] to a creature"
+        ],
+        [
+         "6",
+         "Whispering",
+         "Once per combat, look at the top card of your [[deck]] for Free"
+        ],
+        [
+         "7",
+         "Returning",
+         "If it is stolen or lost, it comes back after your next [[long-rest]]"
+        ],
+        [
+         "8",
+         "Showy",
+         "[[advantage]] on [[influence]], and [[disadvantage]] on [[sneak]]"
+        ],
+        [
+         "9",
+         "Bitter",
+         "+1 weapon [[atk]] or +1 armor [[def]], but you start each combat with 1 [[weight]]"
+        ],
+        [
+         "10",
+         "Barbed",
+         "Once per combat, when a creature makes a [[direct-strike]] against you, it takes 1 damage"
+        ],
+        [
+         "11",
+         "Restless",
+         "Once per combat, move one of your creatures to an [[adjacent]] empty [[space]] for Free"
+        ],
+        [
+         "12",
+         "Cursed",
+         "You cannot drop or sell it. Draw another [[curio]] card, and it has that one too"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "You can use only 3 [[curio|Curios]] at a time. Choose after each [[long-rest]].",
+        "A Wizard’s Tower, Alchemist’s Lab or Witch’s Hut removes a [[curio]] for 10 [[gold]], or swaps it for a new Curio card for 20 Gold.",
+        "Only those places can remove Cursed. It costs 20 [[gold]]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "title": "Teams and people",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "Share the road, and make the most of the people on it.",
+   "sections": [
+    {
+     "id": "teams",
+     "title": "Forming a Team",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Invite any player within 3 [[tile|Tiles]]. If they accept, whichever of you is ahead moves back to the other’s Tile, and you become a [[team]]. A Team has 2 to 4 players. Anyone may leave at the start of their own [[board-turn]]."
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Turn:** the [[team]] takes one [[board-turn]] together, in the place of its earliest member.",
+        "**Movement:** choose whose [[speed]] to use, and take away 1. Speed never goes below 2.",
+        "**[[tile|Tiles]]:** the [[team]] meets each marked Tile once, draws one Event card, and shares the reward or cost. One player takes any [[weight]].",
+        "**[[skill-check|Skill Checks]]:** choose one player to make each one.",
+        "**[[board-action|Board Actions]]:** each player has their own 3."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "team-combat",
+     "title": "Fighting as a Team",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A [[team]] fights as one side with one shared [[scale]]."
+      },
+      {
+       "type": "table",
+       "caption": "A Team in combat",
+       "head": [
+        "Part",
+        "Rule"
+       ],
+       "rows": [
+        [
+         "[[space|Spaces]]",
+         "You share one row of 4"
+        ],
+        [
+         "Turn",
+         "You share one [[combat-turn]] and agree on the order"
+        ],
+        [
+         "[[action]]",
+         "Each player has their own [[action]], [[bonus-action]] and [[reaction]]"
+        ],
+        [
+         "[[deck]]",
+         "Shuffle your [[deck|Decks]] together"
+        ],
+        [
+         "Opening [[hand]]",
+         "Each player draws 2 cards"
+        ],
+        [
+         "Draw",
+         "One card each turn. Take turns receiving it"
+        ],
+        [
+         "[[hand]]",
+         "Each player has their own. You may show your cards to each other"
+        ],
+        [
+         "[[fodder]]",
+         "One shared Pool of 12. [[fodder]], [[hammer]] and [[stadium]] limits are for the whole [[team]]"
+        ],
+        [
+         "[[scale]]",
+         "Use the highest [[scale]] in the [[team]], plus 1 for each player beyond the second"
+        ],
+        [
+         "[[bone|Bones]]",
+         "Shared"
+        ],
+        [
+         "[[weight]]",
+         "Shared. Start with the highest [[weight]] any member carries"
+        ],
+        [
+         "Who goes first",
+         "Use the highest [[agility]] in the [[team]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "If the [[team]] [[faint|Faints]] or [[die-creature]], every member does, and Positive [[bond|Bonds]] within the Team become nothing.",
+        "Each player can use [[feature|Features]] on any creature in the [[team]], unless the Feature says “your creatures”.",
+        "After a win, split the [[gold]] evenly and agree who takes the card. After a loss, give one card in all, and half of each member’s Gold."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bonds",
+     "title": "Bonds",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Fight beside someone often enough and you learn to trust them. Cross them, and they remember."
+      },
+      {
+       "type": "table",
+       "caption": "Kinds of Bond",
+       "head": [
+        "Bond",
+        "How you get it",
+        "What it does"
+       ],
+       "rows": [
+        [
+         "Positive",
+         "Win 2 battles together as a [[team]]",
+         "Once per [[board]], while you are in a [[team]] together, one of you has [[advantage]] on a [[skill-check]]"
+        ],
+        [
+         "Negative",
+         "Start a battle with them, or take their [[gold]], items or cards outside a battle",
+         "You cannot form a [[team]] or trade with each other. The one who caused it can end it by paying 10 [[gold]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "You have one [[bond]] with each player, and a new one replaces the old.",
+        "You can have up to 3 Positive [[bond|Bonds]]."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "influence-rules",
+     "title": "Influence",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can use [[influence]] at a **[[settlement]], Trader or Person**. It costs 1 [[board-action]], and you can do it once at each of them."
+      },
+      {
+       "type": "p",
+       "text": "Start with your [[presence]]. Add 2 if you are [[proficiency|Proficient]] in [[skill-theatre]], and count [[advantage]] or [[disadvantage]]. Then choose **one** result that your total reaches:"
+      },
+      {
+       "type": "table",
+       "caption": "What you can get",
+       "head": [
+        "Your total",
+        "Result"
+       ],
+       "rows": [
+        [
+         "10 or more",
+         "**A tip.** The DM draws the card for the next marked [[tile]] ahead of you and shows it. For a battle or the [[gate]], the DM builds the [[npc]] now and shows its starting creatures, or the Boss card"
+        ],
+        [
+         "12 or more",
+         "**A better price.** Buy one thing here for 25% less"
+        ],
+        [
+         "14 or more",
+         "**A friend.** The [[npc]] is [[friendly]] to you. You can take a [[safe-rest]] here, even in the wild"
+        ],
+        [
+         "16 or more",
+         "**A gift.** Draw 2 items of [[power]] 1 or 2 and keep 1"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You can never use this on another player. They decide for themselves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crafting-economy",
+   "title": "Shops and money",
+   "badge": "core",
+   "audience": "everyone",
+   "summary": "What things cost, what they sell for, and what is worth saving for.",
+   "sections": [
+    {
+     "id": "prices",
+     "title": "Prices",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Items by Power",
+       "head": [
+        "Power",
+        "Buy",
+        "Sell"
+       ],
+       "rows": [
+        [
+         "0",
+         "5",
+         "2"
+        ],
+        [
+         "1 or 2",
+         "15",
+         "7"
+        ],
+        [
+         "3 or 4",
+         "30",
+         "15"
+        ],
+        [
+         "5 or 6",
+         "45",
+         "22"
+        ],
+        [
+         "7 or 8",
+         "75",
+         "37"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "All prices are in [[gold]]. Weapons and armor use the same table. If an item has its own price, use that."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Add all price changes together, then apply them once. The total can never be better than −25% or worse than +50%.",
+        "Price changes affect what you buy, not what you sell.",
+        "**What a shop sells:** any food, ammunition and Bedrolls, and 5 item cards. The DM draws 2 of [[power]] 1 or 2, 2 of Power 3 or 4, and 1 of Power 5 or more. Cards stay on sale until someone buys them.",
+        "Shops do not buy food. Each shop buys at most 50 [[gold]] of goods from you per [[board]]."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Crafting belongs to archetypes with a crafting [[trait]], such as the Forge and the Botanist. An item you make sells for at most what you paid to make it."
+      }
+     ]
+    },
+    {
+     "id": "services",
+     "title": "Places and services",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Places you can stop",
+       "head": [
+        "Place",
+        "What you can do there"
+       ],
+       "rows": [
+        [
+         "Tavern",
+         "[[safe-rest]], hot meal, stable"
+        ],
+        [
+         "Shop",
+         "Buy and sell items"
+        ],
+        [
+         "Blacksmith",
+         "Repair weapons and armor, and [[rank]] training"
+        ],
+        [
+         "Guild",
+         "[[safe-rest]], heal [[injured]], creature training"
+        ],
+        [
+         "Sanitarium",
+         "Change [[quirk|Quirks]], heal [[injured]]"
+        ],
+        [
+         "Wizard’s Tower",
+         "Remove or swap a [[curio]]. Buy 1 of 2 [[stadium]] cards"
+        ],
+        [
+         "Alchemist’s Lab",
+         "Remove or swap a [[curio]]. Buy 1 of 3 consumables"
+        ],
+        [
+         "Witch’s Hut",
+         "Remove or swap a [[curio]]. Heal [[injured]]"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "What services cost",
+       "head": [
+        "Service",
+        "Gold",
+        "What you get"
+       ],
+       "rows": [
+        [
+         "[[safe-rest]]",
+         "3",
+         "A [[safe-rest]] at a Tavern or Guild"
+        ],
+        [
+         "Hot meal",
+         "2",
+         "[[heal]] 8 [[hunger-point|Hunger Points]] to yourself or a creature"
+        ],
+        [
+         "Stable and feed",
+         "5",
+         "All your creatures are full"
+        ],
+        [
+         "Heal [[injured]]",
+         "10",
+         "One creature is no longer [[injured]], so it can battle again. Or you end an injury of your own"
+        ],
+        [
+         "Ammunition",
+         "1",
+         "1 bullet or arrow"
+        ],
+        [
+         "Bedroll",
+         "5",
+         "Needed for an [[unsafe-rest]]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Every [[settlement]] has a Tavern, a shop and a blacksmith. The middle one on each [[board]] also has a Guild and a boat seller. Using one place costs 1 [[board-action]], however many things you do there."
+      }
+     ]
+    },
+    {
+     "id": "gold-sinks",
+     "title": "Things worth saving for",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Got a heavy purse? Here is where to spend it."
+      },
+      {
+       "type": "table",
+       "caption": "Big purchases",
+       "head": [
+        "Purchase",
+        "Gold",
+        "Where",
+        "What you get"
+       ],
+       "rows": [
+        [
+         "Boat",
+         "40",
+         "Middle [[settlement]]",
+         "Cross Water with no [[skill-check]]"
+        ],
+        [
+         "[[creature]] training",
+         "25",
+         "Guild",
+         "One creature gets +1 [[def]], permanently. The growth cap applies"
+        ],
+        [
+         "[[quirk]] treatment",
+         "25 or 50",
+         "Sanitarium",
+         "See Gaining and losing [[quirk|Quirks]]"
+        ],
+        [
+         "[[rank]] training",
+         "120",
+         "Blacksmith",
+         "Raise one [[rank]] by 1. Once per game"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "running",
+   "title": "The DM’s part",
+   "badge": "core",
+   "audience": "dm",
+   "summary": "How to run the board, and every card you draw.",
+   "sections": [
+    {
+     "id": "dm-job",
+     "title": "What the DM does",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You are the road, the weather and everyone who lives along it. You lay out the [[tile|Tiles]], draw the cards, play every [[npc]] and keep the clock. Play your NPCs to win, and treat every player the same."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "**When a player stops,** read the mark on the [[tile]], draw the card it asks for, and show it.",
+        "**When a battle starts,** build the [[npc]] with the three steps in Building fair fights. Play its turns with the fixed order below.",
+        "**When a player buys or wins something,** draw the item or creature cards.",
+        "**When everyone has had a turn,** move the clock forward by 1 [[board-turn]].",
+        "**When a pile runs out,** shuffle its used cards and start again."
+       ]
+      },
+      {
+       "type": "dm",
+       "title": "Cards that were seen early",
+       "text": "Some [[feature|Features]] and items look ahead at a [[tile]]. Draw its card then, and leave it on that Tile until a player meets it. That player uses it. The next player gets a new card."
+      }
+     ]
+    },
+    {
+     "id": "encounter-types",
+     "title": "What the marks mean",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Marks on the board",
+       "head": [
+        "Mark",
+        "What the DM does",
+        "The player chooses"
+       ],
+       "rows": [
+        [
+         "Battle",
+         "Builds an [[npc]] of the difficulty for this [[board]]",
+         "Fight, or [[sneak]] first"
+        ],
+        [
+         "[[creature]]",
+         "Draws 3 creature cards",
+         "Befriend 1, fight for 1, or walk on"
+        ],
+        [
+         "[[skill-challenge]]",
+         "Draws 2 Challenge cards",
+         "One of the two"
+        ],
+        [
+         "Trader",
+         "Draws 3 items of [[power]] 1 to 4",
+         "Buy and sell for free, without a [[board-action]]. The limits for shops apply"
+        ],
+        [
+         "Person",
+         "Draws 1 Person card",
+         "Take the offer or not"
+        ],
+        [
+         "Hazard",
+         "Draws 1 Hazard card",
+         "Nothing. Make the [[skill-check]]"
+        ],
+        [
+         "Mystery",
+         "Draws 1 Mystery card",
+         "Take the offer or not"
+        ],
+        [
+         "[[gate]]",
+         "Builds the boss",
+         "Fight, or wait and [[rest]] on this [[tile]]"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "Difficulty of Battle Tiles",
+       "head": [
+        "Board",
+        "1st to 3rd Battle Tile",
+        "Later Battle Tiles"
+       ],
+       "rows": [
+        [
+         "1",
+         "Easy",
+         "Standard"
+        ],
+        [
+         "2 to 4",
+         "Standard",
+         "Standard"
+        ],
+        [
+         "5 to 7",
+         "Standard",
+         "Hard"
+        ],
+        [
+         "8 to 10",
+         "Hard",
+         "Deadly"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "An [[npc]] in a battle carries 1 item of [[power]] 1 or 2. [[feature|Features]] that steal can take it."
+      }
+     ]
+    },
+    {
+     "id": "random-encounters",
+     "title": "Event cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Draw one when a player stops on a wild [[tile]] with no mark. Battles from Event cards give the reward card and items, but no [[gold]]."
+      },
+      {
+       "type": "table",
+       "caption": "The 12 Event cards",
+       "head": [
+        "Card",
+        "What happens"
+       ],
+       "rows": [
+        [
+         "1",
+         "**Empty road.** Nothing"
+        ],
+        [
+         "2",
+         "**Wind at your back.** Move up to 2 more [[tile|Tiles]] now. Do not draw again"
+        ],
+        [
+         "3",
+         "**Fresh tracks.** A [[creature]] encounter"
+        ],
+        [
+         "4",
+         "**A tame herd.** A [[creature]] encounter. You have [[advantage]] to befriend"
+        ],
+        [
+         "5",
+         "**Cart on the road.** A Trader"
+        ],
+        [
+         "6",
+         "**Scavengers.** Pay 5 [[gold]], or fight an Easy battle"
+        ],
+        [
+         "7",
+         "**A rival.** A Standard battle"
+        ],
+        [
+         "8",
+         "**Bad ground.** Draw a Hazard card"
+        ],
+        [
+         "9",
+         "**Old camp.** Gain 1 Grain or 1 Fruit. Your next [[unsafe-rest]] on this [[tile]] has Fire and Shelter"
+        ],
+        [
+         "10",
+         "**Locked chest.** [[finesse]], [[dc]] 12, with [[skill-tinkering]]. Or [[strength]], DC 14. If you succeed, draw 1 item of [[power]] 1 to 4"
+        ],
+        [
+         "11",
+         "**Something follows you.** A Hard battle"
+        ],
+        [
+         "12",
+         "**A voice in the snow.** Draw a Mystery card"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "benchmarks-skills",
+     "title": "Challenge cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "There are 28 cards: 4 for each skill. Each card names its task and skill. The number is its [[dc]]."
+      },
+      {
+       "type": "table",
+       "caption": "Which stat to use",
+       "head": [
+        "Skill",
+        "Stat"
+       ],
+       "rows": [
+        [
+         "[[skill-world]]",
+         "[[instinct]]"
+        ],
+        [
+         "[[skill-vehicle]]",
+         "[[agility]]"
+        ],
+        [
+         "[[skill-hunting]]",
+         "[[instinct]]"
+        ],
+        [
+         "[[skill-theatre]]",
+         "[[presence]]"
+        ],
+        [
+         "[[skill-alchemy]]",
+         "[[knowledge]]"
+        ],
+        [
+         "[[skill-tinkering]]",
+         "[[finesse]]"
+        ],
+        [
+         "[[skill-arcane]]",
+         "[[knowledge]]"
+        ]
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "World",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Find the road again after a snowfall."
+        },
+        {
+         "dc": 12,
+         "text": "Find clean water in rough land."
+        },
+        {
+         "dc": 14,
+         "text": "Read safe ground through a marsh."
+        },
+        {
+         "dc": 16,
+         "text": "Lead a lost caravan out of a whiteout."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Vehicle",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Row across a calm lake."
+        },
+        {
+         "dc": 12,
+         "text": "Turn a loaded wagon at speed."
+        },
+        {
+         "dc": 14,
+         "text": "Steer a raft through rapids."
+        },
+        {
+         "dc": 16,
+         "text": "Jump a cart over a broken bridge."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Hunting",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Follow clear tracks to a lost goat."
+        },
+        {
+         "dc": 12,
+         "text": "Track a thief through a stream."
+        },
+        {
+         "dc": 14,
+         "text": "Follow a day-old trail on stone."
+        },
+        {
+         "dc": 16,
+         "text": "Track something that leaves no prints."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Theatre",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Cheer up a cold tavern."
+        },
+        {
+         "dc": 12,
+         "text": "Pass as a local at a checkpoint."
+        },
+        {
+         "dc": 14,
+         "text": "Pose as an officer in front of the guards."
+        },
+        {
+         "dc": 16,
+         "text": "Fool a noble’s own brother."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Alchemy",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Clean and close a wound."
+        },
+        {
+         "dc": 12,
+         "text": "Name a poison by its smell."
+        },
+        {
+         "dc": 14,
+         "text": "Make an antidote from scraps."
+        },
+        {
+         "dc": 16,
+         "text": "Cure a poison nobody has seen before."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Tinkering",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Mend a broken harness."
+        },
+        {
+         "dc": 12,
+         "text": "Open a good lock."
+        },
+        {
+         "dc": 14,
+         "text": "Rebuild a broken clockwork."
+        },
+        {
+         "dc": 16,
+         "text": "Open a masterwork vault with a hairpin."
+        }
+       ]
+      },
+      {
+       "type": "benchmarks",
+       "skill": "Arcane",
+       "rows": [
+        {
+         "dc": 10,
+         "text": "Find the spell that chills a room."
+        },
+        {
+         "dc": 12,
+         "text": "Read a simple ward."
+        },
+        {
+         "dc": 14,
+         "text": "Trace a curse to its source."
+        },
+        {
+         "dc": 16,
+         "text": "Open an ancient seal and close it again."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hazard-cards",
+     "title": "Hazard cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The road itself can hurt you."
+      },
+      {
+       "type": "table",
+       "caption": "The 6 Hazard cards",
+       "head": [
+        "Card",
+        "Skill Check",
+        "If you fail"
+       ],
+       "rows": [
+        [
+         "1. Thin ice",
+         "[[agility]], [[dc]] 12",
+         "Take 2 [[weight]]"
+        ],
+        [
+         "2. Rockfall",
+         "[[agility]], [[dc]] 12. A Pickaxe succeeds without a check",
+         "Take 2 [[weight]]"
+        ],
+        [
+         "3. Floodwater",
+         "[[strength]], [[dc]] 12",
+         "Take 2 [[weight]]"
+        ],
+        [
+         "4. Steep climb",
+         "[[strength]], [[dc]] 10",
+         "Take 1 [[weight]]"
+        ],
+        [
+         "5. Whiteout",
+         "[[instinct]], [[dc]] 12, with [[skill-world]]",
+         "You have −2 [[speed]] on your next [[board-turn]]"
+        ],
+        [
+         "6. Bad air",
+         "[[knowledge]], [[dc]] 12, with [[skill-alchemy]]",
+         "You and your creatures each lose 2 [[hunger-point|Hunger Points]]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If you succeed, nothing happens. Either way, the [[tile]] is finished. Rope gives [[advantage]] on cards 3 and 4."
+      }
+     ]
+    },
+    {
+     "id": "person-cards",
+     "title": "Person cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Each Person makes one offer. Take it once, or leave it. You may use [[influence]] on them as well."
+      },
+      {
+       "type": "table",
+       "caption": "The 8 Person cards",
+       "head": [
+        "Card",
+        "The offer"
+       ],
+       "rows": [
+        [
+         "1. [[lost]] child",
+         "Walk them home: you have −2 [[speed]] on your next [[board-turn]]. Gain 10 [[gold]]"
+        ],
+        [
+         "2. Hungry farmer",
+         "Give 1 food. Draw 1 item of [[power]] 1"
+        ],
+        [
+         "3. Wounded soldier",
+         "[[knowledge]], [[dc]] 12, with [[skill-alchemy]], or use up a Bandage Roll. Draw 1 item of [[power]] 1 or 2"
+        ],
+        [
+         "4. Fortune teller",
+         "Pay 3 [[gold]]. Look at the top 3 Event cards and put them back in any order"
+        ],
+        [
+         "5. Gambler",
+         "Stake up to 5 [[gold]]. Turn over an Event card and say “higher” or “lower”. Turn over another. If you were right, gain your stake. If not, lose it"
+        ],
+        [
+         "6. Collector",
+         "[[hand]] over 1 creature card, which is [[lost]]. Gain 3 [[gold]] for each point of its [[power]]"
+        ],
+        [
+         "7. Old guide",
+         "Pay 5 [[gold]]. At the start of your next [[board-turn]], add 3 to your [[speed]]"
+        ],
+        [
+         "8. Scout",
+         "Pay 5 [[gold]]. In your next battle, draw 1 extra card in your opening [[hand]]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "mystery-cards",
+     "title": "Mystery cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Each Mystery makes one offer with a price. Take it once, or walk past."
+      },
+      {
+       "type": "table",
+       "caption": "The 6 Mystery cards",
+       "head": [
+        "Card",
+        "The price",
+        "What you get"
+       ],
+       "rows": [
+        [
+         "1. Shrine",
+         "One creature card, which is [[lost]]",
+         "Raise one [[rank]] by 1. You can do this once per game"
+        ],
+        [
+         "2. Frozen mirror",
+         "3 [[weight]]",
+         "Add a second copy of one [[common]] creature in your [[deck]]"
+        ],
+        [
+         "3. Silent well",
+         "15 [[gold]]",
+         "Draw 2 items of [[power]] 3 or 4 and keep 1"
+        ],
+        [
+         "4. Black tree",
+         "One of your creatures loses a [[sigil]] of [[power]] 4 or less for good",
+         "Another of your creatures gains that [[sigil]] for good. The growth cap applies"
+        ],
+        [
+         "5. Sleeping giant",
+         "2 [[weight]]",
+         "Gain 10 [[gold]]"
+        ],
+        [
+         "6. Door in the ice",
+         "You and your creatures each lose 3 [[hunger-point|Hunger Points]]",
+         "Move to the next marked [[tile]], up to 10 Tiles ahead. You meet it on your next [[board-turn]]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You cannot take an offer if its [[weight]] would reach your [[scale]]."
+      }
+     ]
+    },
+    {
+     "id": "camp-trouble",
+     "title": "Camp cards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Draw one when an [[unsafe-rest]] needs it. Shuffle all 6 each time. Trouble happens first, and then the player takes a [[short-rest]]."
+      },
+      {
+       "type": "table",
+       "caption": "The 6 Camp cards",
+       "head": [
+        "Card",
+        "What happens"
+       ],
+       "rows": [
+        [
+         "1. Quiet night",
+         "The [[unsafe-rest]] works"
+        ],
+        [
+         "2. Quiet night",
+         "The [[unsafe-rest]] works"
+        ],
+        [
+         "3. Thieves",
+         "Lose 1 unequipped item of your choice"
+        ],
+        [
+         "4. Cold snap",
+         "After your [[short-rest]], take 1 [[weight]]"
+        ],
+        [
+         "5. Vermin",
+         "Lose 1 food, or 3 [[hunger-point|Hunger Points]] if you have none"
+        ],
+        [
+         "6. Raiders",
+         "An Easy battle. You are [[surprised]]. Play it after your [[short-rest]]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "running-npcs",
+     "title": "Playing an NPC in combat",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "**Start.** Remove its [[corpse|Corpses]]. Move each [[queue|Queued]] card forward if its [[space]] is empty.",
+        "**[[queue]].** Put the next card of its [[deck]] in the Queue for free, in the [[space]] given below.",
+        "**Attack.** Its creatures [[strike]], [[space|Spaces]] 1 to 4."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**Where the card goes:** choose a [[queue]] [[space]] with no card in it. Use the first line that fits. If two Spaces fit, use the lower number."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "The [[space]] in front is empty, and so is the player’s Space in that [[lane]].",
+        "The [[space]] in front is empty.",
+        "Any free [[space]] in the [[queue]]."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If a [[sigil]] gives the [[npc]] a choice, it picks the player’s creature with the highest [[atk]]. If equal, the lower [[space]] number."
+      },
+      {
+       "type": "table",
+       "caption": "What each role is for",
+       "head": [
+        "Role",
+        "What it does"
+       ],
+       "rows": [
+        [
+         "Brute",
+         "High [[atk]]. Kills what it faces"
+        ],
+        [
+         "Defender",
+         "High [[def]]. Holds a [[lane]]"
+        ],
+        [
+         "Artillery",
+         "Hits other [[space|Spaces]] or flies over"
+        ],
+        [
+         "Controller",
+         "Weakens, moves or stops cards"
+        ],
+        [
+         "Skirmisher",
+         "Moves or [[strike|Strikes]] in odd ways"
+        ],
+        [
+         "Support",
+         "Helps the cards beside it"
+        ],
+        [
+         "Minion",
+         "Weak and easy to replace"
+        ]
+       ]
+      },
+      {
+       "type": "dm",
+       "title": "Say it out loud",
+       "text": "Read a [[queue|Queued]] card’s [[sigil|Sigils]] when it appears. When a creature gets a condition, read the one-line summary. For example: “[[poisoned]]: loses 1 [[def]] at the end of each of your turns.”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encounters",
+   "title": "Building fair fights",
+   "badge": "core",
+   "audience": "dm",
+   "summary": "Pick a difficulty, copy one row, and draw 8 creatures.",
+   "sections": [
+    {
+     "id": "difficulty",
+     "title": "Step 1: find the difficulty",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The [[tile]], card or rule tells you the difficulty."
+      },
+      {
+       "type": "table",
+       "caption": "NPC opponents for one player",
+       "head": [
+        "Difficulty",
+        "NPC’s Scale",
+        "Creatures in play at the start",
+        "Power of its creatures",
+        "All its stats",
+        "What to expect"
+       ],
+       "rows": [
+        [
+         "Easy",
+         "Player’s [[scale]] − 2, at least 2",
+         "1",
+         "2 to 4",
+         "8",
+         "A warm-up. Players almost always win"
+        ],
+        [
+         "Standard",
+         "Same as the player’s",
+         "2",
+         "3 to 5",
+         "10",
+         "A fair fight that most players win"
+        ],
+        [
+         "Hard",
+         "Player’s [[scale]] + 2",
+         "2",
+         "3 to 5",
+         "12",
+         "A real risk. A new [[deck]] loses about one in four"
+        ],
+        [
+         "Deadly",
+         "Player’s [[scale]] + 2",
+         "2",
+         "4 to 6",
+         "14",
+         "For strong [[deck|Decks]]. A new Deck loses about one in three"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "npc-recipe",
+     "title": "Step 2: build the NPC",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Copy the row from the table: [[scale]], starting creatures and stats.",
+        "Shuffle the [[common]] creature cards in that [[power]] range. Draw 8. That is the [[npc]]’s whole [[deck]]. It has no [[fodder]] and pays no costs.",
+        "Put the starting creatures in play: the first in [[space]] 2, the second in Space 3.",
+        "Put 1 card in the [[queue]]. The player goes first."
+       ]
+      },
+      {
+       "type": "example",
+       "title": "A Standard opponent",
+       "text": "A Knight has [[scale]] 7. This is a Standard battle, so the [[npc]] also has Scale 7, and 10 in every stat. You draw 8 creatures of [[power]] 3 to 5: [[creature:tallow-hound]], [[creature:slag-boar]], [[creature:drowned-ox]], [[creature:barrow-stag]], [[creature:glass-shrike]], [[creature:sleet-gull]], [[creature:cellar-widow]] and [[creature:squall-fox]]. Tallow Hound starts in [[space]] 2 and Slag Boar in Space 3. Drowned Ox goes in the [[queue]]. The other 5 are its [[deck]]."
+      },
+      {
+       "type": "p",
+       "text": "**To work out [[power]] for a new creature:** double its [[atk]], then add its [[def]] and half the total Power of its [[sigil|Sigils]]. Halve the result and round it. The highest is 8."
+      }
+     ]
+    },
+    {
+     "id": "encounter-adjust",
+     "title": "Step 3: adjust",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "**[[board]] 1:** never use Deadly. The Forge, the Cultist and the Knight struggle most in Deadly battles until their [[deck|Decks]] grow.",
+        "**[[team|Teams]]:** use the Team’s [[scale]], and have the [[npc]] [[queue]] 2 cards each turn. Use one difficulty lower for a Team’s first battle, but never lower than Easy."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pacing",
+     "title": "How many fights",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A 100-Tile [[board]] has 5 Battle [[tile|Tiles]] and a boss. Event cards add a few more. Players can [[sneak]] past some of them. A 60-Tile Board has 3 Battle Tiles and a boss."
+      }
+     ]
+    },
+    {
+     "id": "rewards",
+     "title": "Rewards",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Winners eat well. Use this table for every battle against an [[npc]]."
+      },
+      {
+       "type": "table",
+       "caption": "What a battle is worth",
+       "head": [
+        "Difficulty",
+        "Gold",
+        "Extra"
+       ],
+       "rows": [
+        [
+         "Easy",
+         "4",
+         "None"
+        ],
+        [
+         "Standard",
+         "8",
+         "The reward card"
+        ],
+        [
+         "Hard",
+         "12",
+         "The card, and 1 item of [[power]] 1 or 2"
+        ],
+        [
+         "Deadly",
+         "16",
+         "The card, and 1 item of [[power]] 3 or 4 with a [[curio]]"
+        ],
+        [
+         "Boss",
+         "20",
+         "The card, and 1 item of [[power]] 3 to 6 with a [[curio]]. Each player gets this once"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "**The reward card:** shuffle the [[npc]]’s 8 creatures, draw 3, and let the player keep 1. NPC rewards use this table instead of half the loser’s [[gold]]. A [[team]] splits them."
+      }
+     ]
+    },
+    {
+     "id": "bosses",
+     "title": "Bosses",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Every [[gate]] has a keeper."
+      },
+      {
+       "type": "p",
+       "text": "On [[board]] 1, build it as a Hard battle. On later Boards, build it as a Deadly battle. Then shuffle these 3 Boss cards and draw 1. On Board 10, draw 2."
+      },
+      {
+       "type": "table",
+       "caption": "The 3 Boss cards",
+       "head": [
+        "Card",
+        "Special rule"
+       ],
+       "rows": [
+        [
+         "Second wind",
+         "The first time it would lose, it clears half its [[weight]] instead"
+        ],
+        [
+         "Lieutenant",
+         "In each of its turns, before its Attack step, it deals 2 damage to your creature with the highest [[atk]]. This causes no [[overflow]]"
+        ],
+        [
+         "Home ground",
+         "Draw a [[stadium]] card. It starts in play and cannot be replaced for 3 [[round|Rounds]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "Show the Boss cards before the player decides to fight.",
+        "You cannot [[disengage]] from a boss, [[sneak]] past it or use [[influence]] on it.",
+        "If you lose, you can fight it again on a later [[board-turn]]. It keeps its Boss cards and its 8 creatures. Shuffle them, and it starts with no [[weight]].",
+        "In a race, each player or [[team]] must beat it once. It is back at full strength for the next."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "When you beat it, raise a [[rank]] or a stat. You start the next [[board]] on your next [[board-turn]]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boards",
+   "title": "Setting up a board",
+   "badge": "core",
+   "audience": "dm",
+   "summary": "Ten Boards, Tile by Tile.",
+   "sections": [
+    {
+     "id": "board-recipe",
+     "title": "The board, Tile by Tile",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A [[board]] is 100 [[tile|Tiles]] in 10 rows. Each row has one kind of land. This is Board 1:"
+      },
+      {
+       "type": "table",
+       "caption": "Board 1",
+       "head": [
+        "Row",
+        "Tiles",
+        "Land",
+        "Marked Tiles"
+       ],
+       "rows": [
+        [
+         "1",
+         "1 to 10",
+         "Road",
+         "1 [[settlement]], 6 [[creature]], 9 Person"
+        ],
+        [
+         "2",
+         "11 to 20",
+         "Road",
+         "12 Battle, 18 [[skill-challenge]]"
+        ],
+        [
+         "3",
+         "21 to 30",
+         "Forest",
+         "21 Side path, 25 Special place, 27 Trader, 30 Battle"
+        ],
+        [
+         "4",
+         "31 to 40",
+         "Road",
+         "35 [[creature]], 38 Hazard, 40 [[settlement]]"
+        ],
+        [
+         "5",
+         "41 to 50",
+         "Hills",
+         "45 [[skill-challenge]], 48 Mystery, 50 Battle"
+        ],
+        [
+         "6",
+         "51 to 60",
+         "Road",
+         "55 [[creature]], 57 Side path, 60 Special place"
+        ],
+        [
+         "7",
+         "61 to 70",
+         "Marsh or snow",
+         "64 [[skill-challenge]], 68 Battle"
+        ],
+        [
+         "8",
+         "71 to 80",
+         "Road, with Water on 72 and 73",
+         "71 Person, 75 [[settlement]], 79 Hazard"
+        ],
+        [
+         "9",
+         "81 to 90",
+         "Road",
+         "82 [[creature]], 85 Trader, 88 Battle"
+        ],
+        [
+         "10",
+         "91 to 100",
+         "Marsh or snow",
+         "92 [[skill-challenge]], 95 Mystery, 100 [[gate]]"
+        ]
+       ]
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Special places:** draw 2 from Sanitarium, Wizard’s Tower, Alchemist’s Lab and Witch’s Hut. Place them face up.",
+        "**Side path:** use an Axe or Dynamite here to move 5 [[tile|Tiles]] ahead. This costs 1 [[board-action]]. You skip everything between. If the Tile where you land is marked, meet it.",
+        "**A 60-Tile [[board]]:** use rows 1 to 6. The [[gate]] is on [[tile]] 60 instead of a special place, so draw only 1 special place. Leave out the side path on 57."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "later-boards",
+     "title": "Boards 2 to 10",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Keep the same marked [[tile|Tiles]].",
+        "Shuffle 10 Land cards: 5 Road, 1 Forest, 1 Hills, 2 Marsh or snow, and 1 Lake. Lay one beside each row, in order.",
+        "A Lake row is Road, but its 2nd and 3rd [[tile|Tiles]] are Water.",
+        "Draw new special places: 2, or 1 on a 60-Tile [[board]].",
+        "Use the difficulty table for this [[board]] number."
+       ]
+      },
+      {
+       "type": "dm",
+       "title": "Your own boards",
+       "text": "You can move the marks if you like. Keep the same number of each, leave food within 15 [[tile|Tiles]], and never put two Battle Tiles next to each other."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "optional",
+   "title": "Optional rules",
+   "badge": "optional",
+   "audience": "everyone",
+   "summary": "Make the game your own. Agree on these before you start.",
+   "sections": [
+    {
+     "id": "opt-tone",
+     "title": "Winning and losing differently",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "option",
+       "id": "gentle-loss",
+       "title": "Gentle loss",
+       "badge": "optional",
+       "text": "When you lose, you give no card and only a quarter of your [[gold]]. Dying works like Fainting. Good for new players.",
+       "default": false
+      },
+      {
+       "type": "option",
+       "id": "no-player-battles",
+       "title": "Peace between players",
+       "badge": "optional",
+       "text": "Players cannot battle, rob or [[trap]] each other unless both agree.",
+       "default": false
+      },
+      {
+       "type": "option",
+       "id": "expedition",
+       "title": "Expedition",
+       "badge": "optional",
+       "text": "Everyone wins or loses together. For 1 to 4 players. You are one [[team]], or one player alone. Nobody can leave the Team. You beat each boss once. You win when you beat the last one. You lose if you Die 3 times on the same [[board]], or if you are still on a Board after 60 [[board-turn|Board Turns]]. On a 60-Tile Board, the limit is 40. A Team’s Death counts once. Missed turns count. The DM starts both counts again on each Board.",
+       "default": false
+      },
+      {
+       "type": "option",
+       "id": "shared-dm",
+       "title": "No DM",
+       "badge": "optional",
+       "text": "The player to your left draws your cards and plays your opponents. If you play alone, do both yourself. The fixed order in Playing an [[npc]] in combat says what the NPC does.",
+       "default": false
+      }
+     ]
+    },
+    {
+     "id": "opt-survival",
+     "title": "Survival",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "option",
+       "id": "hunger-on",
+       "title": "Hunger",
+       "badge": "survival",
+       "text": "You and your creatures lose [[hunger-point|Hunger Points]] each [[board-turn]]. If you switch this off, ignore Hunger and [[starving]]. Archetypes built around food lose some of their value.",
+       "default": true
+      }
+     ]
+    },
+    {
+     "id": "opt-pace",
+     "title": "Rest and pace",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "option",
+       "id": "gritty-rest",
+       "title": "Gritty rest",
+       "badge": "survival",
+       "text": "Only a [[safe-rest]] counts as a [[long-rest]]. A successful [[unsafe-rest]] works as a [[short-rest]] and also restores one Long Rest use.",
+       "default": false
+      },
+      {
+       "type": "option",
+       "id": "quick-battle",
+       "title": "Quick battle",
+       "badge": "optional",
+       "text": "[[deep-freeze]] starts at the end of [[round]] 6, and everyone draws 1 extra card in their opening [[hand]].",
+       "default": false
+      }
+     ]
+    },
+    {
+     "id": "opt-tactics",
+     "title": "Tactics",
+     "badge": "core",
+     "blocks": [
+      {
+       "type": "option",
+       "id": "weapon-techniques",
+       "title": "Weapon techniques",
+       "badge": "tactical",
+       "text": "When you [[strike]] with your weapon, you may use its technique from the table below. You can use one technique per [[round]].",
+       "default": false
+      },
+      {
+       "type": "table",
+       "caption": "Weapon techniques",
+       "head": [
+        "Weapon",
+        "Technique",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "Sword",
+         "Feint",
+         "The target has −1 [[atk]] in its next Attack step"
+        ],
+        [
+         "Axe",
+         "Cleave",
+         "One creature [[adjacent]] to the target takes 1 damage"
+        ],
+        [
+         "[[hammer]]",
+         "Shove",
+         "Move the target to an [[adjacent]] empty [[space]]"
+        ],
+        [
+         "Spear",
+         "Reach",
+         "You may target a [[queue|Queued]] card"
+        ],
+        [
+         "Staff",
+         "Guard",
+         "[[heal]] 1 [[def]] to one of your creatures"
+        ],
+        [
+         "Whip",
+         "Pull",
+         "Swap the target with a creature [[adjacent]] to it"
+        ],
+        [
+         "Fists",
+         "Grapple",
+         "The target cannot be [[reposition|Repositioned]] until your next turn"
+        ],
+        [
+         "Bow or Firearm",
+         "Pin",
+         "The target cannot be [[reposition|Repositioned]] until your next turn"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
